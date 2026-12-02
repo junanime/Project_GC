@@ -245,6 +245,7 @@ namespace Vampire.Tests.Editor
                     Assert(StageProgression.Ensure(level).StageNumber==destination && level.PlayerCharacter!=finishedActor
                         && level.PlayerCharacter.Blueprint==character && Time.timeScale>0, "same stage and character after retry: "+destination);
                     Assert((RunScore.Current.Exclusion == null)==(destination==1), "retry retains campaign score rules for "+destination);
+                    Assert(RunScore.Current.Submission == QaLeaderboard.ComingSoon, "offline retry shows the pending Steam ranking status");
                 }
                 Time.timeScale=1;
                 SceneManager.LoadScene(0);

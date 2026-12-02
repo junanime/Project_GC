@@ -55,7 +55,9 @@ namespace Vampire
         }
         public static void Exclude(string reason)
         {
-            if (Current != null) { Current.Exclusion = reason; Current.Submission = "연습 기록 · 순위 등록 제외"; }
+            if (Current == null) return;
+            Current.Exclusion = reason;
+            if (QaLeaderboard.OnlineEnabled) Current.Submission = "연습 기록 · 순위 등록 제외";
         }
         public void Kill(Monster monster)
         {
