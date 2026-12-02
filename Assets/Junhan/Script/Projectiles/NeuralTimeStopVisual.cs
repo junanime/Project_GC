@@ -77,7 +77,7 @@ namespace Vampire
             rect.anchoredPosition = new Vector2(0, -100); rect.sizeDelta = new Vector2(88, 140);
             var labelObject = new GameObject("Time stop label", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
             labelObject.transform.SetParent(icon.transform, false);
-            var label = labelObject.GetComponent<TextMeshProUGUI>();
+            var label = labelObject.GetComponent<TextMeshProUGUI>().ForCampaign();
             var config = Resources.Load<ApothecaryUIConfig>("ApothecaryUIConfig");
             if (config != null && config.font != null) label.font = config.font;
             label.text = "시간 정지"; label.fontSize = 16; label.color = new Color(.96f, 1f, .88f);

@@ -99,7 +99,7 @@ namespace Vampire
         TextMeshProUGUI BubbleText(string name, float size, Color tint, TextAlignmentOptions alignment)
         {
             var rect = AugmentPanelTheme.Rect(name, bubble);
-            var label = rect.gameObject.AddComponent<TextMeshProUGUI>();
+            var label = rect.gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();
             TrainingUITheme.Text(label, size, tint);
             label.enableWordWrapping = false;
             label.alignment = alignment;
@@ -248,7 +248,7 @@ namespace Vampire
                 }
                 left += width + 17;
             }
-            float bodyWidth = Mathf.Clamp(action.GetPreferredValues(line, 1000, 100).x, 205, 360);
+            float bodyWidth = Mathf.Clamp(action.GetPreferredValues(CampaignLanguage.Translate(line), 1000, 100).x, 205, 360);
             float bodyEnd = left + bodyWidth;
             float end = bodyEnd;
             if (move)

@@ -82,8 +82,8 @@ namespace Vampire
         {
             if(settingsDraft==null)BeginSettings();
             SyncKeyboardEditing();
-            string[] tabs={"그래픽","사운드","키보드","편의 기능","게임 메뉴"};
-            for(int i=0;i<5;i++){int n=i;SettingsButton(content,tabs[i],.062f,.704f-i*.104f,.237f,.791f-i*.104f,()=>{Tab=n;message="";Render();},false,true,Tab==i).name="Settings category "+i;}
+            string[] tabs={"그래픽","사운드","키보드","편의 기능","게임 메뉴","언어 / Language"};
+            for(int i=0;i<tabs.Length;i++){int n=i;SettingsButton(content,tabs[i],.062f,.704f-i*.104f,.237f,.791f-i*.104f,()=>{Tab=n;message="";Render();},false,true,Tab==i).name="Settings category "+i;}
             var section=RecordShape("Settings section",content,.261f,.151f,.663f,.628f,RecordGold,true,15);
             section.insetColor=new Color(1,.95f,.84f);section.transform.SetSiblingIndex(2);
             var heading=Label(content,Tab==0?"디스플레이":Tab==2?"키보드 설정":tabs[Tab],.292f,.776f,.88f,.830f,27);heading.color=RecordInk;heading.alignment=TextAlignmentOptions.MidlineLeft;
@@ -122,6 +122,14 @@ namespace Vampire
                 SettingChoice("다른 창으로 이동 시 음소거",OnOff(settingsDraft.muteOnFocusLoss),3,()=>settingsDraft.muteOnFocusLoss=!settingsDraft.muteOnFocusLoss);
                 Label(content,"모든 버튼은 터치로도 사용할 수 있습니다.",.30f,.29f,.89f,.35f,18);
             }
+            else if(Tab==5)
+            {
+                Label(content,"게임에 사용할 언어를 선택하세요.",.30f,.61f,.89f,.70f,24);
+                bool en = CampaignLanguage.IsEnglish;
+                SettingsButton(content,"한국어",.34f,.45f,.57f,.55f,()=>SelectLanguage(false),!en,true,!en).name="Language Korean";
+                SettingsButton(content,"English",.62f,.45f,.85f,.55f,()=>SelectLanguage(true),en,true,en).name="Language English";
+                Label(content,"선택한 언어는 즉시 저장됩니다.",.30f,.32f,.89f,.40f,18);
+            }
             else
             {
                 SettingsButton(content,level!=null?"계속하기":"이전 화면",.37f,.66f,.84f,.73f,()=>
@@ -136,8 +144,11 @@ namespace Vampire
             }
             Label(content,message,.28f,.161f,.90f,.205f,16).color=RecordInk;
             SettingsButton(content,level!=null?"계속하기":"뒤로",.28f,.073f,.47f,.147f,CancelSettings).name="Settings resume";
-            SettingsButton(content,Tab==2?"키 설정 초기화":"기본값",.50f,.073f,.69f,.147f,()=>{if(Tab==2){settingsDraft.keyboard=KeyboardBindingValues.Defaults();selectedKeyboardKey=KeyCode.Space;keyboardGroup=0;keyboardSlot=0;}else{settingsDraft=GamePreferences.Defaults();GamePreferences.PreviewAudio(settingsDraft);GamePreferences.PreviewAugmentVfx(settingsDraft.augmentVfxOpacity);}message="적용을 누르면 기본 설정을 저장합니다.";Render();}).name="Settings reset";
-            SettingsButton(content,"적용",.72f,.073f,.91f,.147f,ApplySettings,true).name="Settings apply";
+            if(Tab!=5)
+            {
+                SettingsButton(content,Tab==2?"키 설정 초기화":"기본값",.50f,.073f,.69f,.147f,()=>{if(Tab==2){settingsDraft.keyboard=KeyboardBindingValues.Defaults();selectedKeyboardKey=KeyCode.Space;keyboardGroup=0;keyboardSlot=0;}else{settingsDraft=GamePreferences.Defaults();GamePreferences.PreviewAudio(settingsDraft);GamePreferences.PreviewAugmentVfx(settingsDraft.augmentVfxOpacity);}message="적용을 누르면 기본 설정을 저장합니다.";Render();}).name="Settings reset";
+                SettingsButton(content,"적용",.72f,.073f,.91f,.147f,ApplySettings,true).name="Settings apply";
+            }
             KeyboardConflict();
             if(confirmingDisplay)
             {
@@ -157,6 +168,12 @@ namespace Vampire
                 SettingsButton(content,"취소 / ESC",.28f,.30f,.48f,.39f,()=>{pendingSessionAction=null;Render();});
                 SettingsButton(content,"확인",.52f,.30f,.72f,.39f,ConfirmSessionAction,true);
             }
+        }
+        void SelectLanguage(bool english)
+        {
+            CampaignLanguage.SetEnglish(english);
+            message="";
+            Render();
         }
         void RequestSessionAction(string action){pendingSessionAction=action;Render();}
         void ConfirmSessionAction()

@@ -1,0 +1,13 @@
+게임에 사용할 언어를 선택하세요.	Choose your game language.
+선택한 언어는 즉시 저장됩니다.	Your language is saved immediately.
+다시 피어나다	Bloom Again
+증기 폭발!	Steam Burst!
+멈춰!	Freeze!
+각성!	Awakened!
+메아리!	Echo!
+가득!	Full!
+든든!	Guarded!
+시간 정지	Time Stop
+조준 / 충전	Aim / Charge
+강화	Upgrade
+획득	Acquire

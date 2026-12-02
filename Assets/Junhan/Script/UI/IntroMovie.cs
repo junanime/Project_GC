@@ -31,6 +31,8 @@ namespace Vampire
         long lastFrame = -1;
         bool finished, started, focusPaused;
         const float DoublePressWindow = 3;
+        // The last two seconds crossfade to a recording of the Korean menu.
+        const double TitleScreenStartSeconds = 36.0;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         static void ResetSession() { current = null; attempted = false; releaseFrame = -1; }
@@ -187,6 +189,11 @@ namespace Vampire
                 Failed(player, "Preparation timed out.");
             else if (started && !ConfirmationOpen && !focusPaused)
             {
+                if (CampaignLanguage.IsEnglish && player.time >= TitleScreenStartSeconds)
+                {
+                    Finish();
+                    return;
+                }
                 if (player.frame != lastFrame) { lastFrame = player.frame; lastProgress = now; }
                 if (now - lastProgress > Mathf.Max(5, settings.timeoutSeconds)) Failed(player, "Playback stopped progressing.");
             }

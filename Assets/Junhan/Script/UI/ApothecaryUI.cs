@@ -563,7 +563,7 @@ namespace Vampire
         }
         TextMeshProUGUI Label(Transform parent,string text,float x,float y,float r,float t,float size)
         {
-            var label=Rect(text,parent,x,y,r,t).gameObject.AddComponent<TextMeshProUGUI>();
+            var label=Rect(text,parent,x,y,r,t).gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();
             label.font=runtimeFont!=null?runtimeFont:Config.font;label.text=text;label.fontSize=size;label.color=Ink;
             label.alignment=TextAlignmentOptions.Center;label.raycastTarget=false;label.enableAutoSizing=true;label.fontSizeMin=size*.8f;label.fontSizeMax=size;
             return label;

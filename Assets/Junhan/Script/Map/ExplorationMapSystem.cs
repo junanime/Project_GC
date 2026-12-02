@@ -99,7 +99,7 @@ namespace Vampire
             if(marker.GetComponent<ColonBossHabitat>()==null)return;
             image.color=marker.FullMapColor;
             var t=image.transform.Find("Encounter state");
-            if(t==null){var go=new GameObject("Encounter state",typeof(RectTransform),typeof(Text));go.transform.SetParent(image.transform,false);t=go.transform;
+            if(t==null){var go=new GameObject("Encounter state",typeof(RectTransform),typeof(Vampire.CampaignLegacyText));go.transform.SetParent(image.transform,false);t=go.transform;
                 var label=go.GetComponent<Text>();label.font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");label.alignment=TextAnchor.MiddleCenter;label.fontSize=14;label.raycastTarget=false;
                 var outline=go.AddComponent<Outline>();outline.effectColor=new Color(.15f,.06f,.07f);outline.effectDistance=new Vector2(1,-1);
                 var rect=(RectTransform)t;rect.anchorMin=rect.anchorMax=new Vector2(1,1);rect.sizeDelta=new Vector2(18,18);}

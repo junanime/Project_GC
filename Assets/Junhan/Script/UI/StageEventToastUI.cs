@@ -165,7 +165,7 @@ namespace Vampire
         private static Text Label(string name, Transform parent, Vector2 position, Vector2 size, int fontSize)
         {
             var rect = StageEventCornerUI.Rect(name,parent,Vector2.zero,position,size);
-            var text = rect.gameObject.AddComponent<Text>();
+            var text = rect.gameObject.AddComponent<Vampire.CampaignLegacyText>();
             text.font = Resources.Load<Font>("TrainingUI/Cafe24Ssurround");
             text.fontSize = fontSize; text.alignment = TextAnchor.MiddleCenter; text.raycastTarget = false;
             text.horizontalOverflow = HorizontalWrapMode.Wrap; text.verticalOverflow = VerticalWrapMode.Truncate;

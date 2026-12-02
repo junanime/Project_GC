@@ -1,0 +1,296 @@
+보스 소환 제단	Boss Altar
+24시간의 사투	24 Hours to Survive
+변비왕	King of Constipation
+도넛플라밍고	Donut Flamingo
+바게트상어	Baguette Shark
+푸딩바다사자	Pudding Sea Lion
+밤송이고슴도치	Chestnut Hedgehog
+멜론바다거북	Melon Sea Turtle
+배매너티	Pear Manatee
+변비왕의 지팡이 열쇠	The King's Staff Key
+봉인을 풀 열쇠	Key to the Seal
+바닥에 꽂힌 지팡이 열쇠를 주워 좌측 하단 자물쇠로 가져가세요	Pick up the staff key and take it to the lock in the lower left.
+열쇠를 얻었습니다	Key Acquired
+좌측 하단 자물쇠 앞에서 상호작용하세요	Interact with the lock in the lower left.
+왕의 봉인	Royal Seal
+떨어진 지팡이 열쇠를 먼저 주워주세요	Pick up the fallen staff key first.
+변비왕이 가진 지팡이 열쇠가 필요합니다	You need the King's staff key.
+출구가 열렸습니다	Exit Open
+구멍 앞에서 상호작용하면 데모 탐험을 마칩니다	Interact at the opening to finish the demo expedition.
+대변 배출	Bowel Movement
+바람을 거슬러 이동하거나 옆 통로로 피하세요	Move against the wind or take a side passage.
+수분 흡수	Water Absorption
+촉촉한 길을 따라 마른 바닥을 피하세요	Stay on damp paths to avoid dry ground.
+찌꺼기 대이동	Debris Rush
+굴러오는 찌꺼기를 부숴 길을 여세요	Break the rolling debris to clear a path.
+잔여 영양분 노출	Exposed Nutrients
+영양분에 다가가 상호작용해 획득하세요	Approach a nutrient and interact to collect it.
+동글 똥알	Dung Pellet
+검은콩 반질이	Glossy Black Bean
+한바퀴 똥말이	Dung Swirl
+표고 갓둥이	Shiitake Cap
+호두 주름이	Wrinkled Walnut
+갈라진 똥돌	Cracked Dungstone
+양배추 겹겹이	Layered Cabbage
+세층 똥탑	Triple Dung Stack
+꼬투리 아기콩	Baby Pea
+혀와 이빨 건너기	Crossing the Teeth
+진행 중인 이벤트	Active Event
+조작 안내	Controls
+입천장에 매달리면 이동·대시 방향이 반대예요	Movement and dashes reverse on the roof of the mouth.
+윗니가 내려옵니다! 치아 사이 틈이나 혀로 피하세요	Teeth closing! Dodge into a gap or onto the tongue.
+커피수혈 · 커피콩이 도는 몬스터를 주의하세요	Coffee Infusion · Watch for enemies with orbiting coffee beans.
+혀와 이빨 사이를 건너려면 가장자리에서 건너편을 향해 대시하세요	Dash from the edge to cross between the tongue and the teeth.
+꿀꺽 이벤트 · 음식 몬스터가 몰려옵니다!	꿀꺽! · Food monsters incoming!
+협곡에 물이 차오르고 있습니다!	The canyon is flooding!
+몸의 주인이 음식을 삼키려 합니다!	Your host is about to swallow!
+꿀꺽! · 스테이지 1로 이동합니다	꿀꺽! · Entering Stage 1
+혀 위에서 음식 몬스터를 피하세요	Dodge the food monsters on the tongue.
+윗니가 닫힙니다! 혀 안쪽으로 이동하세요	Teeth closing! Move toward the center of the tongue.
+끝까지 살아남았어요	You survived!
+소용돌이에 잡히면 대시로 빠져나오세요	Caught in a whirlpool? Dash out!
+이빨 위는 안전해요!	You're safe on the teeth!
+혀가 뜨거워요! 이빨로 대피하세요!	Tongue on fire! Get to a tooth!
+혀가 식을 때까지 이곳에서 버티세요	Stay here until the tongue cools.
+민트색 표시로 이동한 뒤 이빨 쪽으로 대시!	Reach the mint marker, then dash toward a tooth!
+보스 추격 구멍 · 스페셜 스테이지 준비 중	Boss Chase · Special stage in development
+탈출구 · 탐험 완료	Exit · Expedition Complete
+대장 배경을 불러오지 못했습니다. 메인 화면으로 돌아갑니다.	Couldn't load the Colon background. Returning to the main menu.
+대장 필드 준비에 실패했습니다. 메인 화면으로 돌아갑니다.	Couldn't prepare the Colon. Returning to the main menu.
+대장 탐험 시작	Entering the Colon
+거주지·왕좌의 보스는 일찍 깨울수록 체력이 낮아요	Wake bosses at their habitats or throne early to face them at lower HP.
+보급 캡슐이 드랍되었습니다!	Supply Capsule Landed!
+잠시 후 보급 캡슐이 드랍됩니다!	Supply Capsule Incoming!
+보스 선택 · 테스트	Boss Select · Test
+상대할 보스를 선택하세요	Choose a boss to challenge.
+롤케이크 달팽이	Roll Cake Snail
+데니쉬롤 소라게	Danish Roll Hermit Crab
+레몬 마들렌 가리비	Lemon Madeleine Scallop
+탕후루 헤라클레스	Tanghulu Hercules Beetle
+우동 말미잘	Udon Anemone
+선택 소환한 판은 랭킹에 등록되지 않습니다.	Runs with a manually summoned boss are unranked.
+취소 / ESC	Cancel / ESC
+보스	Boss
+수상한 아저씨	Mysterious Stranger
+엘리트 자판기	Elite Vending Machine
+구강	Mouth
+대장	Colon
+위장	Stomach
+조작 연습을 준비하고 있어요…	Preparing practice…
+조작 연습  ·  위장	Practice  ·  Stomach
+대장으로 이동 중…	Entering the Colon…
+STAGE 02  ·  대장	STAGE 02  ·  COLON
+위장으로 이동 중…	Entering the Stomach…
+STAGE 01  ·  위장	STAGE 01  ·  STOMACH
+구강으로 이동 중…	Entering the Mouth…
+STAGE 00  ·  구강	STAGE 00  ·  MOUTH
+다음 스테이지로 가는 힘을 가로채는 변비왕!	The King is stealing your power between stages!
+처음 선택한 무기와 유물은 지켰어요	Your starting weapon and relic are safe.
+증강	Augments
+스킬 강화	Skill Upgrades
+추가 장비	Extra Gear
+변비왕에게 성장 에너지를 빼앗겼어요…	The King has drained your growth energy…
+위장 연습장을 준비하고 있어요…	Preparing the Stomach practice area…
+구강 진입과 필드 이벤트를 준비하고 있습니다…	Preparing the Mouth and its field events…
+대장 진입과 필드 오브젝트를 준비하고 있습니다…	Preparing the Colon and its field objects…
+위장과 필드 오브젝트를 준비하고 있습니다…	Preparing the Stomach and its field objects…
+필드 준비에 실패했습니다. 메인 화면으로 돌아갑니다.	Couldn't prepare the field. Returning to the main menu.
+연습을 다시 준비하려면 출전 준비로 돌아가 주세요.	Return to Loadout to restart practice.
+스테이지 진입에 실패했습니다. 메인 화면으로 돌아갑니다.	Couldn't enter the stage. Returning to the main menu.
+필드 배치 완료 · 출전 준비 완료	Field Ready · Ready to Deploy
+TIP   캐릭터와 시작 침은 따로 선택할 수 있어요.	TIP   Choose your character and starting needle separately.
+몰려오는 적 사이로 대시해 길을 여세요.	Dash through gaps in the swarm.
+적을 처치하고 떨어진 골드를 모으세요.	Defeat enemies and collect the gold they drop.
+바닥의 위산 웅덩이 밖으로 이동하세요.	Step out of the acid pools.
+톡톡의 볼이 부풀면 파도 옆으로 피하세요.	When Pop's cheeks puff up, sidestep the wave.
+꾸룩이 박수치면 바뀌는 방향을 살피세요.	Watch the flow change when Rumble claps.
+빨라진 적과 거리를 벌리세요.	Keep your distance from the faster enemies.
+거품 안에 들어가 피해를 피하세요.	Get inside a bubble to avoid damage.
+위산이 분비되고 있습니다!	Stomach Acid Rising!
+곧 나타나는 거품 속으로 들어가세요.	Enter a bubble as soon as it appears.
+10초 후 착지할 보급 캡슐의 위치를 확인하세요.	Watch where the capsule will land in 10 seconds.
+지도에서 캡슐을 찾아 상호작용하세요.	Find the capsule on the map and interact with it.
+위로 이동해 차오르는 위산을 피하세요.	Move up to escape the rising acid.
+도전 성공	Challenge Clear
+보상을 하나 선택하세요	Choose a reward.
+과충전 보상 상자 도착!	Overcharge Chest Arrived!
+보상 상자 도착!	Reward Chest Arrived!
+보상 상자 열기	Open the reward chest.
+혈전 오른쪽 상자에 다가가세요	Approach the chest to the right of the clot.
+보상 없이 귀환 · 혈전 구멍이 열렸어요	No reward · The exit is open.
+도전 완료 · 혈전 구멍이 열렸어요!	Challenge clear · The exit is open!
+도전 중 · 지금 귀환할 수도 있어요	Challenge in progress · You may leave early.
+원래 필드로 돌아가기	Return to the field.
+화살표가 가리키는 혈전으로 이동하세요	Follow the arrow to the clot.
+출구	Exit
+보상	Reward
+과충전 성공!  ·  격화 혈전	Overcharge Complete! · Empowered Clot
+입장  ·  클리어하면 스킬 보상과 추가 상자를 받아요	Enter and clear for a skill reward and an extra chest.
+열린 혈전 구멍에 다가가세요  ·  클리어 보상에 상자 추가	Approach the open clot. Clear it for an extra chest.
+일반 입장	Normal Entry
+구멍 근처에서 일반 입장	Approach the opening for normal entry.
+혈전 과충전  ·  추가 보상	Clot Overcharge · Extra Rewards
+과충전 시작	Start Overcharge
+원 안으로 돌아오세요  ·  범위 밖에서는 집계가 멈춰요	Return to the ring. Kills only count inside.
+원 안에서 처치하세요  ·  이번 대시 남은 {0}초	Score kills in the ring · {0}s left on this dash.
+5초가 지났어요  ·  [{0}] 대시로 재도전	Time's up · Dash [{0}] to try again.
+[{0}] 대시 후 5초 안에 처치하세요	Dash [{0}], then score kills within 5s.
+혈전 과충전 중  ·  {0}/{1}마리	Overcharging · {0}/{1} kills
+혈전	Blood Clot
+액티브 효과 중 {0}마리 처치	Defeat {0} enemies while your skill is active
+대시 한 번 후 {0}초 안에 {1}마리 처치	After one dash, defeat {1} enemies within {0}s
+몬스터 {0}마리 처치	Defeat {0} enemies
+위산 슬라임\n{0} / {1}~{2}	Acid Slimes\n{0} / {1}–{2}
+남은 시간\n{0}초	Time Left\n{0}s
+성공!\n최종 {0}마리	Success!\n{0} slimes left
+실패\n최종 {0}마리\n목표 {1}~{2}	Failed\n{0} left · Target {1}–{2}
+산도 조절	Acid Balance
+위산 농도 조절	Balance the Acid
+시간 종료 시 슬라임을 {0}~{1}마리 남기세요  ·  현재 {2}마리	Leave {0}–{1} slimes alive when time runs out · Now {2}
+위산으로 유인	Acid Lure
+몬스터를 각 위산 웅덩이로 {0}마리씩 유인하세요	Lure {0} monsters into each acid pool.
+몬스터 상자였습니다!	It was a mimic!
+몬스터 처치 완료!	Monster defeated!
+수상한 상자	Suspicious Chest
+상자에서 튀어나온 몬스터를 처치하세요	Defeat the monster from the chest.
+상자의 정체를 확인하세요	Find out what's inside.
+골드 수집	Gold Rush
+경험치 수집	XP Hunt
+소화파 반사	Reflect the Wave
+거울 끝을 공격해 빛줄기를 수신기에 연결하세요	Strike the ends of the mirrors to direct the beam into the receiver.
+자폭 돌진	Explosive Rush
+몬스터를 처치하거나 자폭을 유도하세요  ·  {0}/{1}마리	Defeat enemies or bait their blasts · {0}/{1}
+음식물 낙하	Falling Food
+마지막 낙하 경고 원을 벗어나세요	Get clear of the final landing zone.
+꽝	Empty
+몬스터	Monster
+혈전 도전	Clot Challenge
+방의 목표를 완료하세요	Complete the room objective.
+순간이동 저격수	Teleporting Snipers
+저격수 소탕	Sniper Sweep
+조준선을 피하며 저격수를 모두 처치하세요  ·  남은 {0}마리	Dodge the sightlines and defeat all snipers · {0} left
+와작!	와작!
+치아 사이 빈틈이나 혀로 피하세요	Dodge into a gap between the teeth or onto the tongue.
+한입 들어온다!	Incoming Bite!
+떨어지는 음식의 그림자 밖으로 피하세요	Get clear of the falling food's shadow.
+물이 들어온다!	Incoming Water!
+치아에 올라 물살에 덜 밀리세요	Climb onto a tooth to resist the current.
+커피수혈!	Coffee Infusion!
+커피콩이 도는 빠른 적과 거리를 벌리세요	Keep away from enemies with orbiting coffee beans.
+탄산 보호막!	Soda Shields!
+적의 거품을 침으로 세 번 맞혀 터뜨리세요	Pop each bubble with three needle hits.
+에취!	에취!
+치아에 올라 재채기 바람에 덜 밀리세요	Climb onto a tooth to resist the gust.
+혀가 뒤집힌다!	Tongue Flip!
+입천장에서는 이동이 반대예요 · 박쥐를 모두 잡으세요	Controls reverse on the palate. Defeat all bats.
+딸꾹!	딸꾹!
+적들이 떠 있는 동안 빈 길로 이동하세요	Find an opening while the enemies are airborne.
+칫솔 청소!	Toothbrush Sweep!
+세 번 지나가는 칫솔의 예고선 밖으로 피하세요	Stay outside the three marked sweep lines.
+풍선껌 보물배송!	Bubblegum Delivery!
+풍선을 터뜨려 떨어지는 상자를 챙기세요	Pop the balloon and collect its chest.
+벌꿀집 발견!	Honeycomb Found!
+꿀에 모인 적들을 한꺼번에 처치하세요	Strike the enemies gathering at the honeycomb.
+짠맛!	Salty!
+몰려오는 소금결정 무리를 쓰러뜨리세요	Cut through the incoming salt crystals.
+신맛!	Sour!
+레몬을 밟아 가까운 치아로 건너가세요	Step on a lemon to bounce to the nearest tooth.
+쓴 한입!	Bitter Bite!
+쓴맛 조각을 먹고 잠시 버텨 회복하세요	Eat a bitter shard, then hold out to heal.
+구강 수호대!	Mochi Guards!
+수호대를 지켜 혀 점프대까지 호위하세요	Escort the guard to the tongue's springboard.
+충치 치료 시작	Cavity Treatment
+빛나는 치아 곁에서 싸워 치료를 끝내세요	Fight beside the glowing tooth until treatment is complete.
+입천장 전투	Palate Battle
+이동·대시 방향이 반대예요! 박쥐 10마리를 처치하세요	Controls reverse! Defeat all 10 bats.
+입천장 탈출!	Palate Cleared!
+혀로 안전하게 내려갑니다	Dropping safely back to the tongue.
+입천장에 거꾸로 매달렸다가 날개를 펴고 날아오는 박쥐.	A bat that hangs upside down from the palate before swooping in.
+줄무늬 사탕	Striped Candy
+구미 곰	Gummy Bear
+말랑 찹쌀떡	Soft Mochi
+초코 샌드	Chocolate Sandwich
+쿠키 조각	Cookie Crumb
+면발 뭉치	Noodle Bundle
+구강에 들어온 음식 조각. 입안의 환경 이벤트를 이용해 처치할 수 있습니다.	Bits of food in the mouth. Use field events to defeat them.
+쓴 한입 · 잠깐 느려진 뒤 체력 회복	Bitter Bite · Briefly slows you, then restores HP
+미니보스 거주지 발견	Mini-Boss Habitat Found
+잠든 보스	Sleeping Boss
+왕의 변기가 역류합니다	The Royal Throne Overflows
+변비왕이 나타나면 탄막 사이로 피하세요.	Dodge between volleys when the King appears.
+변비왕 등장	The King Appears
+변비왕을 처치하고 지팡이 열쇠를 챙기세요.	Defeat the King and collect the staff key.
+변비왕 · 1페이즈	King of Constipation · Phase 1
+변비왕 · 2페이즈	King of Constipation · Phase 2
+변비왕이 깨어납니다	The King Awakens
+왕의 변기가 역류하고 있습니다	The royal throne is overflowing.
+왕의 수압 상승 · 잠시 무적	Water pressure rising · Briefly invulnerable
+진상품 운반 몬스터를 처치해 회복을 막으세요	Defeat the tribute bearers to stop the King healing.
+필수 최종보스 · 지팡이 열쇠로 출구 봉인 해제	Final boss · Use the staff key to unseal the exit.
+진상품을 막으세요	Intercept the tribute!
+운반 몬스터가 왕에게 닿으면 체력을 회복합니다	Tribute bearers heal the King if they reach him.
+변비왕 · 필수 최종보스	King of Constipation · Final Boss
+부채꼴 2연사와 되감기는 휴지를 조심하세요	Watch for double fan volleys and rewinding toilet paper.
+보스 위치 · 변비왕 소환	Boss Location · Summon the King
+보스 위치	Boss Location
+롤팽이	Rollsnail
+데니카니	Danishclaw
+마리비	Madelina
+탕뎅이	Tanghubeetle
+후루미	Udonemone
+방향 뒤집기 {0}/5	Reverse Direction {0}/5
+회복 저지!	Stop the Heal!
+영양분 · 상호작용 시 체력 회복	Nutrient · Interact to restore HP
+영양분 · 상호작용 시 경험치	Nutrient · Interact to gain XP
+데모버전은 스테이지 1까지만 공개됩니다!	The demo ends after Stage 1!
+대장 탐험 완료	Colon Expedition Complete
+변비왕의 봉인이 풀렸습니다!	The King's seal is broken!
+대장 탐험을 완료했습니다!	You've completed the Colon!
+플레이해 주셔서 감사합니다.	Thanks for playing.
+출전준비로 돌아가기	Return to Loadout
+{0}의 흔적	Traces of {0}
+선택 미니보스 토벌 {0}/6 · 전부 처치할 필요는 없습니다	Optional mini-bosses defeated: {0}/6
+엘리트 {0}	Elite {0}
+{0} · 엘리트	{0} · Elite
+꿀꺽 이벤트 · {0}초만 더 버티세요!	꿀꺽! · Survive {0}s more!
+이빨로 대피하세요!   {0}초	Get to a tooth!   {0}s
+충치 치료 완료!	Cavity Healed!
+{0}/3 · 몬스터 생성 종료 · 회복과 경험치 획득	{0}/3 · Spawns stopped · HP and XP gained
+혀와 아랫니를 탐험하세요 · 가장자리 대쉬로 점프 · 충치 치료 {0}/3	Explore the tongue and teeth · Dash from edges · Cavities healed {0}/3
+{0} · 가까이서 상호작용하면 전투 시작	{0} · Interact nearby to start the fight
+{0}의 거주지	{0}'s Habitat
+{0} · 전투 중	{0} · In Combat
+{0} · 처치 완료	{0} · Defeated
+{0} · 소환 {1}등급	{0} · Summon Tier {1}
+혈전  ·  {0}	Blood Clot · {0}
+격화 혈전  ·  {0}	Empowered Clot · {0}
+{0}  ·  중도 귀환 가능	{0} · You may leave early
+원 안에서 {0}	Inside the ring: {0}
+{0}  /  일반 입장	{0} / Normal entry
+{0}  /  구멍 근처에서 일반 입장	{0} / Approach for normal entry
+동전을 최대한 많이 모으세요  ·  남은 {0}초	Collect as many coins as you can · {0}s left
+경험치 보석을 최대한 많이 모으세요  ·  남은 {0}초	Collect as many XP gems as you can · {0}s left
+착지 후 폭발까지 피하세요  ·  남은 {0}초	Dodge the falling food and its blast · {0}s left
+바닥의 경고 원을 피하세요  ·  남은 {0}초	Stay outside the warning circles · {0}s left
+제산 반응 발생	Antacid Reaction
+마리	Monsters
+동전	Coins
+경험치 보석	XP Gems
+꽝입니다!	Empty!
+진짜 보상입니다!	You found the real reward!
+미믹이었습니다!	It was a mimic!
+미믹 처치 완료!	Mimic defeated!
+부스러기 잠수복 · 다음 스테이지	Crumb Diving Suit · Next Stage
+빛나는 매듭을 터치!	Tap the glowing knot!
+터치!	Tap!
+매듭	Knot
+탈출 {0} / {1}	Escape {0} / {1}
+이벤트가 시작됐습니다!	An event has begun!
+산성역류파도	Soda Wave
+연동운동기류	Peristaltic Wave
+커담타임	Coffee Infusion
+스테이지	Stage
+상자 하나에 다가가 [{0}]로 여세요	Approach a chest and press [{0}] to open it.
+오른쪽	Right
+왼쪽	Left
+고유 탄막 3발 · 3초 은신 후 외곽 경고 1초 순간이동 · 고유 필드 스킬	Fires three shots, vanishes for 3s and teleports after a 1s warning. Each chameleon has a signature field skill.

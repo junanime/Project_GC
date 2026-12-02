@@ -1,0 +1,528 @@
+고귀 증강: {0}	Noble Augment: {0}
+특수 증강: {0}	Special Augment: {0}
+{0} · 오리지널 강화	{0} · Signature Upgrade
+{0} · 수치 강화	{0} · Stat Upgrade
+강화 등급: {0}	Upgrade grade: {0}
+퀘스트 보상 · 강화 불가	Quest reward · Cannot be upgraded
+최초 획득 · 오리지널 Lv.0/9	New acquisition · Signature Lv.0/9
+오리지날 완성 · 전설 70% / 지존 30%	Signature complete · 70% Legendary / 30% Supreme
+이 항목 {0} → {1}/3	Upgrade rank {0} → {1}/3
+오리지널 Lv.{0} → {1}/9	Signature Lv.{0} → {1}/9
+기본 침	Basic Needle
+침샷건	Shotgun Needle
+특수증강	Special Augment
+폭발침	Explosive Needle
+귀환침	Returning Needle
+고귀 증강	Noble Augment
+조건부 일반증강	Conditional Basic Augment
+고귀 연계 특수증강	Noble-linked Special Augment
+[{0} 연계 일반증강]	[{0} · Linked Basic Augment]
+[{0} 연계 특수증강]	[{0} · Linked Special Augment]
+적중 시 4초 씨앗. 3중첩이면 소모하여 2 거리 내 다른 적에게 침 피해의 40% 가지 추가타.	Hits plant a seed for 4s. At 3 stacks it sprouts, striking another enemy within 2 units for 40% needle damage.
+적중 시 25% 확률로 3초 화상. 1초마다 최대 체력 0.8% 피해, 기본 3중첩. 보스 틱 피해는 부여한 침 피해의 25% 상한.	Hits have a 25% chance to burn for 3s. Each stack deals 0.8% max HP per second, up to 3 stacks. Against bosses, each tick is capped at 25% of the triggering hit.
+적을 둔화시키고 4회 적중 시 빙결합니다. 즉시 빙결에 실패할 때마다 다음 공격의 빙결 확률이 올라갑니다. 빙결된 적은 다음 침 피해가 증가하며, 보스는 빙결 대신 둔화됩니다.	Slow targets and freeze them by the fourth hit. Each failed freeze raises the next hit's freeze chance. Frozen enemies take more damage from the next needle. Bosses are slowed.
+공유 침 공격 속도 +10%, 피해량 +8%, 투사체 속도 +12%.	Shared needles gain 10% attack speed, 8% damage and 12% projectile speed.
+적중 시 반경 1 충격파: 침 피해 35%와 넉백. 플레이어당 발동 간격 0.5초. 추가타로 재발동하지 않음.	Hits create a radius-1 shockwave that pushes enemies back for 35% needle damage. Triggers once per 0.5s. Secondary hits cannot trigger it.
+현재 보유한 특수/고귀 증강 중 강화 가능한 대상이 없습니다.	None of your Special or Noble Augments can be upgraded.
+현재 적용 가능한 일반 증강이 없습니다.	No Basic Augments are available.
+현재 보유한 특수증강 중 강화 가능한 조건부 일반증강이 없습니다.	None of your Special Augments can unlock a linked Basic Augment.
+현재 보유한 고귀 증강 중 강화 가능한 조건부 특수증강이 없습니다.	None of your Noble Augments can unlock a linked Special Augment.
+유도침의 적 탐지 범위 +14%	Target detection range +14%.
+중첩당 받는 피해 증가 효과 +10%	Vulnerability per stack +10%.
+비행 거리당 피해 증가 효과 +12%	Damage gained per unit traveled +12%.
+거리 피해 증가 상한 +10%	Distance damage cap +10%.
+표식 소모 시 추가 피해 효과 +12%	Damage for consuming a mark +12%.
+중첩당 공격 속도 증가 효과 +10%	Attack speed per stack +10%.
+두 배!	×2!
+부활!	Revived!
+침술 숙련	Acupuncture Mastery
+급소 감각	Weak Spot Sense
+깊은 자침	Deep Needling
+빠른 손놀림	Quick Hands
+연속 시술	Rapid Treatment
+침 가속	Needle Acceleration
+침 무게 조절	Needle Balance
+침끝 연마	Honed Tip
+장침 제작	Long Needle
+침 확대	Broad Needle
+다침술	Multineedle Technique
+손목 강화	Wrist Training
+체력 단련	Endurance Training
+재생력	Regeneration
+면역 안정	Immune Balance
+회피 본능	Evasive Instinct
+가벼운 몸	Light Foot
+순간 판단	Quick Thinking
+여분 기력	Reserve Stamina
+긴급 회피	Emergency Escape
+무균 시술	Sterile Technique
+농축 약효	Concentrated Medicine
+경험 흡수	XP Absorption
+골드 흡수	Gold Absorption
+세포 활성	Cell Activation
+금전 감각	Money Sense
+보스 해부	Boss Anatomy
+행운의 맥	Lucky Pulse
+폭심 조절	Blast Control
+파편 확산	Shrapnel Spread
+회수 숙련	Recall Mastery
+분신 숙련	Double Mastery
+분신 동조	Double Synchrony
+분신 증식	Double Growth
+침 피해 +10%	Needle damage +10%
+치명타 확률 +5%	Critical chance +5%
+치명타 피해 +15%	Critical damage +15%
+공격속도 +6%	Attack speed +6%
+투사체 속도 +12%	Projectile speed +12%
+넉백 +15%	Knockback +15%
+방어 관통 +5%	Armor penetration +5%
+사거리 +10%	Range +10%
+투사체 크기 +8%	Projectile size +8%
+투사체 +1	Projectiles +1
+발사 간격 -5%	Shot interval −5%
+최대 HP +10	Max HP +10
+정지 시 초당 회복 +0.2	HP regenerated per second while stationary +0.2
+받는 피해 감소 +5%	Damage reduction +5%
+회피율 +4%	Evasion +4%
+이동속도 +6%	Move speed +6%
+대쉬 재충전 시간 감소	Dash recharge time reduced
+대쉬 충전 +1	Dash charges +1
+대쉬 거리 +8%	Dash distance +8%
+상태이상 지속시간 +8%	Status effect duration +8%
+독/지속 피해 +10%	Poison and damage over time +10%
+경험치 획득량 +8%	XP gained +8%
+골드 획득량 +8%	Gold gained +8%
+픽업 범위 +12%	Pickup radius +12%
+골드 드롭 확률 +5%	Gold drop chance +5%
+보스 피해 +10%	Boss damage +10%
+행운 +1. 일반 -3%, 특수 +2%, 고귀 +1%	Luck +1. Basic −3%, Special +2%, Noble +1%.
+폭발 반경 +8%	Blast radius +8%
+폭발 피해 +10%	Blast damage +10%
+귀환 피해 +10%	Return damage +10%
+분신 피해 +10%	Double damage +10%
+분신 공격속도 +8%	Double attack speed +8%
+분신 +1	Doubles +1
+절박한 침끝	Desperate Needle
+플레이어 가까이에 있는 적에게 침 피해가 증가합니다.	Needles deal more damage to enemies close to you.
+한 방 회피	Second Chance
+몬스터를 100마리 처치하면 1회 피해를 무시하는 실드가 생깁니다.	Every 100 kills, gain a shield that blocks one hit.
+혈류 차단	Sealed Bloodflow
+HP 회복 판정이 발생하면 회복 대신 공격속도 스택을 얻습니다. 최대 10스택.	Healing triggers grant attack speed instead, up to 10 stacks.
+강심장	Steady Heart
+움직이지 않는 시간마다 데미지 스택이 증가합니다. 최대 10스택, 1~3배.	Standing still builds damage stacks, up to 10. Damage ranges from 1× to 3×.
+분신 혈류 연결	Shared Pulse
+분신이 적을 맞히면 본체 공격속도가 짧은 시간 동안 증가합니다.	When your double hits an enemy, briefly gain attack speed.
+다중그림자분신술	Shadow Multiplication
+분신 수가 1 증가합니다.	Gain one extra double.
+쌍침 협공	Twin Needle Assault
+본체와 분신이 같은 적을 공격하면 추가 피해를 줍니다.	Deal bonus damage when you and your double attack the same foe.
+가시 반동	Quill Recoil
+전방위 발사 시 주변 적 넉백이 증가합니다.	All-direction volleys push nearby enemies farther back.
+침가시 밀도 증가	Dense Quills
+전방위 발사 침 개수가 증가합니다.	All-direction volleys fire more needles.
+다층 가시	Layered Quills
+전방위 발사가 두 겹으로 나가지만 쿨타임이 증가합니다.	All-direction volleys fire twice, with a longer cooldown.
+약점 관통선	Piercing Line
+대물침 경로에 선이 남고, 선 위로 발사한 침 피해/속도가 증가합니다.	Heavy Needles leave a line. Needles fired along it gain damage and speed.
+과충전 억제	Charge Control
+최대 차지 시간이 줄고, 중간 차지 피해 효율이 증가합니다.	Reduce full charge time and improve damage at partial charge.
+저격 호흡	Sniper's Breath
+차지 중 피격당하지 않으면 치명타 확률이 증가합니다.	Avoid damage while charging to increase critical chance.
+점막 궤도 윤활	Smooth Orbit
+궤도 속도가 증가하고, 같은 적 재타격 간격이 감소합니다.	Increase orbit speed and shorten the delay between hits on the same foe.
+궤도 반전	Reverse Orbit
+일정 시간마다 궤도 진행 방향이 반전되고, 반전 직후 피해가 증가합니다.	Periodically reverse orbit direction and briefly increase damage.
+궤도 확장	Wide Orbit
+무한궤도 좌우 반경과 침 속도가 증가합니다.	Widen the figure-eight orbit and increase needle speed.
+차단 표식	Block Mark
+차단된 적이 받는 피해가 증가합니다.	Time-stopped enemies take more damage.
+짧고 자주	Short and Frequent
+차단 지속시간이 감소하고 발동 주기도 감소합니다.	Shorten the time stop and its cooldown.
+길고 드물게	Long and Lasting
+차단 지속시간이 증가하고 발동 주기도 증가합니다.	Lengthen the time stop and its cooldown.
+신경 과부하	Neural Overload
+차단 종료 후 대상이 짧게 느려집니다.	Targets are briefly slowed when time resumes.
+압착 강화	Greater Compression
+압착 범위와 피해가 증가합니다.	Increase the seal's area and damage.
+압착 회수	Crushing Reprise
+압착으로 다수 처치 시 즉시 압착이 재발동됩니다.	Defeat several enemies with the seal to trigger it again immediately.
+압착균열	Compression Fracture
+장기압착 쿨타임이 감소합니다.	Reduce the seal's cooldown.
+안쪽 파동 강화	Inner Surge
+가까운 적에게 파동 피해가 증가합니다.	Waves deal more damage to nearby enemies.
+연동 회수	Tidal Recall
+파동으로 처치 시 다음 파동 쿨타임이 감소합니다.	Wave kills shorten the cooldown of the next wave.
+이중 파동	Double Wave
+위산 연동파 발생 후 작은 위산 연동파가 1회 추가 발생합니다.	Each gastric surge is followed by a smaller wave.
+점막 반격침	Counter Quills
+실드가 깨질 때 사방으로 침을 발사합니다.	Fire needles in all directions when a shield breaks.
+요새 집중	Fortress Focus
+실드 최대치일 때 피해가 증가하고, 피격 시 해제됩니다.	Gain damage at full shields. Taking a hit removes the bonus.
+방어 본능	Defensive Instinct
+실드가 없을 때 이동속도가 증가합니다.	Move faster while you have no shield.
+소화 보류	Delayed Digestion
+픽업 초기화 시 스택 일부를 보존합니다.	Keep some stacks when a pickup resets them.
+공복 감각	Hunger Sense
+최대 스택 도달 후 10초간 픽업 불가, 대신 공격력이 증가합니다.	Reaching maximum stacks blocks pickups for 10s and raises attack damage.
+공복 집중	Fasting Focus
+픽업을 안 먹은 시간이 길수록 치명타 확률이 증가합니다. 최대 30%.	The longer you go without a pickup, the more critical chance you gain, up to 30%.
+재장전 역류	Reflux Reload
+0발 상태에서 대쉬 시 2발 장전합니다.	Dash with an empty magazine to load two shots.
+탄창 확장	Extended Magazine
+최대 장전 수가 증가합니다.	Increase your maximum loaded shots.
+전술 장전	Tactical Reload
+장전속도가 증가합니다.	Reload faster.
+침 피해량 +{0}%	Needle damage +{0}%
+침 피해량 +{0}% (공유 침)	Needle damage +{0}% (shared needles)
+치명타 확률 +{0}%p	Critical chance +{0} pp
+치명타 확률 +{0}%p (공유 침)	Critical chance +{0} pp (shared needles)
+치명타 피해량 +{0}%	Critical damage +{0}%
+치명타 피해량 +{0}% (공유 침)	Critical damage +{0}% (shared needles)
+공격 속도 +{0}%	Attack speed +{0}%
+공격 속도 +{0}% (공유 침)	Attack speed +{0}% (shared needles)
+투사체 속도 +{0}%	Projectile speed +{0}%
+투사체 속도 +{0}% (공유 침)	Projectile speed +{0}% (shared needles)
+넉백 +{0}%	Knockback +{0}%
+넉백 +{0}% (공유 침)	Knockback +{0}% (shared needles)
+사거리 +{0}%	Range +{0}%
+사거리 +{0}% (공유 침)	Range +{0}% (shared needles)
+투사체 크기 +{0}%	Projectile size +{0}%
+투사체 크기 +{0}% (공유 침)	Projectile size +{0}% (shared needles)
+투사체 수 +{0}개	Projectile count +{0}
+투사체 수 +{0}개 (공유 침)	Projectile count +{0} (shared needles)
+독성 농축	Venom Concentrate
+느린 부식독	Slow-Acting Venom
+빠른 침투독	Fast-Acting Venom
+위산성 독막	Acidic Coating
+독성 점막 반응	Toxic Mucus Reaction
+독 지속 안정화	Stable Venom
+독 바늘 예열	Warm Needle
+농도 유지	Stable Concentration
+위산 독침질	Acid Dosing
+독성 잔향	Toxic Echo
+폭발 안정화	Stable Detonation
+위산 폭압	Acid Overpressure
+점막 파편	Mucus Fragments
+짧은 충격파	Short Shockwave
+저온 폭발	Cold Blast
+가스 압축	Compressed Gas
+분산 폭발	Scatter Blast
+연쇄 예열	Chain Primer
+소화 가스 반응	Digestive Gas Reaction
+후각 추적	Scent Tracking
+점막 방향감각	Mucosal Bearings
+위장 냄새 각인	Scent Imprint
+짧은 재탐색	Rapid Reacquisition
+근접 추적 보정	Close Pursuit
+원거리 추적 보정	Long Pursuit
+흔들림 억제	Steady Flight
+약점 추적	Weak Spot Tracking
+군집 추적	Crowd Tracking
+위산 냄새 잔류	Lingering Scent
+점막 절삭	Mucosal Cutter
+얇은 침끝	Fine Tip
+직선 절개	Straight Incision
+관통 경로 기억	Piercing Memory
+내벽 긁기	Wall Scraper
+깊은 찌르기	Deep Thrust
+연속 관통 감각	Piercing Rhythm
+점막 절단면	Clean Cut
+관통 회수 훈련	Pierce Training
+꿀막 유지	Lasting Glaze
+저속 표적화	Slow Targeting
+당분 굳힘	Hardened Sugar
+점착 확산	Spreading Adhesive
+꿀 흔적	Honey Trail
+무거운 당막	Heavy Glaze
+꿀침 숙성	Aged Honey
+흡혈 효율	Efficient Siphon
+얇은 혈관 탐색	Fine Vein Finder
+응고 지연	Delayed Clotting
+혈액 보존	Blood Reserve
+위장 혈류 감각	Bloodflow Sense
+혈액 농축	Blood Concentrate
+모기침 안정화	Stable Siphon
+소량 수혈	Small Transfusion
+혈액 회수	Blood Recovery
+과흡혈 억제	Siphon Control
+독 틱 피해가 12% 증가합니다.	Poison tick damage +12%.
+독 지속시간이 12% 증가합니다.	Poison duration +12%.
+독 피해 간격이 8% 감소합니다.	Poison tick interval −8%.
+독 피해가 5% 증가하고, 상태이상 피해가 5% 증가합니다.	Poison damage +5%, Status damage +5%.
+독 지속시간이 5% 증가하고, 경험치 획득량이 5% 증가합니다.	Poison duration +5%, XP gained +5%.
+독 지속시간이 6% 증가하고, 상태이상 지속시간이 6% 증가합니다.	Poison duration +6%, Status duration +6%.
+독 피해가 4% 증가하고, 치명타 확률이 3% 증가합니다.	Poison damage +4%, Critical chance +3%.
+독 지속시간이 8% 증가하고, 독 피해 간격이 3% 감소합니다.	Poison duration +8%, Poison tick interval −3%.
+독 피해가 4% 증가하고, 넉백이 6% 증가합니다.	Poison damage +4%, Knockback +6%.
+상태이상 피해가 6% 증가하고, 상태이상 지속시간이 4% 증가합니다.	Status damage +6%, Status duration +4%.
+폭발 발동 확률이 5% 증가합니다.	Blast chance +5%.
+폭발 반경이 8% 증가합니다.	Blast radius +8%.
+폭발 피해가 10% 증가합니다.	Blast damage +10%.
+넉백이 10% 증가하고, 폭발 반경이 3% 증가합니다.	Knockback +10%, Blast radius +3%.
+폭발 반경이 5% 증가하고, 상태이상 지속시간이 4% 증가합니다.	Blast radius +5%, Status duration +4%.
+폭발 피해가 15% 증가하지만, 폭발 반경이 4% 감소합니다.	Blast damage +15%, Blast radius −4%.
+폭발 피해가 18% 증가합니다.	Blast damage +18%.
+폭발 반경이 12% 증가하지만, 폭발 피해가 3% 감소합니다.	Blast radius +12%, Blast damage −3%.
+폭발 피해가 5% 증가합니다.	Blast damage +5%.
+폭발 반경이 4% 증가하고, 상태이상 지속시간이 3% 증가합니다.	Blast radius +4%, Status duration +3%.
+유도 탐지 범위가 10% 증가합니다.	Homing range +10%.
+유도 회전 속도가 10% 증가합니다.	Homing turn speed +10%.
+유도 탐지 범위가 6% 증가하고, 유도 회전 속도가 4% 증가합니다.	Homing range +6%, Homing turn speed +4%.
+유도 회전 속도가 6% 증가합니다.	Homing turn speed +6%.
+유도 회전 속도가 12% 증가하지만, 유도 범위가 3% 감소합니다.	Homing turn speed +12%, Homing range −3%.
+유도 범위가 14% 증가하지만, 유도 회전 속도가 2% 감소합니다.	Homing range +14%, Homing turn speed −2%.
+유도 회전 속도가 8% 증가합니다.	Homing turn speed +8%.
+유도 범위가 4% 증가합니다.	Homing range +4%.
+유도 범위가 8% 증가합니다.	Homing range +8%.
+유도 회전 속도가 5% 증가합니다.	Homing turn speed +5%.
+관통 횟수가 1 증가합니다.	Pierce count +1.
+침 피해가 4% 증가하고, 관통 횟수가 1 증가합니다.	Needle damage +4%, Pierce count +1.
+침 피해가 6% 증가합니다.	Needle damage +6%.
+넉백이 8% 증가하고, 관통 횟수가 1 증가합니다.	Knockback +8%, Pierce count +1.
+침 피해가 9% 증가합니다.	Needle damage +9%.
+공격속도가 5% 증가합니다.	Attack speed +5%.
+치명타 피해가 8% 증가합니다.	Critical damage +8%.
+공격속도가 4% 증가하고, 관통 횟수가 1 증가합니다.	Attack speed +4%, Pierce count +1.
+감속 지속시간이 12% 증가합니다.	Slow duration +12%.
+감속 강도가 6% 증가합니다.	Slow strength +6%.
+넉백이 8% 증가하고, 감속 지속시간이 4% 증가합니다.	Knockback +8%, Slow duration +4%.
+감속 지속시간이 8% 증가하고, 상태이상 지속시간이 4% 증가합니다.	Slow duration +8%, Status duration +4%.
+감속 지속시간이 5% 증가하고, 침 피해가 3% 증가합니다.	Slow duration +5%, Needle damage +3%.
+치명타 피해가 8% 증가하고, 감속 지속시간이 3% 증가합니다.	Critical damage +8%, Slow duration +3%.
+감속 지속시간이 5% 증가합니다.	Slow duration +5%.
+감속 강도가 4% 증가합니다.	Slow strength +4%.
+감속 지속시간이 10% 증가하고, 넉백이 4% 증가합니다.	Slow duration +10%, Knockback +4%.
+감속 지속시간이 4% 증가합니다.	Slow duration +4%.
+흡혈 회복량이 12% 증가합니다.	Life steal healing +12%.
+공격속도가 5% 증가하고, 흡혈량이 4% 증가합니다.	Attack speed +5%, Life steal +4%.
+흡혈량이 6% 증가하고, 상태이상 지속시간이 3% 증가합니다.	Life steal +6%, Status duration +3%.
+받는 피해 감소가 3% 증가하고, 흡혈량이 5% 증가합니다.	Damage reduction +3%, Life steal +5%.
+최대 체력이 증가하고, 흡혈량이 4% 증가합니다.	Max HP increased, Life steal +4%.
+침 피해가 5% 증가하고, 흡혈량이 5% 증가합니다.	Needle damage +5%, Life steal +5%.
+보스 흡혈 배율이 10% 증가합니다.	Boss life steal multiplier +10%.
+흡혈량이 4% 증가하고, 받는 피해 감소가 1% 증가합니다.	Life steal +4%, Damage reduction +1%.
+흡혈량이 8% 증가합니다.	Life steal +8%.
+흡혈량이 5% 증가하고, 받는 피해 감소가 2% 증가합니다.	Life steal +5%, Damage reduction +2%.
+[상태이상] {0}	[Status] {0}
+일반 능력 강화	Basic Ability Upgrade
+조건부 일반 능력	Conditional Basic Upgrade
+업그레이드	Upgrade
+침에 독을 묻혀 적중한 적에게 일정 시간 지속 피해를 줍니다.	Coats needles with poison, dealing damage over time to enemies hit.
+침이 적에게 적중하면 폭발을 일으켜 주변 적에게 추가 피해를 줍니다.	Needles explode on hit, dealing additional damage to nearby enemies.
+침이 발사 직후부터 적의 움직임을 따라 부드럽게 휘어집니다. 탐지 범위는 아시 약 4개 길이이며, 침의 비행 거리는 사거리 강화를 따릅니다.	Needles curve smoothly after firing to follow moving enemies within about four Ashi widths. Flight distance follows your attack range upgrades.
+침이 적을 관통하여 뒤쪽의 적까지 연속으로 공격합니다.	Needles pierce through enemies and continue hitting targets behind them.
+끈적한 침으로 적중한 적의 이동 속도를 일정 시간 감소시킵니다.	Sticky needles slow enemies for a short time on hit.
+침으로 적을 맞히면 체력을 회복합니다. 흡혈은 모든 침이 1.5초의 재사용 시간을 공유합니다.	A needle hit restores health. All needles share a 1.5-second healing cooldown.
+침이 적중한 뒤 플레이어에게 되돌아오며, 귀환 경로의 적에게 피해를 줍니다.	Needles return to the player after hitting an enemy, damaging enemies along the return path.
+대쉬 횟수가 1 증가합니다. 대쉬할 때 시작 위치에 분신을 남겨 사방으로 침을 발사합니다.	Gain 1 additional dash charge. Dashing leaves a clone at the starting point that fires needles in all directions.
+최대 체력이 1이 되고 회복할 수 없습니다. 대신 침의 피해량, 발사 수, 사거리가 크게 증가합니다.	Set maximum health to 1 and prevent healing. In exchange, greatly increases needle damage, projectile count, and range.
+플레이어를 따라다니는 분신을 생성합니다. 분신은 현재 침 능력을 기반으로 함께 공격합니다.	Creates a clone that follows the player and attacks using the current needle ability.
+플레이어 주변을 회전하는 침 결계를 생성합니다. 결계의 침에 닿은 적은 직접 피해를 받습니다.	Creates a rotating needle barrier around the player. Enemies take damage when they touch a barrier needle.
+기본 자동 공격을 중지하고, 마우스 위치를 따라 움직이는 조종 침을 생성합니다.	Stops the basic automatic attack and creates a controllable needle that follows the mouse position.
+공격 버튼을 길게 눌러 강력한 차지 침을 발사합니다. 충전할수록 피해량, 크기, 속도, 관통력이 증가합니다.	Hold the attack button to fire a powerful charged needle. The longer it charges, the more damage, size, speed, and piercing power it gains.
+침이 지나간 자리에 2초간 섬유질 선을 남깁니다.\n선을 밟은 적은 1초마다 2 피해를 받습니다.	Leaves a thin fibrous trail behind the needle for 2 seconds.\nEnemies that step on the trail take 2 damage per second.
+침에 맞은 적이 3초 동안 받는 피해가 증가합니다.\n일반 몬스터는 1중첩당 15%, 보스는 1중첩당 5% 증가하며 최대 3중첩됩니다.	Enemies hit by the needle take increased damage for 3 seconds.\nNormal monsters take 15% increased damage per stack, while boss monsters take 5% increased damage per stack, up to 3 stacks.
+침이 날아간 거리에 따라 피해량이 증가합니다.\n이동 거리 1마다 피해량이 8% 증가하며 최대 50%까지 증가합니다.	The needle deals 8% more damage per unit traveled, up to 50%.
+침에 맞은 적에게 표식을 남깁니다.\n표식이 있는 적을 다시 맞히면 표식을 소모하고 추가 피해를 줍니다.	Marks enemies hit by the needle.\nHitting a marked enemy again consumes the mark and deals bonus damage.
+침이 전방과 후방 180도 대칭 방향으로 나뉘어 발사됩니다.\n현재 보유한 침 개수를 양분하여 각각 발사하고, 발사체 개수가 1 증가합니다.	Needles are split and fired in both forward and backward directions with 180-degree symmetry.\nYour current projectile count is divided between both directions, and projectile count is increased by 1.
+12초마다 화면 안의 모든 적을 1초 동안 정지시킵니다.\n정지 시간이 유지되는 동안 새로 스폰된 적도 신경차단 상태에 들어갑니다.	Every 12 seconds, freezes all on-screen enemies for 1 second. Enemies spawned during the freeze are frozen for the remaining duration.
+독 전염	Poison Contagion
+독에 중독된 적을 처치하면 처치된 적 주변의 적들에게 독을 전염시킵니다.\n이 전설증강은 독침을 보유한 상태에서만 등장합니다.	When a poisoned enemy is killed, poison spreads to nearby enemies around it.\nThis legendary augment only appears after obtaining Venom Needle.
+20초마다 적이 밀집된 위치에 장기압착장을 생성합니다.\n압착장 안의 적은 중앙으로 끌려가며 지속 피해를 받습니다.	Every 20 seconds, creates an organ compression field at a dense enemy cluster.\nEnemies inside the field are pulled toward the center and take damage over time.
+침에 맞은 적이 죽으면 그 위치에 소화액 웅덩이를 생성합니다.\n웅덩이 위의 적은 지속 피해를 받습니다.	Enemies hit by the needle form an acid sac.\nWhen they die, they leave an acid puddle that damages enemies standing on it.
+침이 적중할 때마다 짧은 시간 동안 공격속도가 증가합니다.\n공복 스택은 최대 중첩 수까지 쌓입니다.	Each needle hit grants a temporary attack speed stack.\nHunger stacks can build up to a maximum limit.
+침이 적중한 적에게 장내균 스택을 쌓습니다.\n일정 스택 이상인 적이 죽으면 추가 경험치 구슬을 생성합니다.	Needle hits build gut bacteria stacks on enemies.\nEnemies killed with enough stacks drop extra experience gems.
+일정 주기마다 원형 위산 파동을 방출해 적에게 피해를 주고 밀어냅니다.	Periodically releases a circular gastric acid wave that damages and knocks back enemies.
+피해를 받지 않고 버티면 최대 3개의 점막 실드를 생성합니다. 실드는 피격 1회를 막습니다.	Avoid taking damage to gain up to 3 mucosal shields. Each shield blocks 1 hit.
+경험치/골드를 먹지 않는 동안 공격력, 사거리, 공격속도가 증가합니다.\n픽업을 획득하면 누적 효과가 초기화됩니다.	Gain damage, range, and attack speed while avoiding EXP and Gold.\nCollecting a pickup resets all stacks.
+침 공격이 샷건 방식으로 변경됩니다.\n최대 4발까지 장전되며, 사거리 안의 적을 향해 부채꼴로 일제 발사합니다.\n사거리는 3으로 고정되고, 대쉬 시 침 1발을 즉시 장전합니다.	Turn your needle attack into a shotgun blast.\nLoad up to 4 shots and fire a piercing spread at nearby enemies.\nRange is fixed to 3. Dashing instantly reloads 1 shot.
+전설 연계 특수증강	Legendary Linked Special Augment
+전설증강을 변형하거나 강화하는 특수증강입니다.	A special augment that modifies or strengthens a legendary augment you already own.
+최대 레벨	Max level
+한 스킬만 최대 강화 가능	Only one skill can reach max level
+분사 피해(%)	Flame breath damage (%)
+불씨 최대 보유량	Ember capacity
+상태이상 대상 추가 피해(%)	Bonus damage to affected foes (%)
+재사용 대기시간(초)	Cooldown (s)
+변신 지속시간(초)	Transformation duration (s)
+대쉬 접촉 피해	Dash contact damage
+효과 지속시간(초)	Effect duration (s)
+[상태이상]	[Status]
+현재 Lv.{0}	Current Lv.{0}
+재사용 {0}초	Cooldown {0}s
+불씨 소모형	Uses embers
+없음	None
+투사체 개수	Projectile count
+효과 없음	No effect
+귀환 상태	Returning
+빙결	Frozen
+부식	Corrosion
+기절	Stunned
+속박	Rooted
+회복 불가	Healing blocked
+장내균	Gut Flora
+중독	Poisoned
+화상	Burn
+감속	Slow
+둔화	Slow
+출혈	Bleeding
+보호막	Shield
+대쉬 쿨타임	Dash cooldown
+{0}개 보유	{0} owned
+{0}회 남음	{0} remaining
+{0}회 충전	{0} charges
+{0}초 남음	{0}s left
+암석 봉황으로 변신합니다. 대쉬 1회 즉시 충전, 충전시간 0.5초.	Become a stone phoenix. Instantly gain one dash and recharge every 0.5s.
+접촉 피해 35, 밀치기 0.6. 지속 8 → 10 → 12 → 14 → 16초. 재사용 35초.	Deal 35 contact damage and push foes 0.6 units. Duration: 8 / 10 / 12 / 14 / 16s. Cooldown: 35s.
+12초간 발사체 수·이동속도·발사체 속도 ×2.	Double projectile count, move speed and projectile speed for 12s.
+재사용 45 → 41 → 37 → 33 → 29초.	Cooldown: 45 / 41 / 37 / 33 / 29s.
+상태이상에 걸린 적에게 추가 피해를 줍니다.	Deal bonus damage to enemies with a status effect.
+추가 피해 10% → 20% → 30% → 40% → 50%.	Bonus damage: 10 / 20 / 30 / 40 / 50%.
+적 처치 시 69% 확률로 불씨 1개가 떨어집니다. 획득 범위 안에서 주울 수 있습니다.	Kills have a 69% chance to drop an ember. Pick it up within your pickup radius.
+보유 한도 24 → 30 → 36개. 가득 차면 바닥에 남습니다.	Capacity: 24 / 30 / 36. Extra embers stay on the ground.
+불씨 6개로 전방에 1.5초간 불을 뿜습니다. 꾹 누르면 이후 0.25초마다 1개를 소모해 지속합니다.	Spend 6 embers to breathe fire for 1.5s. Hold to keep breathing fire, spending 1 ember every 0.25s.
+재사용 대기시간 없음. 피해량 100% → 120% → 140%.	No cooldown. Damage: 100 / 120 / 140%.
+스킬 사용 중 이동속도 +30%.	Move speed +30% while active.
+처치 시 3중첩 초과분당 추가 구슬 확률 {0}%p · 최대 100%	Each stack above 3 adds {0} percentage points of extra orb chance, up to 100%.
+기본 1개 + 추가 최대 1개	One base orb and up to one extra.
+관통마다 최초 탄속의 10% 가속	Gain 10% of initial speed per pierce.
+서로 다른 적 최대 3회 · 상한 +30%	Up to 3 different foes, capped at +30%.
+귀환 침 적중 시 적을 바깥으로 밀침	Returning needles push enemies away.
+밀치기 거리 약 2	Knockback: about 2 units.
+서로 다른 진의 침이 충돌하면 폭발	Needles from different formations collide and explode.
+반경 1 · 침 피해의 100%	Radius: 1. Damage: 100% of a needle hit.
+20% 확률로 0.2초 뒤 침술진 1회 추가	20% chance to repeat a formation after 0.2s.
+추가 발동은 연쇄하지 않음	Extra activations cannot chain.
+발사마다 앞뒤 강화 방향 교대 · 피해 +20%	Alternate the empowered direction each volley for +20% damage.
+좌우 발사에도 각각 적용	Applies to the side shots too.
+음·양 낙인 4초 · 반대 극성 적중 시 소모	Apply a polarity mark for 4s. The opposite polarity consumes it.
+침 피해의 40% 추가 피해	Deals 40% extra needle damage.
+4번째 적중 확정 빙결 유지	The fourth hit still freezes.
+침이 지나간 자리에 2초간 섬유질 선을 남깁니다.	Leaves a thin fibrous trail behind the needle for 2 seconds.
+선을 밟은 적은 1초마다 2 피해를 받습니다.	Enemies that step on the trail take 2 damage per second.
+침에 맞은 적이 3초 동안 받는 피해가 증가합니다.	Enemies hit by the needle take increased damage for 3 seconds.
+일반 몬스터는 1중첩당 15%, 보스는 1중첩당 5% 증가하며 최대 3중첩됩니다.	Normal monsters take 15% increased damage per stack, while boss monsters take 5% increased damage per stack, up to 3 stacks.
+침에 맞은 적에게 표식을 남깁니다.	Marks enemies hit by the needle.
+표식이 있는 적을 다시 맞히면 표식을 소모하고 추가 피해를 줍니다.	Hitting a marked enemy again consumes the mark and deals bonus damage.
+침이 전방과 후방 180도 대칭 방향으로 나뉘어 발사됩니다.	Needles are split and fired in both forward and backward directions with 180-degree symmetry.
+현재 보유한 침 개수를 양분하여 각각 발사하고, 발사체 개수가 1 증가합니다.	Your current projectile count is divided between both directions, and projectile count is increased by 1.
+독에 중독된 적을 처치하면 처치된 적 주변의 적들에게 독을 전염시킵니다.	When a poisoned enemy is killed, poison spreads to nearby enemies around it.
+이 전설증강은 독침을 보유한 상태에서만 등장합니다.	This legendary augment only appears after obtaining Venom Needle.
+20초마다 적이 밀집된 위치에 장기압착장을 생성합니다.	Every 20 seconds, creates an organ compression field at a dense enemy cluster.
+압착장 안의 적은 중앙으로 끌려가며 지속 피해를 받습니다.	Enemies inside the field are pulled toward the center and take damage over time.
+침에 맞은 적이 죽으면 그 위치에 소화액 웅덩이를 생성합니다.	Enemies hit by the needle form an acid sac.
+웅덩이 위의 적은 지속 피해를 받습니다.	When they die, they leave an acid puddle that damages enemies standing on it.
+침이 적중할 때마다 짧은 시간 동안 공격속도가 증가합니다.	Each needle hit grants a temporary attack speed stack.
+공복 스택은 최대 중첩 수까지 쌓입니다.	Hunger stacks can build up to a maximum limit.
+침이 적중한 적에게 장내균 스택을 쌓습니다.	Needle hits build gut bacteria stacks on enemies.
+일정 스택 이상인 적이 죽으면 추가 경험치 구슬을 생성합니다.	Enemies killed with enough stacks drop extra experience gems.
+경험치/골드를 먹지 않는 동안 공격력, 사거리, 공격속도가 증가합니다.	Gain damage, range, and attack speed while avoiding EXP and Gold.
+픽업을 획득하면 누적 효과가 초기화됩니다.	Collecting a pickup resets all stacks.
+침 공격이 샷건 방식으로 변경됩니다.	Turn your needle attack into a shotgun blast.
+최대 4발까지 장전되며, 사거리 안의 적을 향해 부채꼴로 일제 발사합니다.	Load up to 4 shots and fire a piercing spread at nearby enemies.
+사거리는 3으로 고정되고, 대쉬 시 침 1발을 즉시 장전합니다.	Range is fixed to 3. Dashing instantly reloads 1 shot.
+모든 침에 적용	Applies to all needles
+공유 침 강화	Shared Needle Upgrade
+선택 시 획득	Unlock on selection
+새로운 침 획득	New Needle
+특수	Special
+새로고침	Reroll
+증강 효과	Augment Effect
+효과 단계 {0} → {1} / 3	Rank {0} → {1} / 3
+― 선택 ―	― Select ―
+과충전 추가 보상 · 오리지날 증강 최소 1개 보장 · 새로고침 후에도 유지	Overcharge bonus · At least one Signature Augment, even after rerolling
+과충전 추가 보상 · 오리지날 강화 완료 · 일반 보상 3개 중 선택	Overcharge bonus · Signature upgrades complete · Choose one of three rewards
+두바이 쫀득 쿠키	Dubai Chewy Cookie
+풀쩍풀쩍 뛰어오는 두바이 쫀득 쿠키 엘리트	An elite chewy cookie that hops toward you.
+위산 슬라임	Acid Slime
+위산 찌꺼기가 모인 몬스터	A monster formed from clumps of stomach acid.
+세균	Bacterium
+몸속에 살고있는 몬스터	A monster that lives inside the body.
+통닭	Roast Chicken
+맛있어 보이는 통닭	A suspiciously delicious-looking roast chicken.
+날아다니는 도넛	Flying Doughnut
+날갯짓하며 접근하는 도넛 몬스터	A winged doughnut that flaps toward you.
+영양제	Supplement
+영양제?	A supplement?
+무지개 지렁이 젤리	Rainbow Gummy Worm
+위산 포자	Acid Spore
+위산 포자?	An acid spore?
+필드 미니 롤케이크	Mini Swiss Roll
+위산 거미	Acid Spider
+세균??	Bacteria?
+방어버퍼	Armor Booster
+방어버퍼?	An armor booster?
+이속버퍼	Speed Booster
+방향반전 디버퍼	Control Inverter
+엘리트 설탕 큐브	Elite Sugar Cube
+엘리트 설탕 큐브 분열체1	Elite Sugar Cube Shard I
+엘리트 설탕 큐브 분열체2	Elite Sugar Cube Shard II
+일반 설탕큐	Sugar Cube
+일반 설탕큐브 분열	Sugar Cube Shard
+일반 증강	Basic Augment
+선택 시 제시된 능력치 효과를 획득합니다.	Choose this augment to gain the stat bonus shown.
+플레이 중 증강 선택에서 획득합니다.	Pick this augment during a run.
+현재 보유한 고귀증강 중 강화 가능한 조건부 특수증강이 없습니다.	None of your Noble Augments can unlock a linked Special Augment.
+독성 증폭 {0}/3	Potent Venom {0}/3
+잔류 독성 {0}/3	Lingering Venom {0}/3
+맹독 순환 {0}/3	Venom Rush {0}/3
+폭발 확장 {0}/3	Blast Radius {0}/3
+폭약 증량 {0}/3	Powder Charge {0}/3
+폭심 집중 {0}/3	Ground Zero {0}/3
+추적 시야 {0}/3	Tracking Range {0}/3
+유도 선회 {0}/3	Sharper Turns {0}/3
+추적 정밀도 {0}/3	Target Lock {0}/3
+관통 연장 {0}/3	Deeper Pierce {0}/3
+관통 가속 {0}/3	Piercing Momentum {0}/3
+관통 강타 {0}/3	Piercing Impact {0}/3
+당분 점착 {0}/3	Sticky Sugar {0}/3
+고농도 꿀막 {0}/3	Thick Honey {0}/3
+끈적한 발밑 {0}/3	Sticky Footing {0}/3
+흡혈 증폭 {0}/3	Stronger Siphon {0}/3
+흡혈 보호 {0}/3	Siphon Guard {0}/3
+생명 비축 {0}/3	Vital Reserve {0}/3
+귀환 강타 {0}/3	Return Strike {0}/3
+빠른 회수 {0}/3	Rapid Recall {0}/3
+귀환 추격 {0}/3	Repelling Return {0}/3
+종점 개진 {0}/3	End Formation {0}/3
+침진 충돌 {0}/3	Crossfire {0}/3
+연속 개진 {0}/3	Repeat Formation {0}/3
+섬유 연장 {0}/3	Lasting Filament {0}/3
+섬유 자극 {0}/3	Stinging Thread {0}/3
+섬유 확장 {0}/3	Wider Filament {0}/3
+부식 잔류 {0}/3	Lingering Corrosion {0}/3
+부식 농축 {0}/3	Caustic Concentrate {0}/3
+부식 축적 {0}/3	Corrosive Buildup {0}/3
+압력 기울기 {0}/3	Pressure Gradient {0}/3
+압력 한계 {0}/3	Pressure Limit {0}/3
+압력 예열 {0}/3	Pressure Priming {0}/3
+표식 유지 {0}/3	Lasting Mark {0}/3
+표식 파열 {0}/3	Rupturing Mark {0}/3
+연속 표식 {0}/3	Reapply Mark {0}/3
+십자 발사 {0}/3	Cross Shot {0}/3
+교대 강타 {0}/3	Alternating Strike {0}/3
+반극 낙인 {0}/3	Opposite Polarity {0}/3
+낭액 잔류 {0}/3	Lingering Bile {0}/3
+낭액 확산 {0}/3	Spreading Bile {0}/3
+낭액 농축 {0}/3	Concentrated Bile {0}/3
+공복 지속 {0}/3	Lasting Hunger {0}/3
+공복 가속 {0}/3	Ravenous Speed {0}/3
+공복 한계 {0}/3	Hunger Limit {0}/3
+균총 한계 {0}/3	Flora Capacity {0}/3
+균총 증식 {0}/3	Flora Bloom {0}/3
+균총 수확 {0}/3	Flora Harvest {0}/3
+가지 증식 {0}/3	Branch Out {0}/3
+뿌리 성장 {0}/3	Root Growth {0}/3
+생명 장판 {0}/3	Healing Ground {0}/3
+화상 농축 {0}/3	Searing Burn {0}/3
+잔불 유지 {0}/3	Lasting Embers {0}/3
+화상 축적 {0}/3	Burn Buildup {0}/3
+냉기 침투 {0}/3	Deep Chill {0}/3
+쇄빙 파열 {0}/3	Shatterburst {0}/3
+잔류 냉기 {0}/3	Lingering Frost {0}/3
+질풍 연사 {0}/3	Gale Volley {0}/3
+풍압 응축 {0}/3	Wind Pressure {0}/3
+바람 분기 {0}/3	Forking Wind {0}/3
+진동 확장 {0}/3	Wider Tremor {0}/3
+진동 증폭 {0}/3	Stronger Tremor {0}/3
+진동 반발 {0}/3	Repelling Tremor {0}/3

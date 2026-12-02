@@ -22,7 +22,7 @@ namespace Vampire
         }
         TextMeshProUGUI Text(RectTransform parent,string title,TextAlignmentOptions alignment,Vector2 min,Vector2 max)
         {
-            var t=new GameObject(title,typeof(RectTransform),typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>();
+            var t=new GameObject(title,typeof(RectTransform),typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>().ForCampaign();
             t.transform.SetParent(parent,false);t.rectTransform.anchorMin=Vector2.zero;t.rectTransform.anchorMax=Vector2.right;t.rectTransform.offsetMin=min;t.rectTransform.offsetMax=max;
             if(ApothecaryUI.Instance!=null)t.font=ApothecaryUI.Instance.Config.font;
             t.fontSize=21;t.fontStyle=FontStyles.Bold;t.alignment=alignment;t.color=new Color(1,.94f,.79f);t.outlineWidth=.06f;t.outlineColor=new Color(.07f,.055f,.09f);t.raycastTarget=false;return t;

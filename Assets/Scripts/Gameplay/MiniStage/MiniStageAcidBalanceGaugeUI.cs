@@ -352,7 +352,7 @@ namespace Vampire
             rectTransform.anchoredPosition = anchoredPosition;
             rectTransform.localScale = Vector3.one;
 
-            Text text = textObject.AddComponent<Text>();
+            Text text = textObject.AddComponent<Vampire.CampaignLegacyText>();
             text.font = GetBuiltInFont();
             text.fontSize = fontSize;
             text.alignment = alignment;

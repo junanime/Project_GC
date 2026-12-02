@@ -1,9 +1,6 @@
-using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Localization.Settings;
-using UnityEngine.UI;
 
 namespace Vampire
 {
@@ -11,30 +8,23 @@ namespace Vampire
     {
         [SerializeField] private TMP_Dropdown dropdown;
     
-        IEnumerator Start()
+        void OnEnable()
         {
-            // Wait for the localization system to initialize
-            yield return LocalizationSettings.InitializationOperation;
-    
-            // Generate list of available Locales
-            var options = new List<TMP_Dropdown.OptionData>();
-            int selected = 0;
-            for (int i = 0; i < LocalizationSettings.AvailableLocales.Locales.Count; ++i)
-            {
-                var locale = LocalizationSettings.AvailableLocales.Locales[i];
-                if (LocalizationSettings.SelectedLocale == locale)
-                    selected = i;
-                options.Add(new TMP_Dropdown.OptionData(locale.name));
-            }
-            dropdown.options = options;
-    
-            dropdown.value = selected;
+            if (dropdown == null) return;
+            dropdown.ClearOptions();
+            dropdown.AddOptions(new List<string> { "한국어", "English" });
+            dropdown.SetValueWithoutNotify(CampaignLanguage.IsEnglish ? 1 : 0);
             dropdown.onValueChanged.AddListener(LocaleSelected);
         }
-    
+
+        void OnDisable()
+        {
+            if (dropdown != null) dropdown.onValueChanged.RemoveListener(LocaleSelected);
+        }
+
         static void LocaleSelected(int index)
         {
-            LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[index];
+            CampaignLanguage.SetEnglish(index == 1);
         }
     }
 }

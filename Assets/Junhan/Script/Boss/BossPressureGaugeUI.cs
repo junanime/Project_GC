@@ -787,7 +787,7 @@ namespace Vampire
                 Vector3.one;
 
             Text text =
-                textObject.AddComponent<Text>();
+                textObject.AddComponent<Vampire.CampaignLegacyText>();
 
             text.font =
                 GetBuiltInFont();

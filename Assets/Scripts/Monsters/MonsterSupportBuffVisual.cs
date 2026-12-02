@@ -45,7 +45,7 @@ namespace Vampire
         {
             if (iconText == null)
             {
-                iconText = gameObject.AddComponent<TextMeshPro>();
+                iconText = gameObject.AddComponent<TextMeshPro>().ForCampaign();
                 iconText.alignment = TextAlignmentOptions.Center;
             }
 

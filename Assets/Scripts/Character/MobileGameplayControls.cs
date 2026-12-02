@@ -96,7 +96,7 @@ namespace Vampire
             var background = rect.gameObject.AddComponent<MobileControlDisc>();
             background.color = new Color(.10f, .16f, .19f, opacity);
             var textRect = Rect("Label", rect, new Vector2(.5f,.5f), Vector2.zero, size - Vector2.one * 10);
-            var text = textRect.gameObject.AddComponent<TextMeshProUGUI>();
+            var text = textRect.gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();
             text.font = TrainingUITheme.Font;
             text.text = stick ? "" : label;
             text.fontSize = 24;
@@ -167,7 +167,7 @@ namespace Vampire
                 var closeRect=Rect("Close mobile map",safe,Vector2.one,new Vector2(-105,-70),new Vector2(190,90));
                 closeRect.gameObject.AddComponent<Image>().color=new Color(.07f,.11f,.18f,.95f);
                 var closeButton=closeRect.gameObject.AddComponent<Button>();closeButton.onClick.AddListener(map.Toggle);
-                var label=Rect("Label",closeRect,new Vector2(.5f,.5f),Vector2.zero,new Vector2(180,80)).gameObject.AddComponent<TextMeshProUGUI>();
+                var label=Rect("Label",closeRect,new Vector2(.5f,.5f),Vector2.zero,new Vector2(180,80)).gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();
                 label.text="CLOSE MAP";label.fontSize=24;label.alignment=TextAlignmentOptions.Center;label.raycastTarget=false;
                 mapClose=closeRect.gameObject;mapClose.SetActive(false);
             }

@@ -70,6 +70,7 @@ namespace Vampire
             button.navigation=new Navigation{mode=Navigation.Mode.None};
             var colors=button.colors;colors.highlightedColor=new Color(1,.94f,.82f);colors.pressedColor=new Color(.85f,.79f,.69f);button.colors=colors;
             var label=Label(holder,title,.035f,.06f,.965f,.94f,size);label.color=fill.r>.9f&&fill.g<.7f?Color.white:KeyInk;label.enableWordWrapping=false;label.fontStyle=FontStyles.Bold;label.raycastTarget=false;
+            label.enableAutoSizing=true;label.fontSizeMin=Mathf.Min(size,9);label.fontSizeMax=size;
             button.onClick.AddListener(()=>{EventSystem.current?.SetSelectedGameObject(null);click();});return button;
         }
         void KeyboardSettings()

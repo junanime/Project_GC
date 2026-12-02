@@ -320,7 +320,7 @@ namespace Vampire
             hint.enabled = false;
         }
         Text Label(string name,int size,Vector2 anchor,Vector2 pos,Vector2 dimensions)
-        {var go=new GameObject(name,typeof(RectTransform),typeof(Text),typeof(Outline));go.transform.SetParent(hud.transform,false);var text=go.GetComponent<Text>();text.font=Resources.Load<Font>("TrainingUI/Cafe24Ssurround");text.fontSize=size;text.alignment=TextAnchor.MiddleCenter;text.color=Color.white;text.raycastTarget=false;var rt=text.rectTransform;rt.anchorMin=rt.anchorMax=anchor;rt.anchoredPosition=pos;rt.sizeDelta=dimensions;go.GetComponent<Outline>().effectColor=new Color(.13f,.04f,.08f,.95f);go.GetComponent<Outline>().effectDistance=new Vector2(2,-2);return text;}
+        {var go=new GameObject(name,typeof(RectTransform),typeof(Vampire.CampaignLegacyText),typeof(Outline));go.transform.SetParent(hud.transform,false);var text=go.GetComponent<Text>();text.font=Resources.Load<Font>("TrainingUI/Cafe24Ssurround");text.fontSize=size;text.alignment=TextAnchor.MiddleCenter;text.color=Color.white;text.raycastTarget=false;var rt=text.rectTransform;rt.anchorMin=rt.anchorMax=anchor;rt.anchoredPosition=pos;rt.sizeDelta=dimensions;go.GetComponent<Outline>().effectColor=new Color(.13f,.04f,.08f,.95f);go.GetComponent<Outline>().effectDistance=new Vector2(2,-2);return text;}
         void LateUpdate()
         {
             if(!configured||runtime==null||map==null)return;

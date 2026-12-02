@@ -287,7 +287,7 @@ namespace Vampire
             var fill=new GameObject("Fill",typeof(RectTransform),typeof(Image));fill.transform.SetParent(back.transform,false);
             var fr=(RectTransform)fill.transform;fr.anchorMin=Vector2.zero;fr.anchorMax=Vector2.one;fr.offsetMin=fr.offsetMax=Vector2.zero;
             hpFill=fill.GetComponent<Image>();hpFill.color=new Color(.95f,.4f,.5f);hpFill.raycastTarget=false;
-            var title=new GameObject("Label",typeof(RectTransform),typeof(Text));title.transform.SetParent(back.transform,false);
+            var title=new GameObject("Label",typeof(RectTransform),typeof(Vampire.CampaignLegacyText));title.transform.SetParent(back.transform,false);
             var tr=(RectTransform)title.transform;tr.anchorMin=Vector2.zero;tr.anchorMax=Vector2.one;tr.offsetMin=tr.offsetMax=Vector2.zero;
             hpText=title.GetComponent<Text>();hpText.font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");hpText.fontSize=17;hpText.alignment=TextAnchor.MiddleCenter;hpText.raycastTarget=false;
             UpdateHud();

@@ -41,7 +41,9 @@ namespace Vampire
                 var profile = Rect("Explorer profile",content,.022f,.07f,.25f,.31f);
                 StitchPatchTheme.Attach(profile,StitchPatchTheme.Thread,true);
                 string nickname = ExplorerNickname.Current;
-                Label(profile, string.IsNullOrEmpty(nickname) ? "탐험가" : nickname,.06f,.61f,.94f,.88f,22).richText = false;
+                var profileName = Label(profile, string.IsNullOrEmpty(nickname) ? "탐험가" : nickname,.06f,.61f,.94f,.88f,22);
+                profileName.richText = false;
+                if (!string.IsNullOrEmpty(nickname)) CampaignLanguage.Verbatim(profileName);
                 Label(profile,QaLeaderboard.ComingSoon,.06f,.40f,.94f,.59f,15);
                 ActionButton(profile,string.IsNullOrEmpty(nickname) ? "이름 설정" : "이름 변경",.17f,.08f,.83f,.34f,EditNickname);
                 return;
@@ -59,8 +61,14 @@ namespace Vampire
                 bool mine=entry!=null&&entry.playerId==QaLeaderboard.PlayerId;
                 ImageAt(content,null,.035f,y,.239f,y+.027f,false).color=mine?new Color(.65f,.9f,.79f):new Color(.94f,.85f,.71f,i%2==0?.55f:.25f);
                 var rank=Label(content,entry!=null?entry.rank.ToString():"—",.038f,y,.065f,y+.027f,12);
-                string name=entry!=null?entry.name+(mine?" (나)":""):i==9&&QaLeaderboard.Cache.mine==null?"내 기록 없음":"";
+                string name=entry!=null?entry.name:i==9&&QaLeaderboard.Cache.mine==null?"내 기록 없음":"";
                 var label=Label(content,name,.067f,y,.183f,y+.027f,12);label.richText=false;label.enableWordWrapping=false;label.overflowMode=TextOverflowModes.Ellipsis;label.alignment=TextAlignmentOptions.MidlineLeft;
+                if (entry!=null) CampaignLanguage.Verbatim(label);
+                if (mine)
+                {
+                    label.rectTransform.anchorMax=new Vector2(.149f,y+.027f);
+                    Label(content,"(나)",.149f,y,.183f,y+.027f,11);
+                }
                 Label(content,entry!=null?entry.score.ToString("N0"):"",.185f,y,.234f,y+.027f,12).alignment=TextAlignmentOptions.MidlineRight;
             }
             Label(content,QaLeaderboard.Status,.034f,.108f,.24f,.139f,10);
@@ -77,6 +85,7 @@ namespace Vampire
             var viewport=Rect("Nickname text area",box.transform,.04f,.03f,.96f,.97f);
             var text=Label(viewport,"",0,0,1,1,26);
             text.richText=false;
+            CampaignLanguage.Verbatim(text);
             var placeholder=Label(viewport,"닉네임 입력",0,0,1,1,25);
             placeholder.color=new Color(.52f,.50f,.49f);
             field.textViewport=viewport;field.textComponent=text;field.placeholder=placeholder;

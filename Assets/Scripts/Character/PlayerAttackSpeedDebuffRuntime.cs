@@ -146,7 +146,7 @@ namespace Vampire
                 GameObject arrowObject = new GameObject("Control Reversal Arrow");
                 arrowObject.transform.SetParent(arrowRoot.transform, false);
 
-                TextMeshPro text = arrowObject.AddComponent<TextMeshPro>();
+                TextMeshPro text = arrowObject.AddComponent<TextMeshPro>().ForCampaign();
                 text.text = "↔";
                 text.alignment = TextAlignmentOptions.Center;
                 text.fontSize = arrowFontSize;

@@ -24,7 +24,7 @@ namespace Vampire
         }
         TextMeshProUGUI Label(RectTransform parent, float bottom, float top, float size)
         {
-            var label = new GameObject("Text", typeof(RectTransform), typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>(); label.transform.SetParent(parent, false);
+            var label = new GameObject("Text", typeof(RectTransform), typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>().ForCampaign(); label.transform.SetParent(parent, false);
             label.rectTransform.anchorMin = Vector2.zero; label.rectTransform.anchorMax = Vector2.right; label.rectTransform.offsetMin = new Vector2(0, bottom); label.rectTransform.offsetMax = new Vector2(0, top);
             if (ApothecaryUI.Instance != null) label.font = ApothecaryUI.Instance.Config.font;
             label.fontSize = size; label.fontStyle = FontStyles.Bold; label.alignment = TextAlignmentOptions.Center; label.color = new Color(1, .95f, .8f); label.raycastTarget = false;

@@ -290,7 +290,7 @@ namespace Vampire
         }
         private Text Label(Transform parent, string value, float x, float y, float right, float top, int size, Color color)
         {
-            var label = Rect("Text " + value, parent, x, y, right, top).gameObject.AddComponent<Text>();
+            var label = Rect("Text " + value, parent, x, y, right, top).gameObject.AddComponent<Vampire.CampaignLegacyText>();
             label.font = font != null ? font : Resources.GetBuiltinResource<Font>("Arial.ttf");
             label.text = value; label.fontSize = size; label.color = color;
             label.fontStyle = FontStyle.Bold; label.alignment = TextAnchor.MiddleCenter;

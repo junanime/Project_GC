@@ -59,7 +59,6 @@ namespace Vampire
         void LateUpdate()
         {
             if(frame==null || bars==null)return;
-            frame.localScale=Vector3.one*Mathf.Min(surface.rect.width/1280,surface.rect.height/720);
             var targets=new[]{bars.HealthRect,bars.DashRect,bars.ActiveRect};
             var ends=new[]{new Vector2(760,442),new Vector2(510,260),new Vector2(760,235)};
             for(int i=0;i<3;i++)
@@ -120,9 +119,14 @@ namespace Vampire
             else
             {
                 var cap=InteractionKeycapGraphic.Create(title+" 조작 키",frame,binding,30);
-                float titleWidth=Mathf.Min(title.Length*21+8,r.width-cap.Bounds.sizeDelta.x-34);
+                var heading = Label(title, new Rect(r.x, r.yMax - 38, r.width, 30), 22, Color.white);
+                float desiredWidth = CampaignLanguage.IsEnglish
+                    ? heading.GetPreferredValues(CampaignLanguage.Translate(title), 1000, 30).x + 8
+                    : title.Length * 21 + 8;
+                float titleWidth=Mathf.Min(desiredWidth,r.width-cap.Bounds.sizeDelta.x-34);
                 float left=r.center.x-(titleWidth+10+cap.Bounds.sizeDelta.x)*.5f;
-                Label(title,new Rect(left,r.yMax-38,titleWidth,30),22,Color.white);
+                heading.rectTransform.anchoredPosition = new Vector2(left, r.yMax - 38);
+                heading.rectTransform.sizeDelta = new Vector2(titleWidth, 30);
                 cap.Bounds.anchorMin=cap.Bounds.anchorMax=Vector2.zero;
                 cap.Bounds.anchoredPosition=new Vector2(left+titleWidth+10+cap.Bounds.sizeDelta.x*.5f,r.yMax-23);
             }
@@ -134,8 +138,24 @@ namespace Vampire
         {var rect=Node(name,parent);rect.anchorMin=rect.anchorMax=Vector2.zero;rect.pivot=Vector2.zero;rect.anchoredPosition=r.position;rect.sizeDelta=r.size;return rect;}
         void Plate(string name,Rect r,Color accent,bool button)
         {var root=Fixed(name,frame,r);var graphic=root.gameObject.AddComponent<StitchPatchGraphic>();graphic.fill=true;graphic.button=button;graphic.accent=accent;graphic.inset=7;graphic.radius=13;graphic.raycastTarget=false;}
-        void Label(string text,Rect r,float size,Color color)
-        {var rect=Fixed(text,frame,r);var label=rect.gameObject.AddComponent<TextMeshProUGUI>();label.font=font;label.text=text;label.fontSize=size;label.color=color;label.alignment=TextAlignmentOptions.Center;label.raycastTarget=false;label.enableWordWrapping=true;}
+        TextMeshProUGUI Label(string text, Rect r, float size, Color color)
+        {
+            var label = Fixed(text, frame, r).gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();
+            label.font = font;
+            label.text = text;
+            label.fontSize = size;
+            label.color = color;
+            label.alignment = TextAlignmentOptions.Center;
+            label.raycastTarget = false;
+            label.enableWordWrapping = true;
+            if (CampaignLanguage.IsEnglish)
+            {
+                label.enableAutoSizing = true;
+                label.fontSizeMax = size;
+                label.fontSizeMin = size * .75f;
+            }
+            return label;
+        }
     }
 
     [RequireComponent(typeof(CanvasRenderer))]

@@ -422,9 +422,10 @@ namespace Vampire
             frame=Rect("1280x720 stage",surface,new Vector2(.5f,.5f),new Vector2(.5f,.5f));frame.sizeDelta=new Vector2(1280,720);
             var backdrop=Box("Soft stomach corridor",frame,Vector2.zero,Vector2.one,Color.white);backdrop.sprite=art.corridor;
             font = TrainingUITheme.Font;
-            Label("Title","24시간의 사투",frame,new Rect(40,647,360,44),34,Cream,TextAlignmentOptions.Left);
-            var badge=Plate("Stage badge",frame,new Rect(1005,638,233,53),new Color(.09f,.39f,.38f),Cream);
-            Label("Stage","STAGE 01  ·  위장",badge,new Rect(0,0,233,53),22,Ink);
+            Label("Title","24시간의 사투",frame,new Rect(40,639,550,60),34,Cream,TextAlignmentOptions.Left);
+            float badgeWidth = CampaignLanguage.IsEnglish ? 285 : 233;
+            var badge=Plate("Stage badge",frame,new Rect(1238-badgeWidth,638,badgeWidth,53),new Color(.09f,.39f,.38f),Cream);
+            Label("Stage","STAGE 01  ·  위장",badge,new Rect(0,0,badgeWidth,53),22,Ink);
 
             peepers=new Image[3];peeperFrames=new[]{art.bacteria,art.slime,art.bacteria};
             Vector2[] positions={new Vector2(45,434),new Vector2(549,350),new Vector2(1170,410)};
@@ -445,7 +446,7 @@ namespace Vampire
             runner.preserveAspect=true;
 
             var panel=Plate("Mint medicine loading panel",frame,new Rect(150,23,980,139),Ink,new Color(.075f,.27f,.29f,.97f));
-            heading=Label("Loading heading","위장으로 이동 중…",panel,new Rect(140,88,700,36),28,Cream);
+            heading=Label("Loading heading","위장으로 이동 중…",panel,new Rect(64,80,852,52),28,Cream);
             var track=Plate("Gauge gold rim",panel,new Rect(110,49,760,25),new Color(.91f,.73f,.36f),new Color(.025f,.16f,.2f));
             var inner=Fixed("Gauge content",track,new Rect(5,5,750,15));
             fill=Box("Actual load fill",inner,Vector2.zero,Vector2.one,new Color(.39f,.85f,.67f)).rectTransform;
@@ -478,7 +479,7 @@ namespace Vampire
         }
         TextMeshProUGUI Label(string name,string text,Transform parent,Rect bounds,float size,Color color,TextAlignmentOptions align=TextAlignmentOptions.Center)
         {
-            var label=Fixed(name,parent,bounds).gameObject.AddComponent<TextMeshProUGUI>();label.text=text;label.font=font;label.fontSize=size;
+            var label=Fixed(name,parent,bounds).gameObject.AddComponent<TextMeshProUGUI>().ForCampaign();label.text=text;label.font=font;label.fontSize=size;
             label.alignment=align;label.color=color;label.raycastTarget=false;label.enableWordWrapping=false;return label;
         }
     }

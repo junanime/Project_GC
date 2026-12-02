@@ -188,7 +188,7 @@ namespace Vampire
             if (text.Length > 0 && caption == null)
             {
                 var go = new GameObject("Proc caption"); go.transform.SetParent(transform, false);
-                caption = go.AddComponent<TextMeshPro>();
+                caption = go.AddComponent<TextMeshPro>().ForCampaign();
                 var config = Resources.Load<ApothecaryUIConfig>("ApothecaryUIConfig");
                 caption.font = config != null && config.font != null ? config.font : TMP_Settings.defaultFontAsset;
                 caption.fontSize = 3.6f; caption.alignment = TextAlignmentOptions.Center;

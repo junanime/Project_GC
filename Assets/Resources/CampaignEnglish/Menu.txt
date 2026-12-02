@@ -1,0 +1,414 @@
+실버  {0}	Silver  {0}
+연습 기록 닫기	Close Journal
+다시 눌러 닫기	Press again to close
+출전 준비	Loadout
+업적 · 해금 도감	Achievements
+탐험 기록	Journal
+게임 클리어!	Run Cleared!
+아쉽지만 실패!	Run Over
+게임 종료	Quit Game
+설정	Settings
+종료하려면 브라우저 탭을 닫아 주세요.	Close the browser tab to quit.
+게임을 종료할까요?	Quit the game?
+돌아가기	Back
+종료	Quit
+게임 시작	Play
+잠금 해제	Unlocks
+기본 능력치	Base Stats
+체력 {0}  방어 {1}	HP {0}  Armor {1}
+이동 {0}  행운 {1}	Speed {0}  Luck {1}
+체력 {0}   방어 {1}	HP {0}   Armor {1}
+이동 {0}   행운 {1}	Speed {0}   Luck {1}
+유물	Relics
+미장착	Unequipped
+아이템 {0}	Item {0}
+빈 슬롯	Empty Slot
+아이템	Items
+뒤로	Back
+출전하기	Set Out
+캐릭터 잠금 해제 필요	Unlock this character first
+보유한 유물이 없습니다.	No relics owned.
+잠금 해제에서 유물을 확인하세요.	See Unlocks for available relics.
+장착 중	Equipped
+유물 장착	Equip Relic
+유물을 장착했습니다.	Relic equipped.
+구매 가능한 아이템이 없습니다.	No items available to buy.
+구매 불가 · 2 / 2	Loadout Full · 2 / 2
+구매 완료	Purchased
+실버 부족	Not enough silver
+구매하기 · {0} 실버	Buy · {0} Silver
+로딩을 시작하지 못했습니다. 다시 출전해 주세요.	Couldn't load the stage. Please try again.
+캐릭터	Heroes
+해금 완료	Unlocked
+{0} · 잠김	{0} · Locked
+선택하고 출전 준비	Choose & Equip
+잠금 해제 · {0} 실버	Unlock · {0} Silver
+실버 부족 · {0}	Need {0} Silver
+새로운 동료를 해금했습니다.	New companion unlocked!
+출전 준비에서 장착할 수 있습니다.	Equip this in your loadout.
+출전 준비에서 실버로 구매합니다.	Buy this with silver in your loadout.
+판매 종료 · 기존 보유 효과는 유지됩니다.	Retired. Owned copies still work.
+사용 가능	Available
+플레이 중 획득	Find during a run
+메인으로	Title Screen
+소모품	Supplies
+안내	Guide
+이번 탐험 골드  {0}	Run Gold  {0}
+닫기 / {0}	Close / {0}
+생존 시간   {0}	Time Survived   {0}
+처치 몬스터   {0}	Enemies Defeated   {0}
+획득 골드   {0}	Gold Collected   {0}
+도달 레벨   {0}	Level Reached   {0}
+위장 구역을 지켜냈어요!	The stomach is safe!
+다시 힘을 모아 도전해요.	Regroup and try again.
+소모품 · 설명을 눌러도 사용되지 않습니다	Consumables · Select to inspect
+PC: 1~4 또는 Z·X·C·V / 모바일: 하단 약함 터치	PC: 1–4 or Z/X/C/V · Touch: tap a medicine slot
+안내 다시 보기	Field Guide
+다음 출전 연습 취소	Skip Next Practice
+다음 출전 때 조작 연습	Practice Next Run
+무기	Weapons
+이벤트	Events
+스킬 준비 중	Skill Coming Soon
+이 캐릭터의 스킬은 추후 추가됩니다.	This character's skills are coming soon.
+폭탄	Bomb
+회복	Heal
+모래시계	Hourglass
+약함 터치	Tap a medicine slot
+폭발 범위의 적에게 300의 피해를 줍니다.	Deal 300 damage to enemies caught in the blast.
+Esc는 설정 열기·뒤로 가기를 위해 고정됩니다.	Esc is reserved for Settings and Back.
+오른쪽에서 연결할 기능을 선택해 주세요.	Choose an action on the right.
+키를 연결했습니다. 적용을 누르면 저장됩니다.	Key assigned. Select Apply to save.
+키를 선택한 뒤 오른쪽에서 기능을 연결하세요.	Select a key, then choose an action on the right.
+민트: 이동    노랑: 기능    코랄: 선택	Mint: Move    Yellow: Action    Coral: Selected
+실제 키를 눌러 선택할 수도 있습니다.	You can also press a key to select it.
+숫자패드 등 그림 밖의 키도 지원 · Esc는 고정	Numpad and other keys supported. Esc is reserved.
+실제 키를 눌러 선택할 수도 있습니다.\n숫자패드 등 그림 밖의 키도 지원 · Esc는 고정	You can also press a key to select it.\nNumpad and other keys supported. Esc is reserved.
+선택한 키	Selected Key
+연결된 기능 없음	Unassigned
+기본 키	Primary
+보조 키	Secondary
+이동	Move
+메뉴	Menu
+할당 해제	Unbind
+해제했습니다. 필수 기능에는 키가 하나 이상 필요합니다.	Key unbound. Required actions need at least one key.
+키 연결을 변경할까요?	Change this binding?
+{0} {1}을 교체합니다.	Replaces {0} binding {1}.
+다른 보조 키는 유지됩니다.	Other secondary bindings stay assigned.
+취소	Cancel
+변경	Change
+이번 탐험 {0}점  ·  {1}	Run Score: {0}  ·  {1}
+탐험가	Explorer
+이름 설정	Set Name
+이름 변경	Edit Name
+탐험 랭킹	Leaderboards
+내 기록 없음	No personal score
+점수 안내	Scoring
+계정 알림	Account Notice
+탐험가 이름	Explorer Name
+탐험에서 사용할 닉네임을 입력해 주세요.	What should we call you on your adventures?
+닉네임 입력	Enter a nickname
+한글·영문·숫자·_·- / 2~12자	2–12 characters. Letters, numbers, _ and -.
+사용 가능한 문자로 2~12자를 입력해 주세요.	Use 2–12 letters, numbers, underscores or hyphens.
+이름을 저장할 수 없습니다. 저장 공간을 확인해 주세요.	Couldn't save your name. Check your storage and try again.
+저장	Save
+랭킹 안내	Leaderboard Guide
+QA 시즌 1 · 한 판 개인 최고기록	QA Season 1 · Best Single Run
+일반 몬스터 30점 / 특수 몬스터 50점	Normal enemy: 30 pts / Special enemy: 50 pts
+엘리트 100점 / 미니보스 500점 / 보스 1,500점	Elite: 100 pts / Miniboss: 500 pts / Boss: 1,500 pts
+미니스테이지 최초 입장 100점 / 성공 300점	First mini-stage entry: 100 pts / Clear: 300 pts
+혈전 과충전 완료 200점 / 탐험 성공 1,000점	Blood clot overcharge: 200 pts / Run cleared: 1,000 pts
+위산 처치·테스트 단축키 사용 기록은 제외됩니다.	Stomach acid kills and runs using test shortcuts do not count.
+오프라인으로 출전한 판은 온라인 순위에 등록되지 않습니다.	Offline runs are unranked.
+보유 골드  {0}	Gold  {0}
+보유 중	Owned
+구매 · {0} G	Buy · {0} G
+골드 부족 · {0} G	Need {0} G
+새로고침 · {0} G	Reroll · {0} G
+닫기	Close
+업적	Achievements
+‹  뒤로	‹  Back
+캐릭터 해금 필요	Unlock Required
+새로운 동료	New Companion
+잠김	Locked
+증강 후보는 최소 1종을 활성화해야 합니다.	Keep at least one needle in the augment pool.
+선택	Select
+준비 중	Coming Soon
+새로운 동료가 준비 중입니다.	More companions are on the way.
+패시브 · {0}	Passive · {0}
+액티브 · {0}	Active · {0}
+{0} 실버로 해금	Unlock for {0} Silver
+선택됨	Selected
+캐릭터 선택	Select Character
+해금 · {0}	Unlock · {0}
+기본 침으로 시작합니다. 전투에서 원하는 침을 획득하세요.	Start with the basic needle. Find more needles in combat.
+무기 장착	Equip Weapon
+후보 비활성화	Disable in Pool
+체크를 켜면 장착·전투 중 증강 후보에 포함됩니다.	Enable this needle to equip it or find its augments during a run.
+리메이크 준비 중	Rework in Progress
+해금 불가	Unavailable
+리메이크 예정인 침입니다. 현재는 해금·장착·전투 중 획득할 수 없습니다.	This needle is being reworked and is currently unavailable.
+장착 해제	Unequip
+구매 · {0}	Buy · {0}
+{0}  ·  액티브 스킬	{0}  ·  Active Skill
+오른쪽 프로필을 눌러 변경	Select a portrait to switch
+체크한 침만 전투 중 등장	Only enabled needles appear in combat
+아이템은 최대 2개	Bring up to two items
+선택한 유물로 출전	Take this relic into battle
+빠르게 달리며 평소보다 두 배 많은 침을 쏩니다.	Sprint and fire twice as many needles.
+암석 봉황으로 변신합니다. 대시로 적에게 부딪쳐 밀어내세요.	Become a stone phoenix. Dash into enemies to knock them back.
+눈보라로 주변 적을 얼립니다. 보스의 움직임도 느려져요.	Freeze nearby foes in a blizzard. Bosses are slowed.
+불씨를 모아 전방에 불을 뿜습니다. 키를 꾹 누르면 불씨가 남은 동안 계속 뿜어요.	Gather embers and breathe fire. Hold the skill key to keep the flames going.
+고귀 퀘스트  3/3 · 완료	Noble Quest  3/3 · Complete
+고귀 퀘스트  {0}/3	Noble Quest  {0}/3
+고귀 퀘스트 · {0}	Noble Quest · {0}
+{0}  완료	{0}  Complete
+고귀 증강 획득 완료	Noble Augment Claimed
+고귀 증강 선택 대기 중	Choose a Noble Augment
+모두 완료하면 고귀 증강 선택	Complete all three to choose a Noble Augment.
+탐험 기록 · 설정	Run Journal · Settings
+캐릭터정보와 설정을 확인합니다.	View your character and settings.
+{0}: 캐릭터정보 / Esc: 설정	{0}: Character / Esc: Settings
+처방 강화	Prescription Upgrade
+강화가 모두 끝났어요. 회복 보상을 받으세요.	All upgrades are complete. Recover HP instead.
+회복 보상	Healing Reward
+최대 체력의 20% 회복	Restore 20% of max HP
+회복하고 계속	Heal & Continue
+패시브 · 액티브 · 대시 중 하나를 선택하세요	Choose a passive, active or dash upgrade.
+대시 +1 · {0}/{1}	Dash +1 · {0}/{1}
+최대 대시 횟수 +1	Max dash charges +1
+대시 충전 1회 즉시 획득	Gain one dash charge now
+한 판에 최대 3회 강화	Up to 3 upgrades per run
+대시 횟수 증가	Extra Dash
+최대 강화	Fully Upgraded
+액티브 강화	Upgrade Active
+패시브 강화	Upgrade Passive
+최대 강화 제한	Upgrade Limit
+강화 제한	Upgrade Limit
+액티브와 패시브 중 한 스킬만 최대 레벨까지 강화할 수 있습니다.	Only one skill can reach max level: your active or your passive.
+플레이 시간	Time Survived
+처치한 적	Enemies Defeated
+획득한 코인	Coins Earned
+도달 레벨	Level Reached
+가한 피해	Damage Dealt
+받은 피해	Damage Taken
+회복량	Healing Received
+획득 실버	Silver Earned
+공격 기여도	Damage Breakdown
+이벤트 기록	Event Log
+기타 증강	Other Augments
+추가 피해 기록 없음	No other damage recorded.
+아직 기록된 공격이 없습니다	No attacks recorded yet.
+미니스테이지 성공	Mini-Stages Cleared
+엘리트 몬스터 처치	Elites Defeated
+일반 몬스터 처치	Common Enemies Defeated
+보급 캡슐 획득	Supply Capsules Collected
+이번 탐험의 기록	Run Summary
+보유 아이템	Items Held
+보유 유물	Relics Held
+획득 증강	Augments Gained
+강화 단계 {0}	Upgrade Level {0}
+다시하기	Retry
+준비화면	Loadout
+공격력	Attack
+치명타 피해	Crit Damage
+방어력	Defense
+이동 속도	Move Speed
+획득 범위	Pickup Range
+경험치 획득량	XP Gain
+골드 획득량	Gold Gain
+주요 스탯	Core Stats
+탐험 지도	Area Map
+보급 유물	Supply Relics
+보유	Owned
+{0}종	{0} types
+1종	1 type
+아직 보유한 {0}이 없습니다.	Nothing collected yet.
+휠 / 두 손가락 · 드래그	Scroll or pinch to zoom · Drag to pan
+탐험 지도를 준비하고 있습니다	Preparing the map…
+지도에 표시된 변기에서 변비왕을 깨우세요.	Wake the King of Constipation at the marked toilet.
+변비왕을 처치하세요.	Defeat the King of Constipation.
+봉인이 풀린 출구로 이동하세요.	Head for the unsealed exit.
+지팡이 열쇠로 좌측 하단 봉인을 여세요.	Use the staff key to break the seal in the lower left.
+변비왕이 떨어뜨린 지팡이 열쇠를 챙기세요.	Pick up the King of Constipation's staff key.
+선택 미니보스 {0}/6 · 흰색 대기 / 느낌표 전투 / 체크 완료	Optional minibosses {0}/6 · White: idle / !: active / Check: cleared
+마지막 삼키기까지 살아남으세요.	Survive until the final swallow.
+혀의 치석은 적 쪽으로 밀거나 대시로 찰 수 있어요.	Push tartar boulders into enemies, or dash to kick them.
+근처에 도착한 캡슐에 탑승하세요.	Board the capsule that landed nearby.
+캡슐 옆에서 상호작용하면 다음 구역으로 이동합니다.	Interact beside the capsule to enter the next area.
+깨어난 위장 보스를 처치하세요.	Defeat the awakened Stomach boss.
+달콤한 향이 불어오는 쪽에서 보스 흔적을 찾으세요.	Follow the sweet scent to a boss fragment.
+화면 가장자리의 보스 표식을 따라가세요.	Follow the boss marker at the edge of the screen.
+땅에 박힌 파츠에 다가가 상호작용하세요.	Approach the buried fragment and interact.
+플레이어	Player
+일반 몬스터	Common Enemy
+엘리트 몬스터	Elite Enemy
+보물상자	Treasure Chest
+골드	Gold
+특수 오브젝트	Special Object
+상인	Merchant
+자판기	Vending Machine
+보스 거주지	Boss Lair
+보스 흔적	Boss Fragment
+설정을 저장했습니다.	Settings saved.
+이전 설정으로 복구했습니다.	Previous settings restored.
+화면이 잘 보이나요?	Does the display look right?
+{0}초 뒤 이전 설정으로 돌아갑니다.	Reverting in {0}s.
+그래픽	Graphics
+사운드	Sound
+키보드	Keyboard
+편의 기능	Accessibility
+게임 메뉴	Game Menu
+디스플레이	Display
+키보드 설정	Key Bindings
+그래픽 품질	Graphics Quality
+낮음	Low
+보통	Medium
+높음	High
+프레임 제한	Frame Rate Limit
+제한 없음	Unlimited
+수직 동기화	VSync
+화면 모드	Screen Mode
+전체 화면	Fullscreen
+창 모드	Windowed
+해상도	Resolution
+디스플레이 기본	Native Resolution
+플레이어 증강 효과만 조절합니다. 필드 이벤트 장판은 그대로 유지됩니다.	Adjusts player augment effects. Field hazard indicators stay fully visible.
+전체 음량	Master Volume
+배경음	Music
+전투 효과음	Combat Sounds
+UI 효과음	UI Sounds
+음소거	Mute
+움직임 줄이기	Reduce Motion
+프레임 수 표시	Show FPS
+다른 창으로 이동 시 일시정지	Pause in Background
+다른 창으로 이동 시 음소거	Mute in Background
+모든 버튼은 터치로도 사용할 수 있습니다.	You can also tap any button.
+계속하기	Resume
+이전 화면	Back
+출전 준비로 돌아가기	Back to Loadout
+메인 화면으로 돌아가기	Back to Title
+{0}: 탐험 기록  /  Esc: 설정 열기·뒤로	{0}: Run Journal  /  Esc: Settings or Back
+키 설정 초기화	Reset Key Bindings
+기본값	Defaults
+적용을 누르면 기본 설정을 저장합니다.	Select Apply to save the defaults.
+적용	Apply
+유지	Keep
+되돌리기	Revert
+출전 준비로 돌아갈까요?	Return to loadout?
+메인 화면으로 돌아갈까요?	Return to the title screen?
+현재 탐험은 종료되며 이 판은 이어할 수 없습니다.\n획득 골드와 저장된 영구 성장은 유지됩니다.	This ends your run. You will keep your gold and permanent upgrades.
+적용하지 않은 설정 변경은 저장되지 않습니다.	Unapplied changes will be lost.
+확인	Confirm
+웹 데모를 종료하려면 브라우저 탭을 닫아 주세요.	Close this browser tab to quit the web demo.
+켜짐	On
+꺼짐	Off
+변경 사항을 적용해 주세요.	Select Apply to save your changes.
+증강 효과 불투명도	Augment Effect Opacity
+듣기	Preview
+액티브	Active
+패시브	Passive
+설명만 보기: 상태 → 스킬 아이콘	View details under Status → Skill Icon
+대쉬	Dash
+발사체 ×2\n이동속도 ×2\n발사체 속도 ×2	Projectiles ×2\nMove speed ×2\nProjectile speed ×2
+패시브 Lv.{0}	Passive Lv.{0}
+액티브 Lv.{0}	Active Lv.{0}
+{0} · 액티브 Lv.{1}	{0} · Active Lv.{1}
+분사	Firing
+6개	6
+소환	Summon
+출전할 스테이지 선택	Choose a Stage
+현재 고른 캐릭터 · 장비 · 기본 능력치로 시작합니다	Start with your selected character, gear and base stats.
+스테이지 0 · 구강	Stage 0 · Mouth
+스테이지 1 · 위장	Stage 1 · Stomach
+스테이지 2 · 대장	Stage 2 · Colon
+필드 이벤트 탐험 · 랭킹 제외	Explore field events · Unranked
+일반 진행 · 랭킹 집계	Standard run · Ranked
+직접 입장 · 랭킹 제외	Direct entry · Unranked
+웹 데모는 스테이지 1까지	Web demo ends after Stage 1
+조작 연습 · 켜짐	Controls Tutorial · On
+조작 연습 다시하기	Replay Controls Tutorial
+실행 확인	Launch Check
+탐험 기록 가져오기	Import Progress
+이 PC에 이전 테스트 버전의 탐험 기록이 있습니다.\n현재 Steam 계정으로 재화·해금 기록을 가져올까요?\n\n기존 원본은 보관되며, 온라인 랭킹 기록은 이전되지 않습니다.	Progress from an earlier test version was found on this PC.\nImport its currency and unlocks into your current Steam account?\n\nYour original save will be kept. Online scores cannot be transferred.
+새로 시작	Start Fresh
+기록 가져오기	Import Save
+보급 유물 선택	Choose a Supply Relic
+이번 탐험에 추가할 유물을 하나 선택하세요	Choose one relic for this run.
+모든 유물을 보유하고 있습니다	You already have every relic.
+유물 획득	Claim Relic
+나중에 받기	Claim Later
+탐험 설정	Settings
+캐릭터정보	Character Info
+시너지 없음	No Synergy
+기본침	Basic Needle
+누적 피해 : {0}	Total Damage: {0}
+고귀 증강 안내	Noble Augment Guide
+획득한 특수 침의 효과가 기본 침에 적용됩니다.	Your basic needle inherits the effects of the special needles you collect.
+획득한 수치 강화 (공유 침에 적용)	Stat upgrades (shared across needles)
+오리지널 {0}/9	Signature {0}/9
+고귀	Noble
+사거리 안의 가까운 적을 조준해 직선으로 발사합니다. 발사된 침은 적을 다시 추적하지 않습니다. 필드를 클릭·터치하면 다음 한 발만 지정 방향으로 발사합니다. 기본 사거리는 아시 약 3⅓개 길이이며 사거리 강화로 늘어납니다.	Fires straight at a nearby enemy within range. Needles keep their course. Click or tap the field to aim your next shot. Base range is about 3⅓ Ashi lengths and increases with range upgrades.
+기본 무기	Starting Weapon
+{0}/초	{0}/s
+온라인 기록 준비 중	Preparing online score
+연습 기록 · 순위 등록 제외	Practice run · Unranked
+오프라인 출전 · 순위 등록 제외	Offline run · Unranked
+기록 전송 중	Submitting score
+최고기록 반영 완료	Personal best updated
+검증 조건 불일치 · 순위 등록 제외	Score could not be verified · Unranked
+연결 복구 후 기록 재전송	Score will be sent when reconnected
+온라인 기록 연결 실패	Unable to connect to online records
+Steam 랭킹 준비 중	Steam leaderboards coming soon
+랭킹 연결 준비 중	Connecting to leaderboards
+저장된 순위 · {0}	Saved standings · {0}
+자동 검수 · 순위 연결 제외	Test run · Unranked
+한 판 최고점 · {0}	Best run · {0}
+연결 대기 · 플레이 가능	Waiting for connection · Ready to play
+위로 이동	Move Up
+아래로 이동	Move Down
+왼쪽 이동	Move Left
+오른쪽 이동	Move Right
+상호작용	Interact
+설정 / 뒤로	Settings / Back
+소모품 {0}	Item {0}
+미지정	Unbound
+{0}에 키를 하나 이상 지정해 주세요.	Assign at least one key to {0}.
+Steam에서 게임을 다시 시작하고 있습니다.	Restarting the game through Steam.
+Steam에 로그인한 뒤 라이브러리에서 게임을 실행해 주세요.	Sign in to Steam and launch the game from your library.
+Steam 계정이 변경되었습니다. 게임을 다시 실행해 주세요.	Steam account changed. Please restart the game.
+(나)	(You)
+아이템 정보가 비어 있습니다.	No item data available.
+현재 판매하지 않는 아이템입니다.	This item is unavailable.
+이미 장착한 시작 아이템입니다.	This item is already equipped.
+시작 아이템은 최대 2개까지 장착할 수 있습니다.	Equip up to two starting items.
+실버 코인이 부족합니다.	Not enough silver.
+{0} 장착 완료	Equipped: {0}
+등급 없음	Unrated
+태그 없음	Untagged
+{0} 실버	{0} Silver
+장착됨	Equipped
+슬롯 가득 참	Slots Full
+구매	Buy
+아이템 없음	No Item
+이어하기	Continue
+아시 Lv.{0}	Ashi Lv.{0}
+아리 Lv.{0}	Ari Lv.{0}
+혁이 Lv.{0}	Hyuki Lv.{0}
+신이 Lv.{0}	Shini Lv.{0}
+현재 Lv.{0} · 불씨 소모형	Current Lv.{0} · Uses Embers
+현재 Lv.{0} · 재사용 {1}초	Current Lv.{0} · Cooldown: {1}s
+전체 스탯 보기	View All Stats
+모든 스탯	All Stats
+내가 먹은 증강	Collected Augments
+아이템 시너지 효과	Item Synergies
+전체 맵	Full Map
+삐약이	Chick
+상점	Shop
+{0} : {1} → {2}	{0}: {1} → {2}
+{0}  [{1}]	{0}  [{1}]
+Steam을 통해 다시 실행해 주세요.	Please relaunch the game through Steam.
+저장 기록을 읽으려면 게임을 최신 버전으로 업데이트해 주세요.	Update the game to read this save.
+저장 기록을 안전하게 열거나 저장하지 못했습니다.\n저장 공간과 파일 접근 권한을 확인한 뒤 다시 실행해 주세요.	Could not open or write your save safely.\nCheck your storage and file permissions, then restart the game.
+{0} 1/3	{0} 1/3
+{0} 2/3	{0} 2/3
+{0} 3/3	{0} 3/3

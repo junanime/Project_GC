@@ -1,0 +1,326 @@
+톡톡 · 환타 카멜레온	Pop, the Soda Chameleon
+환타 구체 3발 · 은신 순간이동 · 단일 환타 파도로 공격합니다.	Fires three soda orbs, vanishes to teleport, and sends a wave across the arena.
+은신 3초 뒤 현재 위치에 몸 외곽선이 나타납니다. 1초 안에 피하세요.	Three seconds after Pop vanishes, an outline marks your position. Move within one second.
+체력 회복	Healing Heart
+체력을 50 회복합니다.	Restores 50 HP.
+깨진 모래시계	Broken Hourglass
+사용하면 20초 동안 시간이 2배로 흐릅니다.	Doubles the stage clock speed for 20 seconds.
+자석	Magnet
+필드의 골드와 경험치를 끌어옵니다.	Pulls in gold and XP from across the field.
+침에 맞은 적에게 독이 남아 지속 피해를 줍니다.	Hits poison enemies and deal damage over time.
+체력이 높은 적에게 여러 번 맞혀 독을 유지하세요.	Keep landing hits to refresh poison on tough targets.
+침이 적에게 닿으면 주변까지 폭발 피해를 줍니다.	Needles explode on contact, damaging nearby enemies.
+적이 모인 곳을 겨냥하면 한 번에 여럿을 공격합니다.	Aim at a crowd to hit several enemies at once.
+기본침은 발사할 때만 적을 조준하지만, 유도침은 발사 직후부터 움직이는 적을 따라 부드럽게 휘어집니다.	Regular needles aim once when fired. Homing needles curve toward moving enemies.
+탐지 범위는 아시 약 4개 길이입니다. 추적 중에도 비행 거리는 제한되며 사거리 강화로 늘릴 수 있습니다.	The detection radius is about four Ashi body lengths. Range upgrades extend flight distance.
+침이 첫 적을 뚫고 뒤쪽 적까지 날아갑니다.	Needles pierce the first enemy and keep flying.
+몬스터가 한 줄로 모였을 때 효율적입니다.	Line enemies up to hit several with one shot.
+맞은 적에게 끈적한 꿀이 묻어 이동을 늦춥니다.	Sticky honey slows enemies on hit.
+빠른 적에게 먼저 맞혀 접근 속도를 줄이세요.	Tag fast enemies before they close the gap.
+침으로 적을 맞히면 체력을 흡수합니다. 회복은 1.5초에 한 번 발동합니다.	Needle hits drain health. Healing can trigger once every 1.5 seconds.
+피해를 입었다면 공격을 이어가며 회복하세요.	Keep attacking to recover lost HP.
+날아간 침이 돌아오며 적을 다시 공격합니다.	Needles fly back and can strike a second time.
+적을 사이에 두고 움직이면 왕복 경로를 활용할 수 있습니다.	Keep enemies between you and the returning needles.
+캐릭터 주변에 침술진이 펼쳐져 침을 발사합니다.	A formation around you fires needles.
+사방에서 다가오는 적을 진법의 공격 범위에 넣으세요.	Draw enemies into the formation from every side.
+침이 지나간 자리에 섬유 선이 남아 적에게 피해를 줍니다.	Needles leave damaging filaments behind them.
+적의 이동 경로를 가로지르도록 발사하세요.	Lay filaments across approaching enemies' paths.
+반복 적중하면 부식이 쌓여 적이 더 큰 피해를 받습니다.	Repeated hits build corrosion, making enemies take more damage.
+강한 적 하나를 집중 공격해 중첩을 쌓으세요.	Focus fire on a tough target to stack corrosion.
+침이 먼 거리를 날수록 타격이 강해집니다.	Needles hit harder the farther they travel.
+공간을 벌린 뒤 먼 적을 겨냥하세요.	Make some space, then aim at distant enemies.
+첫 침으로 표식을 남기고 다음 타격으로 터뜨립니다.	The first hit marks an enemy. The next hit detonates the mark.
+같은 적을 연속해서 맞혀 표식 추가 피해를 노리세요.	Hit the same target twice to trigger the bonus damage.
+캐릭터의 앞뒤 양쪽으로 침이 발사됩니다.	Fire needles both forward and backward.
+포위됐을 때 뒤쪽 적까지 함께 견제하세요.	Catch enemies behind you when surrounded.
+침 적중 위치에 소화액 웅덩이가 남아 피해를 줍니다.	Hits leave pools of digestive acid that damage enemies.
+적이 오래 머무를 길목에 웅덩이를 만드세요.	Place pools in chokepoints to keep enemies in the acid.
+침 적중이 이어질수록 공격 속도 효과가 쌓입니다.	Consecutive needle hits build attack speed.
+공격을 끊지 않고 지속해서 맞히세요.	Keep landing hits to maintain the effect.
+적에게 장내균을 쌓아 처치 보상을 늘립니다.	Stack gut flora on enemies to increase kill rewards.
+중첩된 적을 처치해 추가 경험치를 챙기세요.	Defeat affected enemies for bonus XP.
+씨앗이 3중첩되면 가까운 다른 적에게 가지가 뻗습니다.	At three seed stacks, a branch strikes another nearby enemy.
+적이 붙어 있을 때 씨앗을 빠르게 쌓으세요.	Build seed stacks while enemies are close together.
+침 적중 시 화상을 남겨 지속 피해를 줍니다.	Needle hits inflict a burn that deals damage over time.
+화상 중첩을 유지해 단단한 적을 태우세요.	Keep burns stacked against tough enemies.
+냉기 중첩이 쌓이면 일반 적을 얼립니다. 즉시 빙결에 실패할 때마다 다음 공격의 빙결 확률이 올라갑니다.	Chill stacks freeze regular enemies. Each failed instant freeze improves the next hit's freeze chance.
+빙결된 적에게 다음 침을 맞혀 추가 피해를 주세요.	Strike a frozen enemy with another needle for bonus damage.
+침의 연사력과 속도, 피해량이 증가합니다.	Increases needle fire rate, speed, and damage.
+빠르게 움직이며 연속 사격의 이점을 활용하세요.	Stay on the move and keep firing.
+침 적중 지점에서 충격파가 퍼져 주변 적을 밀칩니다.	Hits send out shockwaves that push back nearby enemies.
+뭉친 적을 맞혀 충격파에 함께 넣으세요.	Hit a cluster to catch several enemies in one shockwave.
+감염 증식	Infection Surge
+일정 시간 몬스터가 평소보다 빠르게 밀려옵니다.	Monsters spawn faster for a short time.
+한곳에 갇히지 말고 빈 공간으로 이동하세요.	Keep moving toward open ground.
+골드 러시	Gold Rush
+처치한 몬스터에게서 추가 골드가 나옵니다.	Defeated monsters drop extra gold.
+안전한 동선을 유지하며 처치와 수집을 함께 하세요.	Collect gold along a safe route as you fight.
+위산분비	Acid Secretion
+필드에 위산 장판이 생겨 접촉 시 피해를 입습니다.	Pools of stomach acid damage you on contact.
+장판 경계를 확인하고 빈 바닥으로 피하세요.	Watch the pool edges and dodge onto clear ground.
+환타 파도	Soda Wave
+화면 양옆 패널의 톡톡이 볼을 부풀린 뒤 하나의 환타 파도를 발사합니다.	Pop puffs up its cheeks at the side of the screen, then fires a single soda wave.
+좌우 교대로 나타나는 얼굴과 경고 경로를 보고 피하세요.	Watch the alternating faces and move out of the marked path.
+위산연동파	Peristaltic Wave
+화면 옆 꾸룩의 박수 뒤 장기의 쏠림이 시작됩니다.	Rumble claps at the screen edge, setting the stomach in motion.
+박수를 칠 때마다 다음 쏠림 방향으로 바뀝니다. 흐름을 보고 자리를 잡으세요.	Each clap changes the direction of the surge. Watch the flow and reposition.
+커피수혈	Coffee Infusion
+화면 옆 라떼가 뿜은 커피가 화면을 덮고 지나간 뒤 몬스터에게 커피 버프가 적용됩니다.	Latte sprays coffee across the screen, giving monsters a boost as the splash passes.
+커피가 걷히면 빨라진 몬스터를 조심하세요.	Watch for faster monsters when the coffee clears.
+제산 거품 폭주	Antacid Bubbles
+보글이 앞발을 모아 힘을 준 뒤 제산 거품이 생깁니다. 거품 밖에서는 피해를 입습니다.	Bubbles braces its front feet to create antacid bubbles. You take damage outside them.
+거품 안쪽을 따라 움직이며 바깥에 오래 머물지 마세요.	Stay inside a bubble as you move.
+타코야키 저격수	Takoyaki Sniper
+조준선을 따라 멀리서 탄환을 발사합니다.	Fires from a distance along a targeting line.
+붉은 조준선을 확인하고 옆으로 벗어나세요.	Sidestep the red sightline.
+영양분 도둑	Nutrient Thief
+필드에 떨어진 성장 자원을 노리고 접근합니다.	Moves in to steal growth pickups from the field.
+도망가기 전에 우선 처치하세요.	Take it down before it escapes.
+가까이 오면 붉게 경고한 뒤 폭발합니다.	Flashes red and explodes when you get close.
+깜빡이는 포자에게 거리를 벌리거나 대쉬로 빠져나오세요.	Back away or dash clear of a flashing spore.
+각설탕 몬스터	Sugar Cube
+큰 몸을 처치하면 작은 조각으로 분열합니다.	Splits into smaller pieces when defeated.
+한 번 쓰러뜨려도 끝이 아니에요. 작은 조각까지 처리하세요.	Finish off the fragments after the big cube falls.
+소금 버프 몬스터	Salt Booster
+주변 몬스터의 이동 속도를 높입니다. 적용된 몬스터에 파란색 +가 표시됩니다.	Speeds up nearby monsters. A blue plus marks affected enemies.
+버프가 퍼지기 전에 소금 몬스터부터 처치하세요.	Defeat the salt monster before its boost spreads.
+방향 반전 몬스터	Reversal Monster
+효과를 받으면 이동 입력 방향이 반대로 바뀝니다.	Reverses your movement controls.
+상태 표시를 확인하고, 효과가 끝날 때까지 이동 방향에 주의하세요.	Watch the status icon and adjust until the effect wears off.
+호두 다람쥐 도둑	Walnut Thief
+조심스럽게 다가오다가 가까워지면 양팔을 들고 빠르게 도망칩니다.	Creeps close, raises both arms, then bolts.
+탈출하기 전에 길을 가로막고 공격하세요.	Cut off its escape and attack.
+정예 각설탕	Elite Sugar Cube
+강한 몸을 처치해도 작은 조각으로 다시 분열합니다.	Splits into smaller fragments even after its tough shell falls.
+공간을 벌리며 나뉜 조각들까지 처치하세요.	Keep some distance and finish off the fragments.
+함정 몬스터	Snare Monster
+캐릭터를 붙잡아 움직임을 제한합니다.	Grabs you and restricts movement.
+표시된 방향키를 순서대로 4번 입력하면 탈출합니다. 모바일은 빛나는 매듭을 터치하세요.	Enter four directions in order to escape. On mobile, tap the glowing knots.
+체력 버프 몬스터	Health Booster
+주변 몬스터의 최대·현재 체력을 25% 높입니다. 적용된 몬스터에 빨간색 +가 표시됩니다.	Raises nearby monsters' current and maximum HP by 25%. A red plus marks them.
+체력 버프를 반복해서 주는 몬스터부터 처치하세요.	Take out the monster supplying the health boosts first.
+혈전과 미니스테이지	Blood Clots & Mini-Stages
+혈전 처치 → 입구 출현. 가까이서 E를 누르면 일반 미니스테이지에 입장합니다.	Defeat a clot to open a passage. Press E nearby to enter a normal mini-stage.
+Q로 과충전 시작 → 범위 안에서 처치 과제 완료 → E로 격화 입장!\n스킬 강화·레벨업 상자 보상.	Press Q to overcharge. Complete the kill objective inside the ring, then press E to enter the empowered stage.\nEarn skill upgrades and level-up chests.
+꾸룩 · 위산연동 카멜레온	Rumble, the Peristaltic Chameleon
+고유 탄막과 은신 순간이동을 사용합니다. 양발을 쿵쿵 구른 뒤 박수로 연동파를 2회 발동합니다.	Fires a unique barrage and teleports while hidden. It stomps its feet, then claps to trigger two waves.
+은신 3초 뒤 몸 외곽선 경고가 뜨면 1초 안에 벗어나세요. 미니보스 스킬에는 화면 옆 얼굴 연출이 없습니다.	An outline appears three seconds after it vanishes. Move within one second. Its attacks have no portrait cue.
+보글 · 제산거품 카멜레온	Bubbles, the Antacid Chameleon
+고유 탄막과 은신 순간이동을 사용합니다. 앞발을 모아 힘을 주면 제산 거품 장판이 생깁니다.	Fires a unique barrage and teleports while hidden. When its forefeet draw together, antacid bubbles form.
+라떼 · 커피수혈 카멜레온	Latte, the Coffee Chameleon
+고유 탄막과 은신 순간이동을 사용합니다. 입에서 뿜은 커피 분수가 내려오면 다른 몬스터가 강화됩니다.	Fires a unique barrage and teleports while hidden. Its coffee fountain boosts other monsters as it rains down.
+와작! · 치아 압박	와작! · Crushing Bite
+경고 뒤 치아가 맞물리며 큰 피해를 줍니다.	After a warning, the teeth snap together for heavy damage.
+치아 사이 빈틈이나 혀로 피하세요.	Dodge into a gap between the teeth or onto the tongue.
+한입 들어온다!	Incoming Bite!
+그림자 위로 음식이 떨어지고 음식 몬스터가 쏟아집니다.	Food falls onto the shadows, releasing a swarm of food monsters.
+낙하 그림자에서 벗어난 뒤 몬스터를 처치하세요.	Move clear of the shadow, then fight the swarm.
+물이 들어온다!	Incoming Water!
+입안으로 들어온 물살이 캐릭터와 몬스터를 밀어냅니다.	A rush of water pushes you and the monsters through the mouth.
+흐르는 방향을 보고 빈 길로 움직이세요.	Watch the current and move toward open ground.
+커피가 지나간 뒤 몬스터의 추격이 빨라집니다.	Monsters give chase faster after the coffee passes.
+몬스터가 다가오기 전에 퇴로를 확보하세요.	Find an escape route before they close in.
+탄산 보호막	Soda Shield
+탄산에 닿은 적은 20초 동안 침을 막는 거품에 싸입니다.	Enemies splashed with soda gain a needle-blocking bubble for 20 seconds.
+침을 세 번 맞혀 보호막을 깨세요.	Hit a shield with three needles to pop it.
+에취! · 재채기	에취! · Sneeze
+짧은 경고 뒤 강한 바람이 한 방향으로 붑니다.	After a brief warning, a strong wind blows in one direction.
+바람 방향을 보고 치아 주변으로 피하세요.	Watch the wind and take cover near the teeth.
+혀가 뒤집힌다!	Tongue Flip!
+입천장에 매달리면 이동과 대시 방향이 반대로 바뀝니다.	Your movement and dash controls reverse on the roof of the mouth.
+입천장 몬스터를 모두 처치하면 내려옵니다.	Defeat all the monsters on the palate to drop back down.
+딸꾹!	딸꾹!
+몬스터가 공중으로 들렸다가 다시 내려옵니다.	Monsters rise into the air, then drop back down.
+착지할 위치를 살피며 공격을 이어가세요.	Watch their landing spots and keep attacking.
+칫솔 청소	Toothbrush Sweep
+칫솔이 가로 → 세로 → 가로로 세 번 쓸고 갑니다.	The brush sweeps across, down, then across again.
+빗금 경고선 밖으로 피하세요.	Stay outside the striped warning lanes.
+풍선껌 보물배송	Bubblegum Delivery
+풍선에 달린 보상이 천천히 날아옵니다.	A balloon drifts in carrying treasure.
+풍선을 공격해 레벨업 상자를 떨어뜨리세요.	Pop it to drop a level-up chest.
+단맛 · 벌꿀집	Sweet · Honeycomb
+몬스터가 벌꿀집에 모여 먹기 시작합니다.	Monsters gather at the honeycomb and stop to feed.
+먹느라 멈췄을 때 모인 몬스터를 공격하세요.	Attack the crowd while it feeds.
+짠맛 · 소금결정	Salty · Salt Crystals
+소금결정 무리가 혀로 몰려옵니다.	A swarm of salt crystals rushes onto the tongue.
+좁은 곳에 갇히지 말고 무리의 빈틈으로 이동하세요.	Avoid corners and slip through gaps in the swarm.
+신맛 · 레몬 스프링	Sour · Lemon Spring
+통레몬을 밟으면 가장 가까운 이빨로 튀어 오릅니다.	Step on a whole lemon to bounce to the nearest tooth.
+적에게 몰렸을 때 레몬을 밟아 혀에서 벗어나세요.	Use a lemon to escape the tongue when cornered.
+쓴 한입	Bitter Bite
+쓴맛을 견디면 회복을 얻을 수 있습니다.	Endure the bitter taste to recover health.
+적과 거리를 벌린 뒤 선택해서 먹으세요.	Make space before you choose to eat it.
+매운맛 · 혀 전체 화상	Spicy · Scorched Tongue
+7초 뒤 혀 전체가 달아올라 10초 동안 매초 최대 체력의 10%를 잃어요.	After seven seconds, the whole tongue burns for ten seconds, dealing 10% of max HP each second.
+이빨로 대피하세요! 화살표를 따라 혀 가장자리에서 표시된 이빨 쪽으로 대시하세요.	Take cover on a tooth! Follow the arrow and dash from the tongue's edge toward the marked tooth.
+치석 굴림돌	Rolling Tartar
+혀 곳곳에 놓인 치석을 밀면 부딪힌 적이 피해를 입습니다.	Push tartar stones across the tongue to damage enemies in their path.
+적을 향해 치석을 밀거나 대시로 세게 차세요.	Push a stone toward enemies or dash into it for a stronger kick.
+민트 찹쌀 수호대	Mint Mochi Guard
+수호대가 혀 점프대를 향해 이동합니다. 체력은 80입니다.	The guard heads for the tongue's springboard. It has 80 HP.
+몬스터를 막아 수호대가 살아서 점프하도록 호위하세요.	Hold off the monsters so the guard can reach the jump alive.
+꿀꺽! · 소용돌이	꿀꺽! · Whirlpool
+구강 곳곳에 소용돌이가 생기고 마지막 삼키기가 시작됩니다.	Whirlpools appear throughout the mouth as the final swallow begins.
+소용돌이 사이를 피하고, 휩쓸릴 때는 대쉬로 탈출하세요.	Weave between whirlpools and dash free if one catches you.
+대변 배출	Bowel Movement
+통로를 따라 강한 바람이 불며 캐릭터와 몬스터를 밀어냅니다.	A powerful gust pushes you and the monsters along the passage.
+반대로 이동하면 저항할 수 있습니다. 벽과 적에 몰리지 않게 움직이세요.	Move against the gust and keep clear of walls and enemies.
+수분 흡수	Water Absorption
+마른 바닥에서는 이동이 느려집니다.	Dry ground slows your movement.
+촉촉하게 남은 길을 따라 이동하세요.	Follow the damp paths.
+찌꺼기 대이동	Debris Rush
+통로에 부술 수 있는 찌꺼기가 굴러옵니다.	Breakable debris rolls down the passage.
+찌꺼기를 공격해 안전한 길을 만드세요.	Break through the debris to open a safe route.
+잔여 영양분 노출	Exposed Nutrients
+회복과 경험치 영양분이 바닥에 나타납니다.	Health and XP nutrients appear on the floor.
+공격하지 말고 가까이에서 E로 상호작용해 바로 얻으세요.	Move close and press E to collect them.
+위산 범람	Acid Flood
+시간이 지나면 맵 아래쪽부터 위산이 차오릅니다.	Stomach acid starts rising from the bottom of the map.
+위산에 오래 닿으면 큰 피해를 입습니다. 맵 위쪽의 마른 땅으로 피하세요.	Lingering in acid deals heavy damage. Head up to dry ground.
+옥수수 팝콘포수	Popcorn Gunner
+조준선을 따라 멀리서 팝콘 탄을 발사합니다.	Fires popcorn from afar along its sightline.
+조준선이 멈추면 옆으로 피하세요.	Sidestep as soon as its aim locks.
+갈라진 밤알	Cracked Chestnut
+다가온 뒤 짧게 경고하고 자폭합니다.	Closes in, gives a brief warning, then explodes.
+경고가 보이면 거리를 벌리거나 대쉬로 피하세요.	Back off or dash clear when the warning appears.
+완두 꼬투리 형제	Pea Pod Brothers
+처치하면 작은 콩들이 나뉘어 나옵니다.	Release smaller peas when defeated.
+작아진 적까지 처리하며 이동할 공간을 남기세요.	Clear the peas and leave yourself room to move.
+검은목이 팔랑버퍼	Wood Ear Drummer
+버섯을 펼쳐 흔들며 주변 적을 빠르게 만듭니다. 파란 +가 표시됩니다.	Fans its cap to speed up nearby enemies. A blue plus marks them.
+버프를 퍼뜨리는 검은목이를 먼저 처치하세요.	Defeat the drummer before its boost spreads.
+흰목이 방패균	Snow Ear Shieldcap
+주변 적의 체력을 25% 높입니다. 빨간 +가 표시됩니다.	Raises nearby enemies' HP by 25%. A red plus marks them.
+흰목이를 우선 처치해 추가 버프를 막으세요.	Take down the shieldcap to prevent more boosts.
+겹꼬투리 콩군단	Pea Pod Legion
+큰 꼬투리가 여러 작은 콩으로 나뉩니다.	A large pod splits into several small peas.
+처치 뒤 생기는 조각에 포위되지 않게 빈 공간을 확보하세요.	Leave space so its fragments cannot surround you.
+가스주머니균	Gas Sac Microbe
+가스를 분출해 다른 몬스터를 플레이어 쪽으로 밀어냅니다.	Releases gas that pushes other monsters toward you.
+가스보다 밀려오는 몬스터의 위치를 살피세요.	Watch where the monsters are being pushed.
+요구르트 발효균	Yogurt Culture
+가까이 온 뒤 주위를 돌며 기포를 남깁니다.	Circles you at close range, leaving bubbles behind.
+기포가 없는 쪽으로 이동해 둘러싸이지 않도록 하세요.	Move toward a gap before the bubbles surround you.
+균사 봉합사	Mycelium Stitcher
+살아 있는 몬스터에 균사를 연결해, 죽으면 되살립니다.	Links threads to living monsters and revives them when they fall.
+연결된 적보다 봉합사를 먼저 처치해 부활을 끊으세요.	Defeat the stitcher first to stop its revivals.
+소금결정균	Salt Crystal Microbe
+체력 60%와 30%에 균열이 생기고, 죽을 때 네 조각이 날아갑니다.	Cracks at 60% and 30% HP, then scatters four shards on death.
+죽기 직전에 거리를 벌려 파편을 피하세요.	Step back before the final blow to dodge the shards.
+똥폭탄 쇠똥구리	Dung Bomb Beetle
+3초간 준비한 뒤 똥폭탄을 던지고 도망갑니다. 맞으면 느려집니다.	Winds up for three seconds, hurls a slowing dung bomb, then flees.
+던지기 전에 공격하면 똥을 떨어뜨리고 도망갑니다.	Hit it during the windup to make it drop the bomb and flee.
+비트 두더지	Beet Mole
+경험치를 먹고 땅속으로 숨는 행동을 반복합니다.	Eats XP, burrows, and repeats.
+먹는 2초 동안 공격하세요. 땅속에서는 직접 공격이 닿지 않습니다.	Attack during its two-second feeding window. Direct attacks cannot hit it underground.
+미역 함정	Seaweed Snare
+밟으면 붙잡혀 움직일 수 없게 됩니다.	Stepping on it traps you in place.
+표시된 방향키를 순서대로 입력해 탈출하세요.	Enter the directions shown in order to break free.
+가까이 다가오면 빠르게 도망갑니다.	Runs away when you approach.
+탈출하기 전에 처치해 점수를 얻으세요.	Take it down before it escapes to earn points.
+구강 탐험 · 혀와 치아	Mouth · Tongue & Teeth
+혀와 이빨 사이를 건널 때는 가장자리에서 건너편을 향해 대시하세요.	To cross between the tongue and the teeth, dash from the edge toward the other side.
+앞니에서도 혀 쪽으로 대시하면 돌아갈 수 있어요.	You can also dash back to the tongue from a front tooth.
+충치 치료	Treat a Cavity
+충치 주변에 머물러 치료하면 보상을 얻습니다.	Stay near a cavity to treat it and earn a reward.
+치료 범위를 지키며 다가오는 몬스터를 막으세요.	Defend the treatment area from approaching monsters.
+대장 탐험 · 선택 미니보스	Colon · Optional Mini-Bosses
+여섯 거주지에서 원하는 미니보스를 소환할 수 있습니다.	Choose a mini-boss to summon at any of six habitats.
+미니보스는 선택입니다. 좌측 하단 왕좌에서 변비왕을 깨워 처치하고 지팡이 열쇠를 챙기세요.	Mini-bosses are optional. Wake the King of Constipation at the throne in the lower left, defeat him, and take the staff key.
+달콤한 향기 · 보스의 흔적	Sweet Scent · Boss Trail
+노란 향기가 오는 쪽을 따라가면 바닥에 묻힌 보스 파츠가 있습니다.	Follow the yellow scent to a boss part buried in the floor.
+준비가 되면 파츠 가까이에서 E를 눌러 보스를 소환하세요.	When ready, approach the part and press E to summon the boss.
+엘리트 자판기	Elite Vending Machine
+상호작용하면 강한 몬스터들이 나타납니다.	Interacting summons powerful monsters.
+회복과 스킬을 준비한 뒤 E를 누르세요.	Get your health and skill ready before pressing E.
+! 위장의 일을 해결했구나. 정말 수고 많았다!	! The stomach is safe again. You did well!
+계속 수고해라.	Keep up the good work.
+끝	Finish
+웹 데모 · 탐험 완료	Web Demo · Expedition Complete
+메인화면으로	Main Menu
+한의사 · 첫 보스 튜토리얼	Doctor · First Boss Guide
+한의사	Doctor
+다음	Next
+인트로 시작	Start Intro
+인트로를 건너뛸까요?	Skip the intro?
+건너뛰면 메인화면으로 이동합니다.	Skipping takes you to the main menu.
+계속 보기	Keep Watching
+건너뛰기	Skip
+눈치채면 빠르게 도망!	Runs as soon as it spots you!
+조심스럽게 접근	Approaches cautiously
+볼 팽창 · 경로 경고	Cheeks puff up · Watch the marked path
+옆으로 피해 탄산액 회피	Sidestep the soda spray
+기본 공격 · 고유 탄막 3발	Basic attack · Three unique shots
+3초 은신 → 현재 위치에 외곽 경고	Vanishes for 3s, then marks your position
+1초 경고 동안 자리를 피하세요	Move during the 1s warning
+출현 순간 몸에 닿으면 피해	Touching it as it reappears deals damage
+양발 쿵쿵 → 박수 · 연동파 2회	Stomps and claps · Two waves
+앞발 모아 끄응 → 거품 안으로 이동	Braces its forefeet · Get inside a bubble
+커피 분수 → 주변 몬스터 강화	Coffee fountain · Nearby monsters gain a boost
+볼 팽창 → 단일 환타 파도	Cheeks puff up · One soda wave
+자석 사용 → 코인·경험치 수집	Use the magnet to collect coins and XP
+체력 회복 아이템 사용	Use a healing item
+눌러서 출발	to set off
+또는	or
+이동 연습	Movement
+네 방향으로 움직여 보세요.   {0}/4	Move in all four directions.   {0}/4
+대시 연습	Dash
+두 번 대시해 보세요.   {0}/2	Dash twice.   {0}/2
+오른쪽 적에게 스킬을 써 보세요.	Use your skill on the enemy to your right.
+변신했어요! 오른쪽 적에게 대시하세요.	You've transformed! Dash into the enemy on your right.
+적을 향해 키를 길게 눌러 불을 뿜으세요.	Face the enemy and hold the key to breathe fire.
+적 곁에서 회전하는 침을 맞히세요.	Get close and hit the enemy with your spinning needles.
+적이 얼면 침으로 마무리하세요.	Freeze the enemy, then finish it with needles.
+강화된 침으로 적을 처치하세요.	Defeat the enemy with your powered-up needles.
+캐릭터 상태	Character Stats
+상태 창을 열어 보세요.	Open your character stats.
+체력과 아이템	HP & Items
+몬스터와 부딪히면 체력이 줄어요.	Bumping into a monster costs HP.
+아이템 상자	Item Chest
+키를 눌러 상자를 열어 보세요.	Press the key to open the chest.
+오른쪽 상자로 다가가세요.	Approach the chest on your right.
+아이템 획득	Item Collected
+하트가 아래 아이템 칸에 들어가요.	The heart goes into your item slot below.
+아래 칸의 하트를 사용해 보세요.	Use the heart in your item slot.
+체력을 회복했어요!	HP restored!
+필드의 다른 아이템도 찾아보세요.	Look for more items out in the field.
+튜토리얼 완료!	Tutorial Complete!
+시작 전, 게이지만 확인하세요	Know Your Gauges
+안내 중에는 게임 시간이 흐르지 않습니다	Game time pauses during this guide.
+체력	Health
+빨간 게이지가 모두 줄면\n생존 종료	Red shows your HP.\nAt zero, your run ends.
+대시	Dash
+파란 게이지가 차면\n빠르게 회피	Dash when the\nblue gauge fills.
+액티브 연료	Skill Fuel
+액티브 스킬	Active Skill
+노란 게이지는 불씨 연료\n키를 길게 누르면 연속 발사	Yellow shows fuel.\nHold to breathe fire.
+노란 게이지가 차면\n스킬 사용 가능	Fill the yellow gauge\nto use your skill.
+시작 오리지널 · {0}  /  {1}  /  {2}  ·  각 1단계	Starting augments · {0} / {1} / {2} · Each at Lv. 1
+클릭 또는	Click or
+눌러서 조작 연습	to practice
+인트로 준비 중…	Preparing intro…
+화면을 눌러 인트로를 시작하세요	Tap to start the intro
+화면 두 번 터치 · 건너뛰기	Tap twice to skip
+Esc 두 번 / 화면 두 번 클릭 · 건너뛰기	Press Esc twice or double-click to skip
+한 번 더 터치하면 건너뛰기 확인창이 열립니다	Tap again to open the skip prompt
+Esc 또는 화면을 한 번 더 누르면 건너뛰기 확인창이 열립니다	Press Esc or click again to open the skip prompt
+위산 두꺼비	Acid Toad
+환타 두꺼비	Soda Toad
+무기 안내	Weapon Guide
+스테이지 이벤트	Stage Events
+필드 기믹	Field Mechanics
+사용 아이템	Usable Items
+미니보스	Mini-Bosses
+특수 몬스터	Special Monsters
+혈전 과충전	Clot Overcharge
+이렇게 해보세요	Try It
+대응 방법	How to React
+어떤 일이 일어나나요?	What Happens?
+혁이의 대응	Hyuki's Strategy
+확인 · SPACE	Confirm · SPACE
+다시 보기	Replay
+{0}! 위장의 일을 해결했구나. 정말 수고 많았다!	{0}! The stomach is safe again. You did well!
+이제 {0} 탐험을 시작해 볼까요?	Ready to explore the {0}?
+{0}의 대응	{0}'s Strategy
+이번 연습은 지존 확정!   마음에 드는 카드를 골라 보세요.	All three are Supreme! Pick your favorite.
+조금 아쉬운데요~   새로고침해 볼까요?	We can do better. Try a reroll!

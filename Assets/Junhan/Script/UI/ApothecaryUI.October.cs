@@ -44,7 +44,8 @@ namespace Vampire
             var effect=ImageAt(preview,null,0,0,1,1);
             portrait=ImageAt(preview,CharacterSprite(character),.05f,-.07f,.95f,1.08f);
             var motion=preview.gameObject.AddComponent<PreparationSkillPreview>();motion.character=character;motion.body=portrait;motion.effect=effect;
-            Label(content,character.name,.19f,.505f,.365f,.551f,27);
+            var selectedName=Label(content,character.name,.15f,.505f,.405f,.551f,27);
+            CampaignLanguage.CharacterIntroduction(selectedName);
             Panel(content,.128f,.333f,.437f,.505f);
             IdentityHeader(content,"기본 능력치",.14f,.457f,.286f,.498f,18);
             Label(content,$"체력 {character.hp:0}   방어 {character.armor}\n이동 {character.movespeed:0.##}   행운 {character.luck:0.##}",.14f,.357f,.288f,.448f,17);

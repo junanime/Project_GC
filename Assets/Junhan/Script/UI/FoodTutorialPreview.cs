@@ -25,7 +25,7 @@ namespace Vampire
                 if(config!=null){var hyuki=config.characters.FirstOrDefault(c=>OctoberArt.CharacterKey(c)=="Hyuki");if(hyuki!=null)player.sprite=OctoberArt.Character(hyuki,0);}
                 actor.preserveAspect=player.preserveAspect=true;
                 extras=new Image[6];for(int i=0;i<extras.Length;i++)extras[i]=Picture("Demo effect "+i,root);
-                var label=AugmentPanelTheme.Rect("Demo caption",root);caption=label.gameObject.AddComponent<Text>();
+                var label=AugmentPanelTheme.Rect("Demo caption",root);caption=label.gameObject.AddComponent<Vampire.CampaignLegacyText>();
                 caption.font=Resources.Load<Font>("TrainingUI/Cafe24Ssurround");caption.fontSize=18;caption.alignment=TextAnchor.MiddleCenter;caption.color=OctoberArt.Ink;caption.raycastTarget=false;
                 AugmentPanelTheme.Anchors(label,new Vector2(.03f,.02f),new Vector2(.97f,.19f));
             }

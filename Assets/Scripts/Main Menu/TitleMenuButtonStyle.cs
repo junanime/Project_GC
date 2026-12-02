@@ -61,7 +61,7 @@ namespace Vampire
                 var input = button.gameObject.AddComponent<TitleMenuButtonInput>(); input.owner = this; input.index = i;
                 surface.owner = this; surface.index = i; surface.button = button;
                 surfaces[i] = surface; button.targetGraphic = oldImage;
-                var label = new GameObject("Label", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+                var label = new GameObject("Label", typeof(RectTransform)).AddComponent<TextMeshProUGUI>().ForCampaign();
                 label.transform.SetParent(rect, false); label.font = runtimeFont != null ? runtimeFont : font;
                 label.text = names[i]; label.alignment = TextAlignmentOptions.Midline;
                 label.fontStyle = FontStyles.Bold; label.raycastTarget = false;

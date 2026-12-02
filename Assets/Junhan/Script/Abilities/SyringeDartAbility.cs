@@ -1483,7 +1483,7 @@ namespace Vampire
             textObject.transform.SetParent(parent, false);
             textObject.transform.localPosition = new Vector3(0f, needleShotgunAmmoTextYOffset, 0f);
 
-            needleShotgunAmmoText = textObject.AddComponent<TextMeshPro>();
+            needleShotgunAmmoText = textObject.AddComponent<TextMeshPro>().ForCampaign();
             needleShotgunAmmoText.alignment = TextAlignmentOptions.Center;
             needleShotgunAmmoText.fontSize = Mathf.Max(0.1f, needleShotgunAmmoTextFontSize);
             needleShotgunAmmoText.color = needleShotgunAmmoTextColor;

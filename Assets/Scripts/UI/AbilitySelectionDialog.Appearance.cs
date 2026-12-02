@@ -6,7 +6,8 @@ namespace Vampire
 {
     public partial class AbilitySelectionDialog
     {
-        RectTransform panelContent, panelDimmer;
+        RectTransform panelContent, panelDimmer, englishTrainingBanner;
+        Image koreanTrainingBanner;
         TextMeshProUGUI originalRewardNotice;
         Button skipButton;
         readonly Vector3[] panelScreenCorners = new Vector3[4];
@@ -28,10 +29,12 @@ namespace Vampire
             dimmer.raycastTarget = true; panelDimmer = dimmer.rectTransform; panelDimmer.SetAsFirstSibling();
             panelContent = AugmentPanelTheme.Rect("Training content", transform);
             AugmentPanelTheme.Box(panelContent, Vector2.zero, new Vector2(1280,720));
-            var banner=AugmentPanelTheme.Fill("Training banner",panelContent,Color.white);
-            // Approved lettering, ribbon, leaves and subtitle plaque form one piece of artwork.
-            banner.sprite=OctoberArt.Get("TrainingUI/TrainingBanner");banner.preserveAspect=true;
-            AugmentPanelTheme.Box(banner.rectTransform,new Vector2(0,283),new Vector2(392,137));
+            koreanTrainingBanner=AugmentPanelTheme.Fill("Training banner",panelContent,Color.white);
+            koreanTrainingBanner.sprite=OctoberArt.Get("TrainingUI/TrainingBanner");
+            koreanTrainingBanner.preserveAspect=true;
+            AugmentPanelTheme.Box(koreanTrainingBanner.rectTransform,new Vector2(0,283),new Vector2(392,137));
+            englishTrainingBanner=CreateEnglishTrainingBanner();
+            UpdateBannerLanguage();
             abilityCardsParent.SetParent(panelContent,false);
             AugmentPanelTheme.Box((RectTransform)abilityCardsParent,new Vector2(0,-14),new Vector2(890,454));
             var parentImage = abilityCardsParent.GetComponent<Image>(); if(parentImage != null) parentImage.enabled = false;
@@ -107,6 +110,37 @@ namespace Vampire
 
         internal void SkipFromKeyboard() => NumberedCardChoice.TryShortcut(skipButton, KeyCode.Escape);
 
+        RectTransform CreateEnglishTrainingBanner()
+        {
+            var banner=AugmentPanelTheme.Rect("English training banner",panelContent);
+            AugmentPanelTheme.Box(banner,new Vector2(0,283),new Vector2(392,137));
+            var plaque=TrainingUITheme.Pill("Subtitle plaque",banner,OctoberArt.Ink,new Vector2(.10f,.07f),new Vector2(.90f,.35f));
+            plaque.frame=true;plaque.radius=16;plaque.insetColor=AugmentPanelTheme.Paper;
+            var subtitle=AugmentPanelTheme.Label("Training subtitle",plaque.transform,TrainingUITheme.Font,"Choose an augment to grow stronger.",16);
+            AugmentPanelTheme.Anchors(subtitle.rectTransform,new Vector2(.03f,.04f),new Vector2(.97f,.89f));
+            subtitle.color=OctoberArt.Ink;
+
+            var ribbon=AugmentPanelTheme.Fill("Blank training ribbon",banner,Color.white);
+            ribbon.sprite=OctoberArt.Get("OctoberUI/Banner");
+            AugmentPanelTheme.Anchors(ribbon.rectTransform,new Vector2(0,.25f),new Vector2(1,.96f));
+            var heading=AugmentPanelTheme.Label("Training heading",ribbon.transform,TrainingUITheme.Font,"Training",38);
+            AugmentPanelTheme.Anchors(heading.rectTransform,new Vector2(.19f,.29f),new Vector2(.81f,.88f));
+            heading.fontStyle=FontStyles.Bold;
+            heading.color=new Color(1f,.94f,.63f);
+            var shadow=heading.gameObject.AddComponent<Shadow>();
+            shadow.effectColor=OctoberArt.Ink;shadow.effectDistance=new Vector2(1.5f,-2f);
+            return banner;
+        }
+
+        void UpdateBannerLanguage()
+        {
+            bool english=CampaignLanguage.IsEnglish;
+            if(englishTrainingBanner.gameObject.activeSelf!=english)
+                englishTrainingBanner.gameObject.SetActive(english);
+            if(koreanTrainingBanner.gameObject.activeSelf==english)
+                koreanTrainingBanner.gameObject.SetActive(!english);
+        }
+
         public void SkipAbilities()
         {
             if(!menuOpen || SelectionAnimating || practiceOwner != null)return;
@@ -139,6 +173,7 @@ namespace Vampire
 
         void UpdatePanelLayout()
         {
+            UpdateBannerLanguage();
             bool noble = false;
             foreach (Transform child in abilityCardsParent)
             {

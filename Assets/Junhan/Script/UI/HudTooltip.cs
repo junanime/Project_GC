@@ -46,7 +46,7 @@ namespace Vampire
             if (overlay == null) Create();
             title.text = heading?.Invoke() ?? "";
             body.text = description?.Invoke() ?? "";
-            float height = Mathf.Clamp(body.GetPreferredValues(body.text, 324, 0).y + 88, 150, 400);
+            float height = Mathf.Clamp(body.GetPreferredValues(CampaignLanguage.Translate(body.text), 324, 0).y + 88, 150, 400);
             card.sizeDelta = new Vector2(360, height);
             RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRect, Mouse.current.position.ReadValue(), null, out var p);
             RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRect, Screen.safeArea.min, null, out var min);
