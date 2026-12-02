@@ -31,6 +31,7 @@ namespace Vampire
 
         public static bool AllowedKey(string key) => !string.IsNullOrEmpty(key) && key.Length <= 200 &&
             (key == "LobbySilverCoins" || key == "Coins" || key == "EquippedRelicId" || key == CapsuleDoctorDialogue.SeenKey ||
+             key == ExplorerNickname.Key || key == GStarControlPractice.CompletionKey ||
              key.StartsWith("LobbyUnlock.", StringComparison.Ordinal) || key.StartsWith("RelicUnlocked_", StringComparison.Ordinal) ||
              key.StartsWith("October.StartingNeedle.", StringComparison.Ordinal) || key.StartsWith("October.NeedleEnabled.", StringComparison.Ordinal) ||
              key.StartsWith("tutorial.first-discovery.v1.", StringComparison.Ordinal));

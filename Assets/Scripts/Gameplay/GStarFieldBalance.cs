@@ -46,12 +46,13 @@ namespace Vampire
 
         // Elapsed field time, excluding menus, loading, and mini-stage visits.
         public const int SecondsPerTier = 90, LastTier = 10;
+        public const int KingStartingHealth = 6000, KingHealthPerTier = 1500;
         public static int SummonTier(float fieldSeconds) =>
             Mathf.Clamp(Mathf.FloorToInt(fieldSeconds / SecondsPerTier), 0, LastTier);
 
         public static float HabitatHealth(float speciesBudget, int tier) =>
-            Mathf.Round(speciesBudget * Mathf.Lerp(.45f, 1f, tier / (float)LastTier));
+            Mathf.Round(speciesBudget * (.30f + .045f * tier));
 
-        public static float KingHealth(int tier) => Mathf.Lerp(12000f, ConstipationKingRuntime.MaximumHealth, tier / (float)LastTier);
+        public static float KingHealth(int tier) => KingStartingHealth + KingHealthPerTier * tier;
     }
 }

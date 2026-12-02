@@ -40,10 +40,12 @@ namespace Vampire
             Debug.LogError("[Progress] " + e.GetType().Name + ": " + e.Message);
         }
         static bool Writable => store != null && error == null && !prompt && SteamRuntime.Ready;
+        public static bool IsLegacyString(string key) => key == "EquippedRelicId" || key == ExplorerNickname.Key;
         static IEnumerable<string> LegacyKeys()
         {
             yield return "LobbySilverCoins"; yield return "Coins"; yield return "EquippedRelicId"; yield return CapsuleDoctorDialogue.SeenKey;
             yield return GStarControlPractice.CompletionKey;
+            yield return ExplorerNickname.Key;
             var config = Resources.Load<ApothecaryUIConfig>("ApothecaryUIConfig");
             if (config != null)
             {
@@ -68,7 +70,7 @@ namespace Vampire
                 if (import)
                 {
                     foreach (var key in LegacyKeys()) if (PlayerPrefs.HasKey(key))
-                    { if (key == "EquippedRelicId") store.SetString(key, PlayerPrefs.GetString(key)); else store.SetInt(key, PlayerPrefs.GetInt(key)); }
+                    { if (IsLegacyString(key)) store.SetString(key, PlayerPrefs.GetString(key)); else store.SetInt(key, PlayerPrefs.GetInt(key)); }
                 }
                 store.Save(); // Commit first. Never consume the receipt if saving failed.
                 if (import) { PlayerPrefs.SetString(ImportOwnerKey, SteamRuntime.AccountId); PlayerPrefs.Save(); }

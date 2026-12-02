@@ -117,7 +117,7 @@ namespace Vampire.Tests.Editor
         }
         static Pref ReadPreference(string key)
         {
-            var p = new Pref { key = key, had = PlayerPrefs.HasKey(key), kind = key == "EquippedRelicId" || key == GamePreferences.SaveKey ? "string" : key == "Apothecary.Volume" ? "float" : "int" };
+            var p = new Pref { key = key, had = PlayerPrefs.HasKey(key), kind = ProgressPrefs.IsLegacyString(key) || key == GamePreferences.SaveKey ? "string" : key == "Apothecary.Volume" ? "float" : "int" };
             if (p.kind == "string") p.text = PlayerPrefs.GetString(key);
             else if (p.kind == "float") p.real = PlayerPrefs.GetFloat(key);
             else p.number = PlayerPrefs.GetInt(key);

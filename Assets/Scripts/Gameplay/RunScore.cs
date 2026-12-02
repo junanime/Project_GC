@@ -21,7 +21,7 @@ namespace Vampire
         public static RunScore Current { get; private set; }
         public RunScoreData Data { get; private set; } = new RunScoreData();
         public string Exclusion { get; private set; }
-        public string Submission { get; private set; } = "온라인 기록 준비 중";
+        public string Submission { get; private set; } = QaLeaderboard.OnlineEnabled ? "온라인 기록 준비 중" : QaLeaderboard.ComingSoon;
         readonly HashSet<int> portals = new HashSet<int>();
         readonly HashSet<int> overcharges = new HashSet<int>();
         LevelManager level;
@@ -43,7 +43,7 @@ namespace Vampire
             if (owner.GetComponent<RunScore>() != null) return;
             var run = owner.gameObject.AddComponent<RunScore>();
             Current = run; run.level = owner;
-            run.ticket = BeginAfterPrevious();
+            if (QaLeaderboard.OnlineEnabled) run.ticket = BeginAfterPrevious();
             CombatPacingProbe.Begin();
         }
         void OnDestroy() { if (Current == this) Current = null; }
@@ -82,7 +82,7 @@ namespace Vampire
             if (finished) return;
             finished = true; Data.success = success;
             CombatPacingProbe.End();
-            pendingFinish = FinishOnline();
+            if (QaLeaderboard.OnlineEnabled) pendingFinish = FinishOnline();
         }
         async Task FinishOnline()
         {

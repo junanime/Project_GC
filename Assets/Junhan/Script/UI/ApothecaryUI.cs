@@ -147,7 +147,7 @@ namespace Vampire
             UpdatePreferencesUI();
             FitFrameToScreen();
             if (ColonExitBlocksMenus) { UpdateColonExitModal(); return; }
-            if (dirty && !starting) { dirty = false; Render(); }
+            if (dirty && !starting && Page != "rankingName") { dirty = false; Render(); }
             if (portrait != null && portrait.GetComponentInParent<CharacterIdlePreview>() == null && previewCharacter != null && !(Page == "result" && !passed))
             {
                 Sprite[] frames = previewCharacter.idleSpriteSequence;
@@ -286,7 +286,7 @@ namespace Vampire
             portrait = IdlePreview(character,.41f,.395f,.59f,.665f);
             string[] labels = {"게임 시작","잠금 해제","설정","종료"};
             string[] pages = {"prepare","unlock","settings","exit"};
-            for (int i=0;i<4;i++) { int n=i; ActionButton(content,labels[i],.355f,.29f-i*.078f,.645f,.36f-i*.078f,()=>Show(pages[n]),i==0); }
+            for (int i=0;i<4;i++) { int n=i; ActionButton(content,labels[i],.355f,.29f-i*.078f,.645f,.36f-i*.078f,()=>OpenTitlePage(pages[n]),i==0); }
         }
         public static Sprite CharacterSprite(CharacterBlueprint c)
         {

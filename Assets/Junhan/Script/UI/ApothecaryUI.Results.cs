@@ -80,7 +80,7 @@ namespace Vampire
             }
             ActionButton(content,"메인으로",.13f,.02f,.355f,.105f,()=>ReturnToLobby(false));
             runScoreStatus=Label(content,"",.25f,.777f,.93f,.807f,16);
-            ActionButton(content,"다시하기",.387f,.02f,.613f,.105f,()=>{CrossSceneData.CharacterBlueprint=character;CrossSceneData.ClearStartingLobbyItems();StageEntryLoading.Begin(character);});
+            ActionButton(content,"다시하기",.387f,.02f,.613f,.105f,()=>level?.Restart());
             ActionButton(content,"준비화면",.645f,.02f,.87f,.105f,()=>ReturnToLobby(true),true);
         }
         Sprite ResultSourceIcon(string name)

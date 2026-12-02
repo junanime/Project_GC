@@ -37,6 +37,7 @@ namespace Vampire
         {
             TrainingUITheme.Counter(monstersKilledText,"HudLeaf",156);
             TrainingUITheme.Counter(coinsGainedText,"HudCoin",22);
+            if (coinsGainedText != null) coinsGainedText.text = coinsGained.ToString();
         }
 
         public void IncrementMonstersKilled()
@@ -48,7 +49,7 @@ namespace Vampire
         public void IncreaseCoinsGained(int amount)
         {
             coinsGained += amount;
-            coinsGainedText.text = coinsGained.ToString();
+            if (coinsGainedText != null) coinsGainedText.text = coinsGained.ToString();
         }
 
         public void IncreaseDamageDealt(float damage)

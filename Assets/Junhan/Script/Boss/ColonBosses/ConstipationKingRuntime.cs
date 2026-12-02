@@ -7,7 +7,8 @@ namespace Vampire
     // A stage-final actor, deliberately separate from the six optional habitat encounters.
     public sealed partial class ConstipationKingRuntime : IDamageable
     {
-        public const float Size = 4.8f, MaximumHealth = 34000f, BodyRadius = 1.3f;
+        public const float Size = 4.8f, BodyRadius = 1.3f;
+        public const float MaximumHealth = GStarFieldBalance.KingStartingHealth + GStarFieldBalance.KingHealthPerTier * GStarFieldBalance.LastTier;
         public const int PatternCount = 10;
         public static readonly List<ConstipationKingRuntime> Active = new List<ConstipationKingRuntime>();
         public Character Player { get; private set; }

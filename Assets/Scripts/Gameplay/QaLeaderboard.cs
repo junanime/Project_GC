@@ -17,8 +17,20 @@ namespace Vampire
     public static class QaLeaderboard
     {
         public const string Board = "qa_s1_v1";
-        // Automated play sessions must not authenticate, flush a player's queued
-        // score, or save test results. Editor-only: shipped game behavior is unchanged.
+        public const string ComingSoon = "Steam 랭킹 준비 중";
+        // Publishing the campaign does not enable the old QA leaderboard. Opt in
+        // only when the Steam leaderboard for the release has been configured.
+        public static bool OnlineEnabled
+        {
+            get
+            {
+#if GC_STEAM_RANKING
+                return SteamRuntime.IsSteamBuild && !IsBatchQa;
+#else
+                return false;
+#endif
+            }
+        }
         public static bool IsBatchQa
         {
             get
@@ -71,7 +83,7 @@ namespace Vampire
         }
         public static async Task Ready()
         {
-            if (IsBatchQa) return;
+            if (!OnlineEnabled) return;
             SteamRuntime.EnsureInitialized();
             if (SteamRuntime.IsSteamBuild && !SteamRuntime.Ready) throw new InvalidOperationException("Steam identity unavailable");
             if (initialization == null || initialization.IsFaulted || initialization.IsCanceled) initialization = Connect();
@@ -104,6 +116,7 @@ namespace Vampire
         public static async void Refresh(bool force = false)
         {
             if (IsBatchQa) { Status = "자동 검수 · 순위 연결 제외"; return; }
+            if (!OnlineEnabled) { Status = ComingSoon; return; }
             if (refreshing || (!force && Time.realtimeSinceStartup < nextRefresh)) return;
             refreshing = true; nextRefresh = Time.realtimeSinceStartup + 120;
             try
@@ -140,7 +153,7 @@ namespace Vampire
         }
         public static async Task<string> BeginRun()
         {
-            if (IsBatchQa) return null;
+            if (!OnlineEnabled) return null;
             await gate.WaitAsync();
             try
             {
@@ -155,7 +168,7 @@ namespace Vampire
         }
         public static async Task<bool> Submit(string id, RunScoreData data)
         {
-            if (IsBatchQa) return false;
+            if (!OnlineEnabled) return false;
             await gate.WaitAsync();
             try
             {
@@ -169,7 +182,7 @@ namespace Vampire
         }
         public static async Task<bool> SetNickname(string name)
         {
-            if (IsBatchQa) return false;
+            if (!OnlineEnabled) return false;
             name = (name ?? "").Trim();
             if (name.Length < 2 || name.Length > 12 || !name.All(c => char.IsLetterOrDigit(c) || c == '_' || c == '-')) return false;
             await gate.WaitAsync();

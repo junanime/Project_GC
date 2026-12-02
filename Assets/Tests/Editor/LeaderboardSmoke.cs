@@ -45,10 +45,53 @@ namespace Vampire.Tests.Editor
         static Task<QaLeaderboard.Reply> Call(string action,string json)=>CloudCodeService.Instance.CallEndpointAsync<QaLeaderboard.Reply>("QaRun",new Dictionary<string,object>{{"action",action},{"payload",json}});
         static string Payload(string id,RunScoreData data)=>JsonUtility.ToJson(data).TrimEnd('}')+",\"runId\":\""+id+"\"}";
         static void Capture(string file)=>typeof(Ver4PlaySmoke).GetMethod("CaptureView",BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,new object[]{file});
+        static void CheckOfflineNickname()
+        {
+            var ui=ApothecaryUI.Instance;
+            var movie=UnityEngine.Object.FindObjectOfType<IntroMovie>();
+            if(movie!=null){movie.RequestSkip();movie.RequestSkip();movie.ConfirmSkip();}
+            bool hadName=ProgressPrefs.HasKey(ExplorerNickname.Key);
+            string before=ExplorerNickname.Current;
+            void Click(string label) => ui.GetComponentsInChildren<UnityEngine.UI.Button>().Single(b=>b.name=="Button "+label).onClick.Invoke();
+            try
+            {
+                ProgressPrefs.DeleteKey(ExplorerNickname.Key);
+                ui.Show("main");
+                Click("게임 시작");
+                Check(ui.Page=="rankingName","first play opens nickname before preparation");
+                var input=ui.GetComponentInChildren<TMPro.TMP_InputField>();
+                Check(input!=null && !input.richText && !input.textComponent.richText,"Hangul composition stays plain text");
+                input.text="<u>가</u>";input.onSubmit.Invoke(input.text);
+                Check(ui.Page=="rankingName" && ExplorerNickname.Current=="","markup is rejected without saving");
+                input.text="구강탐험1";input.onSubmit.Invoke(input.text);
+                Check(ui.Page=="prepare" && ExplorerNickname.Current=="구강탐험1","keyboard submit saves locally and opens preparation");
+                ui.Show("main");Click("게임 시작");
+                Check(ui.Page=="prepare","returning player goes straight to preparation");
+                ui.Show("main");Click("이름 변경");
+                input=ui.GetComponentInChildren<TMPro.TMP_InputField>();
+                Check(input.text=="구강탐험1","rename opens with the current profile name");
+                input.text="탐험가02";Click("저장");
+                Check(ui.Page=="main" && ExplorerNickname.Current=="탐험가02","rename button saves the updated profile");
+                Check(ui.GetComponentsInChildren<TMPro.TextMeshProUGUI>().Any(t=>t.text=="탐험가02") &&
+                    ui.GetComponentsInChildren<TMPro.TextMeshProUGUI>().Any(t=>t.text==QaLeaderboard.ComingSoon),"title shows nickname and deferred Steam ranking");
+            }
+            finally
+            {
+                if(hadName)ProgressPrefs.SetString(ExplorerNickname.Key,before);
+                else ProgressPrefs.DeleteKey(ExplorerNickname.Key);
+                ProgressPrefs.Save();
+            }
+        }
         static async void Checks()
         {
             try
             {
+                if(!QaLeaderboard.OnlineEnabled)
+                {
+                    CheckOfflineNickname();
+                    SessionState.SetBool(Key+"Done",true);
+                    return;
+                }
                 var prefs=GamePreferences.Current.Copy();prefs.pauseOnFocusLoss=false;prefs.muteOnFocusLoss=false;GamePreferences.Apply(prefs,false);
                 // Dedicated anonymous profiles and Validation_Only board never pollute QA participant records.
                 await UnityServices.InitializeAsync();
@@ -106,7 +149,7 @@ namespace Vampire.Tests.Editor
                 var input=UnityEngine.Object.FindObjectOfType<TMPro.TMP_InputField>();input.text="검증전용B";
                 UnityEngine.Object.FindObjectsOfType<UnityEngine.UI.Button>().Single(b=>b.name=="Button 저장").onClick.Invoke();
                 for(int wait=0;wait<100&&ApothecaryUI.Instance.Page!="main";wait++)await Task.Delay(100);
-                Check(ApothecaryUI.Instance.Page=="main"&&QaLeaderboard.Nickname=="검증전용B","nickname save button updates cloud and returns to main");
+                Check(ApothecaryUI.Instance.Page=="main"&&ExplorerNickname.Current=="검증전용B","nickname save button updates local profile and returns to main");
                 ApothecaryUI.Instance.Show("rankingInfo");await Task.Delay(150);Capture("qa-ranking-rules.png");
                 var load=UnityEngine.SceneManagement.SceneManager.LoadSceneAsync("Assets/Scenes/Game/Level 1.unity");
                 while(!load.isDone)await Task.Delay(100);

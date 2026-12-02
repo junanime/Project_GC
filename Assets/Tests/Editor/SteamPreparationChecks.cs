@@ -25,10 +25,12 @@ namespace Vampire.Tests.Editor
                 Check(!store.Exists && !File.Exists(store.FilePath), "fresh account has no writes before its import decision");
                 Check(store.GetInt("LobbySilverCoins", 7) == 7, "missing key uses default");
                 store.SetInt("LobbySilverCoins", 123); store.SetInt("LobbyUnlock.Character.아시", 1);
+                store.SetString(ExplorerNickname.Key, "한글_별명"); store.SetInt(GStarControlPractice.CompletionKey, 1);
                 store.SetString("EquippedRelicId", "산들날개"); store.Save();
                 var reloaded = new ProgressFileStore(directory, Account);
                 Check(reloaded.GetInt("LobbySilverCoins") == 123 && reloaded.GetString("EquippedRelicId") == "산들날개", "UTF-8 progress survives restart");
                 Check(reloaded.GetInt("LobbyUnlock.Character.아시") == 1, "character unlock survives restart");
+                Check(reloaded.GetString(ExplorerNickname.Key) == "한글_별명" && reloaded.GetInt(GStarControlPractice.CompletionKey) == 1, "Steam nickname and practice survive restart");
                 Check(reloaded.GetString("LobbySilverCoins", "fallback") == "fallback", "typed values cannot be misread");
                 Throws<ArgumentException>(() => store.SetString("Unity.Services.Authentication.sessionToken", "secret"), "auth credentials cannot enter cloud save");
                 Throws<ArgumentException>(() => store.SetString(GamePreferences.SaveKey, "settings"), "machine settings cannot enter cloud save");

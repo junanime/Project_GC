@@ -582,6 +582,20 @@ namespace Vampire
 
         public void Restart()
         {
+            // The three campaign fields share one Unity scene. Retry the field that
+            // actually ended, with a fresh actor and without reusing purchased items.
+            if (gameObject.scene.buildIndex == 1 && playerCharacter != null)
+            {
+                int stage = StageProgression.Ensure(this).StageNumber;
+                var character = playerCharacter.Blueprint;
+                if (StageEntryLoading.Begin(character, stage: stage))
+                {
+                    CrossSceneData.CharacterBlueprint = character;
+                    CrossSceneData.ClearPendingRunSceneTransfer();
+                    CrossSceneData.ClearStartingLobbyItems();
+                }
+                return;
+            }
             Time.timeScale = 1f;
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }

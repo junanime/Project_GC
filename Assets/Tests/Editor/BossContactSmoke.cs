@@ -34,7 +34,7 @@ namespace Vampire.Tests.Editor
             var keys=(IEnumerable<string>)typeof(ProgressPrefs).GetMethod("LegacyKeys",BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,null);
             var backup=new Backup {
                 prefs=keys.Concat(new[]{GamePreferences.SaveKey,"Apothecary.Volume","Apothecary.ReducedMotion"}).Distinct().Select(k=>{
-                    string kind=k=="EquippedRelicId"||k==GamePreferences.SaveKey?"string":k=="Apothecary.Volume"?"float":"int";
+                    string kind=ProgressPrefs.IsLegacyString(k)||k==GamePreferences.SaveKey?"string":k=="Apothecary.Volume"?"float":"int";
                     return new Pref{key=k,kind=kind,had=PlayerPrefs.HasKey(k),text=kind=="string"?PlayerPrefs.GetString(k):"",value=kind=="int"?PlayerPrefs.GetInt(k):0,real=kind=="float"?PlayerPrefs.GetFloat(k):0};}).ToArray(),
                 settings=JsonUtility.ToJson(GamePreferences.Current),character=AssetDatabase.GetAssetPath(CrossSceneData.CharacterBlueprint),
                 transfer=CrossSceneData.PendingRunSceneTransfer==null?"":JsonUtility.ToJson(CrossSceneData.PendingRunSceneTransfer),

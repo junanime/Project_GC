@@ -27,7 +27,7 @@ namespace Vampire
             var germ=ImageAt(content,OctoberArt.Get("OctoberUI/MapSymbols","Germ"),.818f,.085f,.908f,.252f);
             germ.gameObject.AddComponent<OctoberTitleMotion>().role="Germ";
             string[] labels={"게임 시작","업적","설정","종료"};string[] pages={"prepare","unlock","settings","exit"};
-            for(int i=0;i<4;i++){int index=i;ActionButton(content,labels[i],.768f,.77f-i*.104f,.968f,.872f-i*.104f,()=>Show(pages[index]),i==0);}
+            for(int i=0;i<4;i++){int index=i;ActionButton(content,labels[i],.768f,.77f-i*.104f,.968f,.872f-i*.104f,()=>OpenTitlePage(pages[index]),i==0);}
             RankingPanel();
         }
         void OctoberFrame(string title)

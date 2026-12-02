@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using UnityEditor;
@@ -212,19 +211,13 @@ namespace Vampire.Tests.Editor
             var original = Field<AudioClip>(prefab, "ingameBgm");
             var additions = Field<AudioClip[]>(prefab, "additionalIngameBgms");
             Check(original != null && original.name == "01_ingame_steady_hunt_loop", "existing gameplay music remains assigned");
-            Check(additions != null && additions.Length == 4 && additions.All(c => c != null), "four approved additions are assigned on the shipping prefab");
-            if (original == null || additions == null || additions.Length != 4 || additions.Any(c => c == null))
-            { SessionState.SetBool(Key + "Done", true); yield break; }
-            var pool = new[] { original }.Concat(additions).ToArray();
-            Check(pool.Distinct().Count() == 5, "five distinct playable tracks including the original");
-            foreach (var clip in pool)
-            {
-                clip.LoadAudioData();
-                float until = Time.realtimeSinceStartup + 12;
-                while (clip.loadState == AudioDataLoadState.Loading && Time.realtimeSinceStartup < until) yield return null;
-                Check(clip.loadState == AudioDataLoadState.Loaded && clip.samples > 0 && clip.channels == 2,
-                    clip.name + " has decoded stereo audio");
-            }
+            Check(additions == null || additions.Length == 0, "shipping prefab uses only the original field track");
+            if (original == null) { SessionState.SetBool(Key + "Done", true); yield break; }
+            original.LoadAudioData();
+            float until = Time.realtimeSinceStartup + 12;
+            while (original.loadState == AudioDataLoadState.Loading && Time.realtimeSinceStartup < until) yield return null;
+            Check(original.loadState == AudioDataLoadState.Loaded && original.samples > 0 && original.channels == 2,
+                "original field loop decodes as stereo");
             var character = ApothecaryUI.Instance.Config.characters[0];
             foreach (int stage in new[] { 0, 1, 2 })
             {
@@ -244,22 +237,22 @@ namespace Vampire.Tests.Editor
                 Time.timeScale = 1;
                 Check(flow.StageNumber == stage && level.InitialFieldObjectsReady, "stage " + stage + " actual world prepared");
                 yield return Playing(Base, "stage " + stage + " field");
-                Check(pool.Contains(Base.clip), "stage " + stage + " selects from the shared five-track pool");
+                Check(Base.clip == original && Base.loop, "stage " + stage + " loops the original field track");
                 OneLayer(Base, "stage " + stage + " field");
 
                 if (stage == 1)
                 {
-                    var seen = new HashSet<AudioClip>();
+                    bool onlyOriginal = true;
                     bool rngPreserved = true;
                     for (int draw = 0; draw < 128; draw++)
                     {
                         var randomBefore = UnityEngine.Random.state;
                         GameAudioManager.BeginNextStageMusic();
                         rngPreserved &= randomBefore.Equals(UnityEngine.Random.state);
-                        seen.Add(Field<AudioClip>(GameAudioManager.Instance, "selectedGameplayBgm"));
+                        onlyOriginal &= Field<AudioClip>(GameAudioManager.Instance, "selectedGameplayBgm") == original;
                     }
                     Check(rngPreserved, "BGM draws do not consume gameplay/spawn Unity random state");
-                    Check(seen.Count == 5 && seen.All(pool.Contains), "128 independent stage draws cover the five valid tracks");
+                    Check(onlyOriginal, "128 independent stage draws keep the same field music");
                     yield return Playing(Base, "post-draw field");
                 }
 

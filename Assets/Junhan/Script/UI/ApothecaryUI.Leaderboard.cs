@@ -7,10 +7,26 @@ namespace Vampire
     public sealed partial class ApothecaryUI
     {
         int rankingRevision = -1;
+        bool prepareAfterNaming;
         TextMeshProUGUI runScoreStatus;
+        void OpenTitlePage(string page)
+        {
+            if (page == "prepare" && !ExplorerNickname.IsValid(ExplorerNickname.Current))
+            {
+                prepareAfterNaming = true;
+                Show("rankingName");
+                return;
+            }
+            Show(page);
+        }
+        void EditNickname()
+        {
+            prepareAfterNaming = false;
+            Show("rankingName");
+        }
         void UpdateRanking()
         {
-            if (Page == "main")
+            if (Page == "main" && QaLeaderboard.OnlineEnabled)
             {
                 QaLeaderboard.Refresh();
                 if (rankingRevision != QaLeaderboard.Revision) { rankingRevision = QaLeaderboard.Revision; dirty = true; }
@@ -20,6 +36,16 @@ namespace Vampire
         }
         void RankingPanel()
         {
+            if (!QaLeaderboard.OnlineEnabled)
+            {
+                var profile = Rect("Explorer profile",content,.022f,.07f,.25f,.31f);
+                StitchPatchTheme.Attach(profile,StitchPatchTheme.Thread,true);
+                string nickname = ExplorerNickname.Current;
+                Label(profile, string.IsNullOrEmpty(nickname) ? "탐험가" : nickname,.06f,.61f,.94f,.88f,22).richText = false;
+                Label(profile,QaLeaderboard.ComingSoon,.06f,.40f,.94f,.59f,15);
+                ActionButton(profile,string.IsNullOrEmpty(nickname) ? "이름 설정" : "이름 변경",.17f,.08f,.83f,.34f,EditNickname);
+                return;
+            }
             QaLeaderboard.LoadCache();
             // Fits left of the title actors; no buttons are covered.
             var panel = Rect("QA leaderboard",content,.022f,.055f,.252f,.49f);
@@ -38,30 +64,48 @@ namespace Vampire
                 Label(content,entry!=null?entry.score.ToString("N0"):"",.185f,y,.234f,y+.027f,12).alignment=TextAlignmentOptions.MidlineRight;
             }
             Label(content,QaLeaderboard.Status,.034f,.108f,.24f,.139f,10);
-            ActionButton(content,"이름 변경",.04f,.069f,.143f,.106f,()=>Show("rankingName"));
+            ActionButton(content,"이름 변경",.04f,.069f,.143f,.106f,EditNickname);
             ActionButton(content,string.IsNullOrEmpty(QaLeaderboard.AccountNotice)?"점수 안내":"계정 알림",.15f,.069f,.235f,.106f,()=>Show("rankingInfo"));
         }
         void RankingName()
         {
             OctoberFrame("탐험가 이름");
-            Label(content,"랭킹에 표시할 이름",.23f,.61f,.77f,.68f,25);
+            Label(content,"탐험에서 사용할 닉네임을 입력해 주세요.",.18f,.61f,.82f,.68f,25);
             var box=ImageAt(content,null,.30f,.48f,.70f,.58f,false);box.color=new Color(1,.97f,.9f);box.raycastTarget=true;
             var inputSeam=StitchPatchTheme.Attach(box.transform,StitchPatchTheme.Mint);inputSeam.inset=5;
             var field=box.gameObject.AddComponent<TMP_InputField>();
-            var text=Label(box.transform,QaLeaderboard.Nickname,.04f,.03f,.96f,.97f,26);text.richText=false;
-            field.textViewport=box.rectTransform;field.textComponent=text;field.characterLimit=12;field.text=QaLeaderboard.Nickname;
-            Label(content,"한글·영문·숫자·_·- / 2~12자\n" + (SteamRuntime.IsSteamBuild ? "랭킹 기록은 현재 Steam 계정에 연결됩니다." : "QA 익명 계정은 이 기기·브라우저에 저장됩니다."),.24f,.32f,.76f,.45f,18);
-            var note=Label(content,"",.25f,.25f,.75f,.31f,17);
-            bool saving=false;
-            ActionButton(content,"저장",.52f,.14f,.73f,.23f,async()=>
+            var viewport=Rect("Nickname text area",box.transform,.04f,.03f,.96f,.97f);
+            var text=Label(viewport,"",0,0,1,1,26);
+            text.richText=false;
+            var placeholder=Label(viewport,"닉네임 입력",0,0,1,1,25);
+            placeholder.color=new Color(.52f,.50f,.49f);
+            field.textViewport=viewport;field.textComponent=text;field.placeholder=placeholder;
+            field.richText=false;field.characterLimit=ExplorerNickname.MaxLength;
+            field.caretWidth=2;field.caretBlinkRate=.85f;
+            string initial=ExplorerNickname.Current;
+            if (string.IsNullOrEmpty(initial) && SteamRuntime.IsSteamBuild)
             {
-                if(saving)return;saving=true;
-                bool ok=await QaLeaderboard.SetNickname(field.text);
-                saving=false;
-                if(this==null)return;
-                if(ok)Show("main");else if(note!=null)note.text="이름 형식이나 인터넷 연결을 확인해 주세요.";
-            },true);
+                QaLeaderboard.LoadCache();
+                var cache=QaLeaderboard.Cache;
+                if (cache.mine!=null && cache.mine.playerId==cache.owner && cache.mine.name!="탐험가" && ExplorerNickname.IsValid(cache.mine.name))
+                    initial=cache.mine.name;
+            }
+            field.text=initial;
+            Label(content,"한글·영문·숫자·_·- / 2~12자",.24f,.33f,.76f,.45f,18);
+            var note=Label(content,"",.25f,.25f,.75f,.31f,17);
+            void SaveName()
+            {
+                if (Page!="rankingName" || !box.gameObject.activeInHierarchy) return;
+                if (!ExplorerNickname.IsValid(field.text.Trim())) { note.text="사용 가능한 문자로 2~12자를 입력해 주세요."; return; }
+                if (!ExplorerNickname.TrySave(field.text)) { note.text="이름을 저장할 수 없습니다. 저장 공간을 확인해 주세요."; return; }
+                string next=prepareAfterNaming?"prepare":"main";
+                prepareAfterNaming=false;
+                Show(next);
+            }
+            field.onSubmit.AddListener(_=>{if(!field.wasCanceled)SaveName();});
+            ActionButton(content,prepareAfterNaming?"출전 준비":"저장",.52f,.14f,.73f,.23f,SaveName,true);
             ActionButton(content,"뒤로",.27f,.14f,.48f,.23f,()=>Show("main"));
+            if (!GamePlatform.UsesTouchControls) field.ActivateInputField();
         }
         void RankingInfo()
         {

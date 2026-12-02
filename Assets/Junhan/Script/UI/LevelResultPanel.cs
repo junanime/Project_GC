@@ -1018,6 +1018,12 @@ namespace Vampire
 
         public void Restart()
         {
+            var owner = levelManager != null ? levelManager : FindObjectOfType<LevelManager>();
+            if (owner != null)
+            {
+                owner.Restart();
+                return;
+            }
             Time.timeScale = 1f;
 
             SceneManager.LoadScene(

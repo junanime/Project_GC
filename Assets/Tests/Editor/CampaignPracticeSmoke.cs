@@ -104,6 +104,11 @@ namespace Vampire.Tests.Editor
             yield return Input(key);
             yield return Input();
         }
+        static Button MenuButton(string caption)
+        {
+            return ApothecaryUI.Instance.GetComponentsInChildren<Button>()
+                .FirstOrDefault(button => button.name == "Button " + caption && button.IsInteractable());
+        }
         static void BindKeyboard(Character actor)
         {
             keyboard = InputSystem.AddDevice<Keyboard>("Practice test keyboard");
@@ -132,7 +137,17 @@ namespace Vampire.Tests.Editor
                 var character = roster.First(c => OctoberArt.CharacterKey(c)==key);
                 CrossSceneData.CharacterBlueprint = character;
                 int destination = new[]{1,0,2,1}[index++];
-                Assert(StageEntryLoading.Begin(character,null,destination,true),key+" start practice for selected stage "+destination);
+                if (index == 1)
+                {
+                    var menu = ApothecaryUI.Instance;
+                    menu.Show("prepare");
+                    Assert(menu.SelectedCharacter == character, "first departure uses the starter character");
+                    MenuButton("출전하기").onClick.Invoke();
+                    Assert(MenuButton("조작 연습 · 켜짐") != null, "first departure enables practice by default");
+                    MenuButton("스테이지 1 · 위장").onClick.Invoke();
+                    Assert(StageEntryLoading.IsPracticeScene, "stage choice starts the actual practice");
+                }
+                else Assert(StageEntryLoading.Begin(character,null,destination,true),key+" start practice for selected stage "+destination);
                 yield return Until(()=>GStarGaugeIntro.IsOpen,"gauge guide opens",90);
                 var level = Object.FindObjectOfType<LevelManager>();
                 Assert(RunScore.Current == null && level.IsRunFlowPaused,"practice has no ranking ticket or field clock");
@@ -192,6 +207,45 @@ namespace Vampire.Tests.Editor
                 Assert(!TutorialGuide.IsOpen && TutorialGuide.Instance.Review("mechanic/blood-clot"),"manual field journal without interruptions");
                 TutorialGuide.Instance.Close();
                 InputSystem.RemoveDevice(keyboard);
+                if (index <= 3)
+                {
+                    var finishedActor = level.PlayerCharacter;
+                    var oldScore = RunScore.Current;
+                    if (destination == 1) level.LevelPassed(null);
+                    else level.GameOver();
+                    Assert(ApothecaryUI.Instance.Page == "result" && Time.timeScale == 0,
+                        "main campaign " + (destination == 1 ? "success" : "failure") + " result");
+                    var retry = MenuButton("다시하기");
+                    Assert(retry != null, "main result retry available");
+                    retry.onClick.Invoke();
+                    var loading = StageEntryLoading.Instance;
+                    retry.onClick.Invoke();
+                    Assert(loading != null && StageEntryLoading.Instance == loading && !StageEntryLoading.IsPracticeScene,
+                        "double click starts one retry without repeating practice");
+                    if (destination == 0)
+                    {
+                        var previews = loading.GetComponentsInChildren<Image>().Where(image => image.name == "Existing scene monster").ToArray();
+                        Assert(previews.Length == 3 && previews.All(image => image.sprite != null && image.sprite.name.StartsWith("OralFood")
+                            && image.sprite.rect.width < image.sprite.texture.width && image.sprite.rect.height < image.sprite.texture.height
+                            && image.preserveAspect && image.rectTransform.rect.height + 6 <= ((RectTransform)image.transform.parent).rect.height),
+                            "three cropped oral food sprites fit inside the loading windows");
+                        bool singleOverlay = true;
+                        yield return Until(() =>
+                        {
+                            if (!StageEntryLoading.IsLoading) return true;
+                            singleOverlay &= StageEntryLoading.Instance == loading && Object.FindObjectsOfType<StageEntryLoading>().Length == 1
+                                && loading.GetComponent<Canvas>().enabled;
+                            return false;
+                        }, "direct oral loading completes", 90);
+                        Assert(singleOverlay, "oral entry keeps one visible overlay through field placement");
+                    }
+                    yield return Until(()=>!StageEntryLoading.IsLoading && RunScore.Current!=null && RunScore.Current!=oldScore
+                        && Object.FindObjectOfType<LevelManager>()?.IsRunFlowPaused==false, "retry opens a fresh field",90);
+                    level=Object.FindObjectOfType<LevelManager>();
+                    Assert(StageProgression.Ensure(level).StageNumber==destination && level.PlayerCharacter!=finishedActor
+                        && level.PlayerCharacter.Blueprint==character && Time.timeScale>0, "same stage and character after retry: "+destination);
+                    Assert((RunScore.Current.Exclusion == null)==(destination==1), "retry retains campaign score rules for "+destination);
+                }
                 Time.timeScale=1;
                 SceneManager.LoadScene(0);
                 yield return Until(()=>ApothecaryUI.Instance!=null && ApothecaryUI.Instance.Page=="main", "returned to real title",90);
