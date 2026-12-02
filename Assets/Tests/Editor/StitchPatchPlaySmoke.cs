@@ -76,8 +76,8 @@ namespace Vampire.Tests.Editor
         static IEnumerator Checks()
         {
             Application.runInBackground=true;var prefs=GamePreferences.Current.Copy();prefs.pauseOnFocusLoss=false;GamePreferences.Apply(prefs,false);
-            yield return Settle();var ui=ApothecaryUI.Instance;Check(ui.GetComponentsInChildren<StitchPatchButton>().Length==4,"All title buttons share stitch skin");Capture("main");
-            Click("Button 게임 시작");yield return Settle();Check(ui.Page=="prepare","Title starts preparation");
+            yield return Settle();var ui=ApothecaryUI.Instance;Check(ui.GetComponentsInChildren<StitchPatchButton>().Length==5,"Four menu buttons and profile button share stitch skin");Capture("main");
+            Click("Button 게임 시작");LeaderboardSmoke.ConfirmFirstPlayName(ui);yield return Settle();Check(ui.Page=="prepare","Title starts preparation");
             for(int n=0;n<ui.Config.characters.Length;n++)
             {
                 Click("Choice 0 "+n);yield return Settle();string kind=OctoberArt.CharacterKey(ui.SelectedCharacter);

@@ -45,6 +45,25 @@ namespace Vampire.Tests.Editor
         static Task<QaLeaderboard.Reply> Call(string action,string json)=>CloudCodeService.Instance.CallEndpointAsync<QaLeaderboard.Reply>("QaRun",new Dictionary<string,object>{{"action",action},{"payload",json}});
         static string Payload(string id,RunScoreData data)=>JsonUtility.ToJson(data).TrimEnd('}')+",\"runId\":\""+id+"\"}";
         static void Capture(string file)=>typeof(Ver4PlaySmoke).GetMethod("CaptureView",BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,new object[]{file});
+        public static void ConfirmFirstPlayName(ApothecaryUI ui)
+        {
+            if (ui.Page!="rankingName") return;
+            bool hadName=ProgressPrefs.HasKey(ExplorerNickname.Key);
+            string before=ExplorerNickname.Current;
+            try
+            {
+                var input=ui.GetComponentInChildren<TMPro.TMP_InputField>();
+                input.text="연습탐험가";
+                input.onSubmit.Invoke(input.text);
+                if (ui.Page!="prepare") throw new InvalidOperationException("First-play nickname did not open preparation");
+            }
+            finally
+            {
+                if(hadName)ProgressPrefs.SetString(ExplorerNickname.Key,before);
+                else ProgressPrefs.DeleteKey(ExplorerNickname.Key);
+                ProgressPrefs.Save();
+            }
+        }
         static void CheckOfflineNickname()
         {
             var ui=ApothecaryUI.Instance;

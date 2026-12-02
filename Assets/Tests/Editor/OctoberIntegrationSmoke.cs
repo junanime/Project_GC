@@ -106,7 +106,7 @@ namespace Vampire.Tests.Editor
                         Check(ui.Config.items.All(i=>i.octoberId>0&&i.itemIcon!=null&&!string.IsNullOrWhiteSpace(i.description)),"All items have icon and effect");
                         foreach(var c in ui.Config.characters)for(int state=0;state<3;state++)Check(OctoberArt.Character(c,state)!=null,"Character art "+c.name+" state "+state);
                         Check(ui.GetComponentsInChildren<OctoberTitleMotion>().Length==5,"Four actors and interactive germ on title");break;
-                    case 1:Capture("01-main");Click("게임 시작");break;
+                    case 1:Capture("01-main");Click("게임 시작");LeaderboardSmoke.ConfirmFirstPlayName(ui);break;
                     case 2:Capture("02-preparation-characters");feedback=Button("출전하기").GetComponent<ApothecaryButtonFeedback>();feedback.OnPointerEnter(new PointerEventData(EventSystem.current));break;
                     case 3:Check(feedback.IsHighlighted,"Hover feedback");feedback.OnPointerDown(new PointerEventData(EventSystem.current));break;
                     case 4:Check(feedback.IsPressed&&feedback.visual.localScale.x<1,"Pressed feedback");feedback.OnPointerUp(new PointerEventData(EventSystem.current));feedback.OnPointerExit(new PointerEventData(EventSystem.current));Click("아이템");break;

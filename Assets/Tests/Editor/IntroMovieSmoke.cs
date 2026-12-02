@@ -172,6 +172,7 @@ namespace Vampire.Tests.Editor
             }
             finally { config.relativePath = original; }
             Tap(ui.GetComponentsInChildren<Button>().First(b => b.name == "Button 게임 시작").gameObject);
+            LeaderboardSmoke.ConfirmFirstPlayName(ui);
             Check(ui.Page == "prepare", "Start button still opens preparation");
             SessionState.SetBool(Key + "Done", true);
         }

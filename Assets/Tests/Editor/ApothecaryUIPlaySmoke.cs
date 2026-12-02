@@ -94,7 +94,7 @@ namespace Vampire.Tests.Editor
                         SilverWallet.Set(5000);LobbyLoadoutData.Clear();
                         RelicSaveData.Unlock(ui.Config.relics[0].relicId);RelicSaveData.Equip(ui.Config.relics[0].relicId);
                         Check(ui.Page=="main","Starts on main");break;
-                    case 1: Check(!HasText("실버"),"Main has no silver");Capture("01-main");Click("게임 시작");break;
+                    case 1: Check(!HasText("실버"),"Main has no silver");Capture("01-main");Click("게임 시작");LeaderboardSmoke.ConfirmFirstPlayName(ui);break;
                     case 2:
                         Check(ui.Page=="prepare","Start directly opens preparation");Check(HasText("실버"),"Preparation shows silver");Capture("02-preparation-relic");
                         feedback=Button("출전하기").GetComponent<ApothecaryButtonFeedback>();feedback.OnPointerEnter(new PointerEventData(EventSystem.current));break;
@@ -181,7 +181,7 @@ namespace Vampire.Tests.Editor
                     case 38:Click(GamePreferences.Current.displayMode==0?"전체 화면":"창 모드");break;
                     case 39:Click("적용");ui.GetType().GetField("displayDeadline",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).SetValue(ui,Time.unscaledTime-1);break;
                     case 40:Check(!HasText("되돌리기"),"Display confirmation times out safely");Click("뒤로");break;
-                    case 41:Click("게임 시작");break;
+                    case 41:Click("게임 시작");LeaderboardSmoke.ConfirmFirstPlayName(ui);break;
                     case 42:Click("출전하기");next+=2;break;
                     case 43:Check(Mathf.Abs(GamePreferences.Current.music-.23f)<.001f,"Settings survive scene transition");ui.OpenRunBook();break;
                     case 44:Click("설정");break;

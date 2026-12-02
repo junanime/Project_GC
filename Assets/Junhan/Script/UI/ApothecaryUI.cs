@@ -411,7 +411,7 @@ namespace Vampire
                 var c=Config.characters[selection];title=c.name;description=c.description;icon=CharacterSprite(c);
                 previewCharacter=c;
                 bool owned=Owned(c);action=owned?"선택하고 출전 준비":SilverWallet.CanSpend(c.cost)?$"잠금 해제 · {c.cost} 실버":$"실버 부족 · {c.cost}";enabled=owned||SilverWallet.CanSpend(c.cost);
-                unlock=()=>{if(Owned(c)){character=c;characterIndex=Array.IndexOf(Config.characters,c);CrossSceneData.CharacterBlueprint=c;Show("prepare");return;}if(SilverWallet.TrySpend(c.cost)){LobbyUnlockSave.Unlock("Character",c.name);message="새로운 동료를 해금했습니다.";}Render();};
+                unlock=()=>{if(Owned(c)){character=c;characterIndex=Array.IndexOf(Config.characters,c);CrossSceneData.CharacterBlueprint=c;OpenTitlePage("prepare");return;}if(SilverWallet.TrySpend(c.cost)){LobbyUnlockSave.Unlock("Character",c.name);message="새로운 동료를 해금했습니다.";}Render();};
             }
             else if(Tab==1 && relics.Length>0)
             {

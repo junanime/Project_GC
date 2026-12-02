@@ -82,12 +82,12 @@ namespace Vampire.Tests.Editor
                         firstIdle = ui.CharacterPreview.sprite; Capture("selection-" + index); next += .12; break;
                     case 3:
                         Check(firstIdle != ui.CharacterPreview.sprite, expected.name + " UI idle animates");
-                        Click(Button("선택하고 출전 준비")); break;
+                        Click(Button("선택하고 출전 준비")); LeaderboardSmoke.ConfirmFirstPlayName(ui); break;
                     case 4:
                         Check(ui.Page == "prepare" && ui.SelectedCharacter == expected, expected.name + " selection reaches preparation");
                         Capture("prepare-" + index); Click(Button("뒤로")); break;
                     case 5:
-                        Click(Button("게임 시작")); Check(ui.SelectedCharacter == expected, "selection survives main navigation"); break;
+                        Click(Button("게임 시작")); LeaderboardSmoke.ConfirmFirstPlayName(ui); Check(ui.SelectedCharacter == expected, "selection survives main navigation"); break;
                     case 6: Click(Button("출전하기")); next += 2; break;
                     case 7:
                         player = UnityEngine.Object.FindObjectOfType<LevelManager>().PlayerCharacter;
