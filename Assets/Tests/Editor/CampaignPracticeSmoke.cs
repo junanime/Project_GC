@@ -130,6 +130,14 @@ namespace Vampire.Tests.Editor
             InputSystem.settings = input;
             Application.runInBackground = true;
             Time.captureFramerate = 30;
+            var intro = Object.FindObjectOfType<IntroMovie>();
+            if (intro != null)
+            {
+                intro.RequestSkip();
+                intro.RequestSkip();
+                intro.ConfirmSkip();
+            }
+            yield return Until(()=>!IntroMovie.BlocksMenuInput && MenuButton("게임 시작") != null, "opening hands off to the real title");
             var roster = ApothecaryUI.Instance.Config.characters;
             int index = 0;
             foreach (var key in new[]{"Ashi","Ari","Hyuki","Shini"})
